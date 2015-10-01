@@ -1,6 +1,6 @@
 # An RDF ontology for modelling research data in biological anthropology
 
-This documentation covers an RDF ontology for data from research on collections of human skeletons. It serves as a formalised data standard, but can also be implemented as a database model in software dedicated to standardised data collection, like the [web application](https://github.com/RDFBones/RDFBones/wiki) developed alongside the ontology. 
+This documentation covers an RDF ontology for data from research on collections of human skeletons. It serves as a formalised data standard, but can also be implemented as a database model in software dedicated to standardised data collection, like the [web application](https://github.com/RDFBones/RDFBones/wiki) developed alongside the ontology.  Both ontology and application are to be finished until the end of 2016 and documentation will gradually grow over this period.
 
 ## Scope
 
