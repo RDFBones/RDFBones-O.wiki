@@ -1,5 +1,3 @@
-## $Class Name$
-
 [[bibo | BIBO]]:Document
 
 ## Relations
