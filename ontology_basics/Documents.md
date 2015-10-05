@@ -26,7 +26,7 @@ Published textual documents
 * [[obo | OBO]]:Protocol
 * [[bibo | BIBO]]:Report
 * [[vivo | VIVO]]:Abstract
-* [[fabio | FABIO]]:Erratum
+* [[fabio | FaBiO]]:Erratum
 * [[bibo | BIBO]]:Manual
 * [[bibo | BIBO]]:Webpage
 * (fabio:ClinicalGuideline)
@@ -50,7 +50,7 @@ Unpublished textual documents
 * [[vivo | VIVO]]:NewsRelease
 * [[bibo | BIBO]]:PersonalCommunicationDocument
   * [[bibo | BIBO]]:Letter
-* [[fabio | FABIO]]:Comment
+* [[fabio | FaBiO]]:Comment
 * (bibo:Patent)
 * (vivo:Screenplay)
 
