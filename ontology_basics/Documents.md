@@ -1,5 +1,87 @@
 ## Relating documents to other entities
 
+### Classes in VIVO
+
+The [[VIVO Ontology | VIVO]] contains the [[bibo | BIBO]]:[[Document | Document]] class with the following subclasses (classes that are not relevant to skeletal collections in brackets):
+
+Published textual documents
+
+* [[bibo | BIBO]]:CollectedDocument
+  * [[bibo | BIBO]]:EditedBook
+  * [[bibo | BIBO]]:Issue
+  * [[vivo | VIVO]]:Database
+* [[bibo | BIBO]]:Book
+  * [[bibo | BIBO]]:Proceedings
+* [[bibo | BIBO]]:ReferenceSource
+* [[bibo | BIBO]]:Thesis
+* [[bibo | BIBO]]:Article
+  * [[bibo | BIBO]]:AcademicArticle
+    * [[obo | OBO]]:OBI_0000159 ('Journal Article')
+  * [[vivo | VIVO]]:EditorialArticle
+  * [[vivo | VIVO]]:ConferencePaper
+  * [[vivo | VIVO]]:Review
+  * [[vivo | VIVO]]:BlogPosting 
+* [[vivo | VIVO]]:ConferencePoster
+* [[bibo | BIBO]]:Standard
+* [[obo | OBO]]:Protocol
+* [[bibo | BIBO]]:Report
+* [[vivo | VIVO]]:Abstract
+* [[fabio | FABIO]]:Erratum
+* [[bibo | BIBO]]:Manual
+* [[bibo | BIBO]]:Webpage
+* (fabio:ClinicalGuideline)
+
+Unpublished textual documents
+
+* [[bibo | BIBO]]:LegalDocument
+  * [[bibo | BIBO]]:LegalCaseDocument
+    * [[bibo | BIBO]]:Brief
+    * [[bibo | BIBO]]:Decision
+  * [[bibo | BIBO]]:Legislation
+    * [[bibo | BIBO]]:Bill
+    * [[bibo | BIBO]]:Statute
+* [[vivo | VIVO]]:CaseStudy
+* [[vivo | VIVO]]:Translation
+* [[bibo | BIBO]]:Manuscript
+* [[vivo | VIVO]]:WorkingPaper
+* [[vivo | VIVO]]:ResearchProposal
+* [[bibo | BIBO]]:Slideshow
+* [[vivo | VIVO]]:Speech
+* [[vivo | VIVO]]:NewsRelease
+* [[bibo | BIBO]]:PersonalCommunicationDocument
+  * [[bibo | BIBO]]:Letter
+* [[fabio | FABIO]]:Comment
+* (bibo:Patent)
+* (vivo:Screenplay)
+
+Data collections
+
+* [[vivo | VIVO]]:Catalog
+* [[vivo | VIVO]]:Dataset
+
+Images
+
+* [[bibo | BIBO]]:Image
+  * [[bibo | BIBO]]:Map
+
+Audio-visual documents
+
+* [[bibo | BIBO]]:AudioVisualDocument
+  * [[bibo | BIBO]]:Film
+  * [[vivo | VIVO]]:Video
+* [[bibo | BIBO]]:AudioDocument
+
+Other documents
+
+* [[bibo | BIBO]]:DocumentPart
+  * [[bibo | BIBO]]:BookSection
+    * [[bibo | BIBO]]:Chapter
+  * [[bibo | BIBO]]:Excerpt
+    * [[bibo | BIBO]]:Quote
+  * [[bibo | BIBO]]:Slide
+* [[bibo | BIBO]]:Note
+* (vivo:Score)
+
 ### Properties in VIVO
 
 If a new Instance of [[bibo | BIBO]]:[[Document | Document]] is created in VIVO, the following properties are offered on the profile page.
