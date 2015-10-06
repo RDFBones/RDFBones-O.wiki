@@ -44,4 +44,4 @@ $List Words that might be used instead of the class name to describe the same th
 
 ### Related pages
 
-[[Embedding Documents | Documents]]
+[[Releating documents to other entities | Documents]]
