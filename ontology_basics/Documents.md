@@ -8,74 +8,74 @@ The following classes for addressing documents are available:
 
 #### Textual documents
 
-* [[bibo | BIBO]]:Book
-* [[bibo | BIBO]]:EditedBook
-* [[bibo | BIBO]]:Proceedings
-* [[bibo | BIBO]]:ReferenceSource (e.g. dictionaries or encyclopedias)
-* [[bibo | BIBO]]:BookSection
+* [[bibo | BIBO]]:Book  
+* [[bibo | BIBO]]:EditedBook  
+* [[bibo | BIBO]]:Proceedings  
+* [[bibo | BIBO]]:ReferenceSource (e.g. dictionaries or encyclopedias)  
+* [[bibo | BIBO]]:BookSection  
     * [[bibo | BIBO]]:Chapter
 
-* [[bibo | BIBO]]:Issue
-* [[obo | OBO]]:OBI_0000159 ('Journal Article')
-* [[vivo | VIVO]]:EditorialArticle
-* [[vivo | VIVO]]:Review
+* [[bibo | BIBO]]:Issue  
+* [[obo | OBO]]:OBI_0000159 ('Journal Article')  
+* [[vivo | VIVO]]:EditorialArticle  
+* [[vivo | VIVO]]:Review  
 * [[fabio | FaBiO]]:Erratum
 
-* [[bibo | BIBO]]:Thesis
-* [[vivo | VIVO]]:ConferencePaper (published or not)
-* [[vivo | VIVO]]:ConferencePoster
-* [[bibo | BIBO]]:Slideshow
+* [[bibo | BIBO]]:Thesis  
+* [[vivo | VIVO]]:ConferencePaper (published or not)  
+* [[vivo | VIVO]]:ConferencePoster  
+* [[bibo | BIBO]]:Slideshow  
 * [[bibo | BIBO]]:Slide
 
-* [[bibo | BIBO]]:Report (published or not)
-* [[vivo | VIVO]]:CaseStudy (in medical contexts)
+* [[bibo | BIBO]]:Report (published or not)  
+* [[vivo | VIVO]]:CaseStudy (in medical contexts)  
 * [[vivo | VIVO]]:NewsRelease
 
-* [[bibo | BIBO]]:Standard
-* [[obo | OBO]]:Protocol
+* [[bibo | BIBO]]:Standard  
+* [[obo | OBO]]:Protocol  
 * [[bibo | BIBO]]:Manual
 
-* [[bibo | BIBO]]:Manuscript
-* [[vivo | VIVO]]:Speech
-* [[vivo | VIVO]]:WorkingPaper
+* [[bibo | BIBO]]:Manuscript  
+* [[vivo | VIVO]]:Speech  
+* [[vivo | VIVO]]:WorkingPaper  
 * [[vivo | VIVO]]:ResearchProposal
 
-* [[bibo | BIBO]]:PersonalCommunicationDocument
-  * [[bibo | BIBO]]:Letter
+* [[bibo | BIBO]]:PersonalCommunicationDocument  
+  * [[bibo | BIBO]]:Letter  
 * [[fabio | FaBiO]]:Comment
 
-* [[bibo | BIBO]]:Webpage
+* [[bibo | BIBO]]:Webpage  
 * [[vivo | VIVO]]:BlogPosting
 
-* [[bibo | BIBO]]:LegalDocument
-  * [[bibo | BIBO]]:LegalCaseDocument
-    * [[bibo | BIBO]]:Brief
-    * [[bibo | BIBO]]:Decision
-  * [[bibo | BIBO]]:Legislation
-    * [[bibo | BIBO]]:Bill
-    * [[bibo | BIBO]]:Statute
+* [[bibo | BIBO]]:LegalDocument  
+  * [[bibo | BIBO]]:LegalCaseDocument  
+    * [[bibo | BIBO]]:Brief  
+    * [[bibo | BIBO]]:Decision  
+  * [[bibo | BIBO]]:Legislation  
+    * [[bibo | BIBO]]:Bill  
+    * [[bibo | BIBO]]:Statute  
 * [[bibo | BIBO]]:Patent
 
-* [[vivo | VIVO]]:Abstract (if not occurring as part of some other document)
-* [[vivo | VIVO]]:Translation
-* [[bibo | BIBO]]:Excerpt
-    * [[bibo | BIBO]]:Quote
+* [[vivo | VIVO]]:Abstract (if not occurring as part of some other document)  
+* [[vivo | VIVO]]:Translation  
+* [[bibo | BIBO]]:Excerpt  
+    * [[bibo | BIBO]]:Quote  
 * [[bibo | BIBO]]:Note
 
 #### Visual documents
 
-* [[bibo | BIBO]]:Image
+* [[bibo | BIBO]]:Image  
   * [[bibo | BIBO]]:Map
 
 #### Audio and audio-visual documents
 
-* [[bibo | BIBO]]:AudioDocument
-* [[bibo | BIBO]]:AudioVisualDocument
-  * [[bibo | BIBO]]:Film
+* [[bibo | BIBO]]:AudioDocument  
+* [[bibo | BIBO]]:AudioVisualDocument  
+  * [[bibo | BIBO]]:Film  
   * [[vivo | VIVO]]:Video
 
 #### Data collections
 
-* [[vivo | VIVO]]:Catalog
-* [[vivo | VIVO]]:Database
+* [[vivo | VIVO]]:Catalog  
+* [[vivo | VIVO]]:Database  
 * [[vivo | VIVO]]:Dataset
