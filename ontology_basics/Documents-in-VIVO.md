@@ -1,3 +1,5 @@
+## How VIVO addresses documents and their relations to other entities
+
 ### Classes
 
 The [[VIVO Ontology | VIVO]] contains the [[bibo | BIBO]]:[[Document | Document]] class with the following subclasses (classes that are not relevant to skeletal collections in brackets):
@@ -49,7 +51,7 @@ Unpublished textual documents
 * [[bibo | BIBO]]:PersonalCommunicationDocument
   * [[bibo | BIBO]]:Letter
 * [[fabio | FaBiO]]:Comment
-* (bibo:Patent)
+* [[bibo | BIBO]]:Patent
 * (vivo:Screenplay)
 
 Data collections
@@ -95,3 +97,11 @@ Actually, the object property [[obo | OBO]]:[[IAO_0000136 | is-about]] ('is abou
 The following additional properties are offered for subclasses of [[bibo | BIBO]]:[[Document | Document]].
 
 [[/ontology_basics/images/RDFBones_VivoDocumentSubclasses.png]]
+
+## Additions to the ontology to adapt these concepts to RDFBones
+
+### Classes
+
+The following additional classes are needed to address documents in relation to skeletal collections:
+
+* :[[Transscription | Transcription]]
