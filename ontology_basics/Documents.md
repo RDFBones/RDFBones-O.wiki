@@ -58,6 +58,7 @@ The following classes for addressing documents are available:
 
 [[vivo | VIVO]]:Abstract (if not occurring as part of some other document)  
 [[vivo | VIVO]]:Translation  
+:[[Transcription | Transcription]]
 [[bibo | BIBO]]:Excerpt  
     [[bibo | BIBO]]:Quote  
 [[bibo | BIBO]]:Note
