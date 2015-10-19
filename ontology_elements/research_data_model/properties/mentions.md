@@ -28,23 +28,32 @@ $[[ontology prefix | page name]]:uri$
 
 $[[ontology prefix | page name]]:uri$
 
+-->
+
 ### Is inverse of
 
-$[[ontology prefix | page name]]:uri$
+:[[isMentioned | isMentioned]]
 
 ## Usage note
 
-$Explain what exact kind of relation is described by the property.$
+> An information artifact IA mentions an entity E exactly when it has a component/part that denotes E.
+
+from the inline documentation of the Information Artifact Ontology (IAO) in its release of 25 February 2015
+
+This implies a rather wide range of application. The main focus, however, is on textual documents. Confer :[[depicts | depicts]] for images (and - in a broader sense - audiovisual documents).
+
+<!---
 
 ### Synonyms
 
 $Other names for the same concept.$
 
+-->
+
 ### Examples
 
-$Give examples for relations that would be described by the property.$
-
--->
+* a report that is about a specific skeletal individual.
+* a letter that refers to additions to a skeletal collection.
 
 ### Related pages
 
