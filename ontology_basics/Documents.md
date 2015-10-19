@@ -89,3 +89,6 @@ Document meta data contain a number of relations with other entities, like autho
 
 If an entity is dealt with in a textual document, this fact is expressed with [[obo | OBO]]:[[mentions | mentions]] and its inverse property :[[isMentioned | isMentioned]], respectively.
 
+#### Images showing things
+
+The representation of entities in visual media is expressed with :[[depicts | depicts]] and its inverse property :[[isDepicted | isDepicted]], respectively. The property can also be used for audiovisual media (audio and film/video), although such documents are not expected to frequently document skeletal collections and research.
