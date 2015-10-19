@@ -4,7 +4,7 @@ Information on skeletal remains can be drawn from published references, web reso
 
 ### Types of documents that can be addressed
 
-The following classes for addressing documents are available:
+The following classes for various types of documents are available:
 
 #### Textual documents
 
@@ -80,3 +80,12 @@ The following classes for addressing documents are available:
 [[vivo | VIVO]]:Catalog  
 [[vivo | VIVO]]:Database  
 [[vivo | VIVO]]:Dataset
+
+### Relations with documents
+
+Document meta data contain a number of relations with other entities, like authors, editors or publishers. Confer to [[Documents in VIVO | Documents-in-VIVO]] to get an overview of these direct connections. Here, some contexts are discussed where documents contain certain kinds of information on things that are not immediately connected to the documents themselves.
+
+#### Textual documents about things
+
+If an entity is dealt with in a textual document, this fact is expressed with [[obo | OBO]]:[[mentions | mentions]] and its inverse property :[[isMentioned | isMentioned]], respectively.
+
