@@ -92,3 +92,9 @@ If an entity is dealt with in a textual document, this fact is expressed with [[
 #### Images showing things
 
 The representation of entities in visual media is expressed with :[[depicts | depicts]] and its inverse property :[[isDepicted | isDepicted]], respectively. The property can also be used for audiovisual media (audio and film/video), although such documents are not expected to frequently document skeletal collections and research.
+
+#### Special case: People and Organisations
+
+For instances of the class [[foaf | FOAF]]:Agent or its subclasses, there is a special pair of properties to link them with instances of the class [[obo | OBO]]:[[IAO_0000030 | Information-Content-Entity]] ('Information Content Entity') or its subclasses (including [[bibo | BIBO]]:[[Document | Document]]): [[vivo | VIVO]]:[[features | features]] and [[vivo | VIVO]]:[[featuredIn]]. These can be used to link persons, groups and organisations to documents where these entities appear.
+
+[[vivo | VIVO]]:[[featuredIn | featuredIn]] and its inverse property should be used to extend information about the instance; e.g. by information that is stored in some work of reference or on a dedicated web portal. For other relations, or if in doubt, :[[isMentioned | isMentioned]] and :[[isDepicted | isDepicted]] or their inverse properties should be used.
