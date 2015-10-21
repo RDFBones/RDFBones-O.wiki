@@ -4,7 +4,7 @@
 
 ### Subclass of
 
-$[[obo | OBO]]:BFO_0000031 'Generically Dependent Continuant'
+[[obo | OBO]]:BFO_0000031 'Generically Dependent Continuant'
 
 <!---
 
