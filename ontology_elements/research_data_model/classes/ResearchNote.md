@@ -46,3 +46,5 @@ $List Words that might be used instead of the class name to describe the same th
 ### Related pages
 
 [[Making notes on research data | Research-notes]]
+
+[[Relating documents to other entities | Documents]]
