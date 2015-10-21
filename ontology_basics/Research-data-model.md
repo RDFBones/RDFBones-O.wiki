@@ -39,3 +39,5 @@ The following sections provide specific information on how to model certain kind
 [[Addressing people in various contexts | People]]
 
 [[Relating documents to other entities | Documents]]
+
+[[Making notes on research data | Research-notes]]
