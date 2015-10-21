@@ -81,7 +81,7 @@ The following classes for various types of documents are available:
 [[vivo | VIVO]]:Database  
 [[vivo | VIVO]]:Dataset
 
-### Relations with documents
+### Direct relations between documents and other entities
 
 Document meta data contain a number of relations with other entities, like authors, editors or publishers. Confer to [[Documents in VIVO | Documents-in-VIVO]] to get an overview of these direct connections. Here, some contexts are discussed where documents contain certain kinds of information on things that are not immediately connected to the documents themselves.
 
@@ -98,3 +98,7 @@ The representation of entities in visual media is expressed with :[[depicts | de
 For instances of the class [[foaf | FOAF]]:Agent or its subclasses, there is a special pair of properties to link them with instances of the class [[obo | OBO]]:[[IAO_0000030 | Information-Content-Entity]] ('Information Content Entity') or its subclasses (including [[bibo | BIBO]]:[[Document | Document]]): [[vivo | VIVO]]:[[features | features]] and [[vivo | VIVO]]:[[featuredIn]]. These can be used to link persons, groups and organisations to documents where these entities appear.
 
 [[vivo | VIVO]]:[[featuredIn | featuredIn]] and its inverse property should be used to extend information about the instance; e.g. by information that is stored in some work of reference or on a dedicated web portal. For other relations, or if in doubt, :[[isMentioned | isMentioned]] and :[[isDepicted | isDepicted]] or their inverse properties should be used.
+
+### Citation
+
+An informal way of linking documents to other entities is provided by research references (:[[ResearchReference]]. This is explained in the section on [[research notes | Research-notes]].
