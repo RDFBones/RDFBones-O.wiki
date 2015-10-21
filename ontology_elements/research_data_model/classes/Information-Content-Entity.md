@@ -38,8 +38,11 @@ $List Words that might be used instead of the class name to describe the same th
 
 $List examples for instances of the class$
 
+-->
+
 ### Related pages
 
-$Give links to related pages in 'ontology_basics'.$
+[[Relating documents to other entities | Documents]]
 
--->
+[[How VIVO addresses documents and their relations to other entities | Documents-in-VIVO]]
+
