@@ -106,7 +106,7 @@ The following additional properties are offered for subclasses of [[bibo | BIBO]
 
 The following additional classes are needed to address documents in relation to skeletal collections:
 
-* :[[Transscription | Transcription]]
+* :[[Transcription | Transcription]]
 
 ### Object properties
 
