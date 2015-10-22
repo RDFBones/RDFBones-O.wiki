@@ -83,6 +83,8 @@ The following classes for various types of documents are available:
 
 ### Direct relations between documents and other entities
 
+[[/ontology_basics/images/RDFBones_Documents_ObjectProperties.png]]
+
 Document meta data contain a number of relations with other entities, like authors, editors or publishers. Confer to [[Documents in VIVO | Documents-in-VIVO]] to get an overview of these direct connections. Here, some contexts are discussed where documents contain certain kinds of information on things that are not immediately connected to the documents themselves.
 
 #### Textual documents about things
