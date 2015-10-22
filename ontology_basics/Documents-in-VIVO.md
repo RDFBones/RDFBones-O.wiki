@@ -1,5 +1,7 @@
 ## How VIVO addresses documents and their relations to other entities
 
+This page describes how [[VIVO | VIVO]] handles documents and explains how these concepts have been adapted for RDFBones. Confer the page on [[documents | Documents]] to read a concise guide to how to address documents in RDFBones.
+
 ### Classes
 
 The [[VIVO Ontology | VIVO]] contains the [[bibo | BIBO]]:[[Document | Document]] class with the following subclasses (classes that are not relevant to skeletal collections in brackets):
@@ -105,3 +107,9 @@ The following additional properties are offered for subclasses of [[bibo | BIBO]
 The following additional classes are needed to address documents in relation to skeletal collections:
 
 * :[[Transscription | Transcription]]
+
+### Object properties
+
+* :[[isMentioned | isMentioned]]
+* :[[depicts | depicts]]
+* :[[isDepicted | isDepicted]]
