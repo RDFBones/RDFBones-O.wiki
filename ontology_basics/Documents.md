@@ -103,4 +103,4 @@ For instances of the class [[foaf | FOAF]]:Agent or its subclasses, there is a s
 
 ### Citation
 
-An informal way of linking documents to other entities is provided by research references (:[[ResearchReference]]. This is explained in the section on [[research notes | Research-notes]].
+An informal way of linking documents to other entities is provided by research references (:[[ResearchReference]]). This is explained in the section on [[research notes | Research-notes]].
