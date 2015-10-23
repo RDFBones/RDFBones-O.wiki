@@ -58,7 +58,7 @@ The following classes for various types of documents are available:
 
 [[vivo | VIVO]]:Abstract (if not occurring as part of some other document)  
 [[vivo | VIVO]]:Translation  
-:[[Transcription | Transcription]]
+:[[Transcription | Transcription]]  
 [[bibo | BIBO]]:Excerpt  
     [[bibo | BIBO]]:Quote  
 [[bibo | BIBO]]:Note
