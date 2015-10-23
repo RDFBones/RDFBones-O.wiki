@@ -113,3 +113,5 @@ The following additional classes are needed to address documents in relation to 
 * :[[isMentioned | isMentioned]]
 * :[[depicts | depicts]]
 * :[[isDepicted | isDepicted]]
+* :[[transcriptionOf | transcriptionOf]]
+* :[[hasTranscription | hasTranscription]]
