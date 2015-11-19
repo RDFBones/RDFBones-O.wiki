@@ -45,4 +45,4 @@ The humerus, the radius, the ulna, the carpal bones, the metacarpal bones and th
 
 [[Anatomical model | Anatomical-model]]
 
-[[Skeletal region: upper limb | Skeletal-region:-upper limb]]
+[[Skeletal region: Bones of the upper limb | Skeletal-region:-Bones of the upper limb]]

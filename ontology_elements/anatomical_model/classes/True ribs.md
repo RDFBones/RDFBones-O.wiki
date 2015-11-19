@@ -1,4 +1,4 @@
-## True rib
+## True ribs
 
 [[fma | FMA]]FMA_7592
 
@@ -46,5 +46,7 @@ All true ribs.
 
 [[Anatomical model | Anatomical-model]]
 
-[[Skeletal regions: thoracic cage | Skeletal-regions:-thoracic cage]]
+[[Skeletal regions: Thoracic cage | Skeletal-regions:-Thoracic cage]]
+
+[[Bone groups: true ribs| Bone-groups:-True ribs]]
 
