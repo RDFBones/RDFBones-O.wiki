@@ -29,7 +29,7 @@ $List properties that have the element as their range.$
 
 ## Usage note
 
-The sacral vertebrae are the five vertebrae between the lumbar vertebrae and the coccyx. Use this class for all bones that are known to be part of the lumbar vertebrae, but which could not be identified exactly. 
+The sacral vertebrae are the five vertebrae between the lumbar vertebrae and the coccyx. These five fused vertebrae formed the sacral bone. Use this class for all bones that are known to be part of the lumbar vertebrae, but which could not be identified exactly. 
 
 ### Synonyms
 

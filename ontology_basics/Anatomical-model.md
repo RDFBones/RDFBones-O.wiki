@@ -12,8 +12,8 @@ The standard set of skeletal elements contains the following skeletal regions (g
 
 * [[Skull | Skeletal-region:-skull]]
 * [[Shoulder girdles | Skeletal-region:-shoulder-girdles]]
-* [[Upper limbs | Skeletal-region:-upper-limbs]]
+* [[Bones of the upper limb | Skeletal-region:-bones-of-the-upper-limbs]]
 * [[Vertebral column | Skeletal-region:-vertebral-column]]
-* [[Thoracic cage | Skeletal-region:-thoracic-cage]]
+* [[Thoracic bones | Skeletal-region:-thoracic-bones]]
 * [[Pelvic girdle | Skeletal-region:-pelvic-girdle]]
-* [[Lower limbs | Skeletal-region:-lower-limbs]]
+* [[Bones of the lower limb | Skeletal-region:-bones-of-the-lower-limbs]]
