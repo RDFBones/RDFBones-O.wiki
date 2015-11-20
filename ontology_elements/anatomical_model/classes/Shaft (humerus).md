@@ -41,9 +41,9 @@ latin:
 
 [[Anatomical model | Anatomical-model]]
 
-[[Skeletal region: Bones of the upper limb | Skeletal-region: Bones-of-the-upper-limb]]
+[[Skeletal region: Upper limbs | Skeletal-region:-Upper limbs]]
 
-[[Bone: Humerus  | Bone: Humerus]]
+[[Bone: Humerus  | Bone:-Humerus]]
 
-[[Bone features: Shaft (humerus) | Bone-features: Shaft-(humerus)]]
+[[Bone features: Shaft (humerus) | Bone-features:-Shaft (humerus)]]
 

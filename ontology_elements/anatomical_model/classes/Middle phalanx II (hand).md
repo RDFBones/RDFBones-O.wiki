@@ -46,10 +46,10 @@ The whole middle phalanx II.
 
 [[Anatomical model | Anatomical-model]]
 
-[[Skeletal regions: Bones of the Bones of the upper limb | Skeletal-regions:-upper limb]]
+[[Skeletal regions: Upper limbs | Skeletal-regions:-Upper limbs]]
 
 [[Bone groups: Bones of the hand  | Bone-groups:-Bones of the hand]]
 
 [[Bone subgroups: Middle phalanx (hand)| Bone-subgroups:-Middle phalanx (hand)]]
 
-[[Bone: Middle phalanx II (hand)| Bone:-Middle phalanx II (hand)]]
+[[Bone: Middle phalanx II (hand) | Bone:-Middle phalanx II (hand)]]

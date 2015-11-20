@@ -49,20 +49,6 @@
     * [[Coccygeal vertebra (Co2) | Coccygeal-vertebra-(Co2)]]
     * [[Coccygeal vertebra (Co3) | Coccygeal-vertebra-(Co3)]]
     * [[Coccygeal vertebra (Co4) | Coccygeal-vertebra-(Co4)]]
-  * [[True ribs | True-ribs]]
-    * [[True rib (1) | True-rib-(1)]]
-    * [[True rib (2) | True-rib-(2)]]
-    * [[True rib (3) | True-rib-(3)]]
-    * [[True rib (4) | True-rib-(4)]]
-    * [[True rib (5) | True-rib-(5)]]
-    * [[True rib (6) | True-rib-(6)]]
-    * [[True rib (7) | True-rib-(7)]]
-  * [[False ribs | False-ribs]]
-    * [[False rib (8) | False-rib-(8)]]
-    * [[False rib (9) | False-rib-(9)]]
-    * [[False rib (10) | False-rib-(10)]]
-    * [[False rib (11) | False-rib-(11)]]
-    * [[False rib (12) | False-rib-(12)]]
- 
+
 
 

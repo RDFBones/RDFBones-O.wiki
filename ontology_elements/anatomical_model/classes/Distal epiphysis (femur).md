@@ -40,9 +40,9 @@ latin:
 
 [[Anatomical model | Anatomical-model]]
 
-[[Skeletal region: Bones of the upper limb | Skeletal-region: Bones-of-the-upper-limb]]
+[[Skeletal region: Lower limbs | Skeletal-region:-Lower limbs]]
 
-[[Bone: Humerus  | Bone: Humerus]]
+[[Bone: Humerus | Bone:-Humerus]]
 
-[[Bone features: Distal epiphysis (femur)  | Bone-features: Distal epiphysis-(femur)]]
+[[Bone features: Distal epiphysis (femur) | Bone-features:-Distal epiphysis (femur)]]
 

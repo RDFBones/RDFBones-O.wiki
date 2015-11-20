@@ -29,7 +29,7 @@ $List properties that have the element as their range.$
 
 ## Usage note
 
-that connects to the pariatel bone
+
 
 ### Synonyms
 

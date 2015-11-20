@@ -50,5 +50,5 @@ The whole cuboid bone.
 
 [[Bone groups: Bones of the foot | Bone-groups:-Bones of the foot]]
 
-[[Bone: Cuboid bone | Bone-groups:-Cuboid-bone]]
+[[Bone: Cuboid bone | Bone:-Cuboid-bone]]
 

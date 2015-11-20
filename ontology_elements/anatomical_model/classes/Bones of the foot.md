@@ -46,7 +46,7 @@ All bones of the tarsus, the metatarsus and the phalanges.
 
 [[Anatomical model | Anatomical-model]]
 
-[[Skeletal regions: Bones of the lower limb | Skeletal-regions:-Bones of the lower limb]]
+[[Skeletal regions: Lower limbs | Skeletal-regions:-Lower limbs]]
 
-[[Bone groups: Ossa pedis | Bone-groups:-Ossa pedis]]
+[[Bone groups: Bones of the foot | Bone-groups:-Bones of the foot]]
 
