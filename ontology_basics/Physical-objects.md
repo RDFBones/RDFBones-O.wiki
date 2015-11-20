@@ -31,6 +31,6 @@ In the context of this ontology, these objects fall into four categories:
 
 **Other biological materials** are represented by instances of the class [[obo | OBO]]:[[ERO_0000020 | Biological-specimen]] ('Biological specimen'). As they are not in the focus of this ontology, no further classification is implemented.
 
-**Artifacts** are represented by the class [[crm | CIDOC_CRM]]:[[E22\_Man-Made_Object | E22_Man-Made_Object]]. There is a special class for :[[Replica | Replica]], for which a relation to the object that is represented can be established with the object property [[crm | CIDOC_CRM]]:[[P62\_depicts | P62_depicts]] (the [[CIDOC | CIDOC_CRM]] definition explicitly covers representation by means of three-dimensional objects).
+**Artifacts** are represented by the class [[crm | CIDOC_CRM]]:[[E22\_Man-Made_Object | Man-made-object]]. There is a special class for :[[Replica | Replica]], for which a relation to the object that is represented can be established with the object property [[crm | CIDOC_CRM]]:[[P62\_depicts | P62_depicts]] (the [[CIDOC | CIDOC_CRM]] definition explicitly covers representation by means of three-dimensional objects).
 
 There are detailed options for representing **documents**, outlined in [[Relating documents to other entities | Documents]].
