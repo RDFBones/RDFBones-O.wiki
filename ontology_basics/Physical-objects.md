@@ -27,7 +27,7 @@ In the context of this ontology, these objects fall into four categories:
 * artifacts
 * documents
 
-**Human remains** are addressed through the [[anatomical model | Anatomical-model]]. For skeletal remains, the smallest units that need to be addressed for identification are individual bones, represented by the class [[obo | OBO]]:[[FMA_6018 | BoneOrgan]] ('Bone organ'). Although even bones might be present in fragments, these are problematic to model, as their registration would be extremely time-consuming and there number might vary during handling.
+**Human remains** are addressed through the [[anatomical model | Anatomical-model]]. For skeletal remains, the smallest units that need to be addressed for identification are individual bones, represented by the class [[obo | OBO]]:[[FMA_6018 | Bone-organ]] ('Bone organ'). Although even bones might be present in fragments, these are problematic to model, as their registration would be extremely time-consuming and there number might vary during handling.
 
 **Other biological materials** are represented by instances of the class [[obo | OBO]]:[[ERO_0000020 | BiologicalSpecimen]] ('Biological specimen'). As they are not in the focus of this ontology, no further classification is implemented.
 

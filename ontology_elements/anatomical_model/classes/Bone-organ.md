@@ -1,4 +1,4 @@
-## $Class Name according to FMA label$
+## Bone organ
 
 [[obo | OBO]]:FMA_5018
 
