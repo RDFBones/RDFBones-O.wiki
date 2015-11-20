@@ -52,6 +52,6 @@ The whole proximal phalanx III.
 
 [[Bone subgroups: Proximal phalanx (hand) | Bone-subgroups:-Proximal phalanx (hand)]]
 
-[[Bone: Proximal phalanx III (hand) | Bone:-Proximal phalanx III (hand) ]]
+[[Bone: Proximal phalanx III (hand) | Bone:-Proximal phalanx III (hand)]]
 
 

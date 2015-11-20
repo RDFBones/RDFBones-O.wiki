@@ -52,5 +52,5 @@ The whole proximal phalanx II.
 
 [[Bone subgroups: Proximal phalanx (hand) | Bone-subgroups:-Proximal phalanx (hand)]]
 
-[[Bone: Proximal phalanx II (hand) | Bone:-Proximal phalanx II (hand) ]]
+[[Bone: Proximal phalanx II (hand) | Bone:-Proximal phalanx II (hand)]]
 

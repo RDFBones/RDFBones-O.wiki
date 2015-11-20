@@ -52,4 +52,4 @@ The whole proximal phalanx I.
 
 [[Bone subgroups: Proximal phalanx (hand) | Bone-subgroups:-Proximal phalanx (hand)]]
 
-[[Bone: Proximal phalanx I (hand)| Bone:-Proximal phalanx I (hand)]]
+[[Bone: Proximal phalanx I (hand) | Bone:-Proximal phalanx I (hand)]]

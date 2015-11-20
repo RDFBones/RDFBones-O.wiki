@@ -52,4 +52,4 @@ The whole proximal phalanx IV.
 
 [[Bone subgroups: Proximal phalanx (hand) | Bone-subgroups:-Proximal phalanx (hand)]]
 
-[[Bone: Proximal phalanx IV (hand) | Bone:-Proximal phalanx IV (hand) ]]
+[[Bone: Proximal phalanx IV (hand) | Bone:-Proximal phalanx IV (hand)]]
