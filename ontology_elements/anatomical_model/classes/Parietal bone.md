@@ -1,8 +1,22 @@
 ## Parietal bone
 
+### In general
+
 [[fma | FMA]]:FMA_9613
 
 [[galen | GALEN]]:ParietalBone
+
+### Left parietal bone
+
+[[fma | FMA]]:FMA_52789
+
+[[galen | GALEN]]:LeftParietalBone
+
+### Right parietal bone
+
+[[fma | FMA]]:FMA_52788
+
+[[galen | GALEN]]:RightParietalBone
 
 <!---
 This part is a comment and will not be visible until relations are researched.
@@ -29,7 +43,9 @@ $List properties that have the element as their range.$
 
 ## Usage note
 
-The parietal bones are located on each side of the skull just behind the frontal bone. Use this class for all bones that are known to be part of the parietal bones, but which could not be identified exactly. 
+The parietal bones are located on each side of the skull just behind the frontal bone.
+
+Use [[obo | OBO]]:FMA_9613 ('Parietal bone') for all bones that are known to be part of the parietal bones, but for which laterality could not be identified exactly. Use [[obo | OBO]]:FMA_52789 ('Left parietal bone') and [[obo | OBO]]:FMA_52788 ('Right parietal bone') for bones of known laterality.
 
 ### Synonyms
 
@@ -40,7 +56,8 @@ latin: Os parietale
 Bone fragment from the parietal bones.
 
 All parietal bones.
- 
+
+A fragment from the left parietal bone.
 
 ### Related pages
 
