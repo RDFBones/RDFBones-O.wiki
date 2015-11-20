@@ -29,7 +29,7 @@ In the context of this ontology, these objects fall into four categories:
 
 **Human remains** are addressed through the [[anatomical model | Anatomical-model]]. For skeletal remains, the smallest units that need to be addressed for identification are individual bones, represented by the class [[obo | OBO]]:[[FMA_6018 | Bone-organ]] ('Bone organ'). Although even bones might be present in fragments, these are problematic to model, as their registration would be extremely time-consuming and there number might vary during handling.
 
-**Other biological materials** are represented by instances of the class [[obo | OBO]]:[[ERO_0000020 | BiologicalSpecimen]] ('Biological specimen'). As they are not in the focus of this ontology, no further classification is implemented.
+**Other biological materials** are represented by instances of the class [[obo | OBO]]:[[ERO_0000020 | Biological-specimen]] ('Biological specimen'). As they are not in the focus of this ontology, no further classification is implemented.
 
 **Artifacts** are represented by the class [[crm | CIDOC_CRM]]:[[E22\_Man-Made_Object | E22_Man-Made_Object]]. There is a special class for :[[Replica | Replica]], for which a relation to the object that is represented can be established with the object property [[crm | CIDOC_CRM]]:[[P62\_depicts | P62_depicts]] (the [[CIDOC | CIDOC_CRM]] definition explicitly covers representation by means of three-dimensional objects).
 
