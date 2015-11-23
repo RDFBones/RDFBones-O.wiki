@@ -32,6 +32,8 @@ The following sections provide specific information on how to model certain kind
 
 [[Addressing objects in collections and other related contexts | Physical-objects]]
 
+[[Identification and Reference Systems | CRIDs]]
+
 [[Describing organisational structures | Organisational-structures]]
 
 [[Describing organisation, funding and personnel related to research | Research-Projects]]
