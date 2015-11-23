@@ -1,16 +1,36 @@
 ## Addressing objects in collections and other related contexts
 
-The physical objects to be addressed in the context of the ontology fall into two categories:
+In addition to skeletal remains, skeletal collections may contain other types of objects that bear some type of relation to these. Also, objects from outside the collection might be relevant for research conducted on collection objects. Typically, such items might incorporate the following:
 
-1. Objects belonging to a skeletal collection (collection objects)
-2. All other kinds of objects that are somehow relevant to collection objects
+* other types of human remains
+  * mummified bodies and body parts
+  * wet specimens
+  * histological specimen
+* other biological materials
+  * animal bodies and body parts (e.g. recovered from graves or mistaken for human remains)
+  * plants and plant remains (e.g. recovered from graves)
+* artifacts
+  * archaeological artifacts (e.g. burial objects that were excavated together with skeletons from graves)
+  * ethnological artifacts
+* replica (e.g. casts)
+  * of human remains
+  * of artifacts
+* models (e.g. of anatomical or pathological structures for didactic purposes)
+* documents
 
-Both these groups can contain objects of various kinds and can be made of various materials. Objects in skeletal collections (category 1) need not be some sort of skeletal material. Collections may also contain copies of skeletal elements (e.g. casts or 3D printouts), photographs, other anatomical specimen, anatomical models and other objects. Collections objects do not even have to be physical objects at all. It is conceivable that a repository for CT or surface scans (cf. [NESPOS](https://www.nespos.org) for example) would use the ontology to document research on their datasets.
+[[/ontology_basics/images/RDFBones_Physical-objects.png]]
 
-[[/ontology_basics/images/NetworkGraph_ObjectsClasses.png]]
+In the context of this ontology, these objects fall into four categories:
 
-Objects belonging to skeletal collections constitute the class [["Provided Cultural Heritage Object" | ProvidedCHO]] (a term borrowed from the [[EDM | EDM]]). Membership in this class implies that the described object or set of objects is listed as one item in a collection's inventory. It does not make any assumptions about the materiality of the described entities.
+* human remains
+* other biological materials
+* artifacts
+* documents
 
-Physical objects in general, on the other hand, belong to the class [[Physical Thing | PhysicalThing]]. Membership in this class implies that the described entities are persistent, physical objects that can be kept over larger time spans for later reference. However, it does not make any assumption about the status of an object. Entities described by this class can be part of skeletal collections or not. They can be of scientific value, documents in a body of object doucmentation or tools used in research. Dead tissue is described as a physical thing, while persons or other living organisms do not fall into this category.
+**Human remains** are addressed through the [[anatomical model | Anatomical-model]]. For skeletal remains, the smallest units that need to be addressed for identification are individual bones, represented by the class [[obo | OBO]]:[[FMA_6018 | Bone-organ]] ('Bone organ'). Although even bones might be present in fragments, these are problematic to model, as their registration would be extremely time-consuming and there number might vary during handling.
 
-Note that there is no semantic relation between the classes [[Physical Thing | PhysicalThing]] and [[Provided Cultural Heritage Object | ProvidedCHO]]. As outlined above, they describe independent concepts, and collection membership and materiality have to be assigned separately. A relation should not be assumed just because most collection objects are physical things.
+**Other biological materials** are represented by instances of the class [[obo | OBO]]:[[ERO_0000020 | Biological-specimen]] ('Biological specimen'). As they are not in the focus of this ontology, no further classification is implemented.
+
+**Artifacts** are represented by the class [[crm | CIDOC-CRM]]:[[E22\_Man-Made_Object | Man-made-object]]. There is a special class for :[[Replica | Replica]], for which a relation to the object that is represented can be established with the object property :[[represents | represents]].
+
+There are detailed options for representing **documents**, outlined in [[Relating documents to other entities | Documents]].
