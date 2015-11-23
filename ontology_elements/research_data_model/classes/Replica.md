@@ -45,4 +45,4 @@ copy
 
 ### Related pages
 
-[[Addressing objects in collections and other related contexts | Physical-objects.md]]
+[[Addressing objects in collections and other related contexts | Physical-objects]]
