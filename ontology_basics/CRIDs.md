@@ -11,7 +11,7 @@ Skeletal material and other [[objects | Physical-objects]] are commonly referenc
 * planum, quadrant, profile,find or feature (e.g. grave) numbers from archaeological excavations
 * forensic case numbers
 
-Drawing on a solution from the [[OBO | OBO]] Information Artefact Ontology (IAO), all these systems are represented by 'centrally registered identifiers' (CRIDs). An [[obo | OBO]]:IAO\_0000578 ('centrally registered identifier') is defined by an [[obo | OBO]]:IAO_0000579 ('centrally registered identifier registry') and has an [[obo | OBO]]:IAO\_0000577 ('centrally registered identifier symbol'). It represents an abstract entity that might be constituted of various objects. This relation is expressed with the [[obo | OBO]]:[[IAO\_0000136 | is-about]] ('is about') property.
+Drawing on a solution from the [[OBO | OBO]] Information Artefact Ontology (IAO), all these systems are represented by 'centrally registered identifiers' (CRIDs). An [[obo | OBO]]:IAO\_0000578 ('centrally registered identifier') is defined by an [[obo | OBO]]:IAO_0000579 ('centrally registered identifier registry') and has an [[obo | OBO]]:IAO\_0000577 ('centrally registered identifier symbol'). It represents an abstract entity that might be constituted of various objects. This relation is expressed with the [[obo | OBO]]:[[IAO_0000136 | is-about]] ('is about') property.
 
 The [[OBI | OBI]] introduces subclasses of [[obo | OBO]]:IAO\_0000577 ('centrally registered identifier symbol') to mark specific types of Identifiers.
 
