@@ -1,6 +1,6 @@
 ## Identification and referencing systems
 
-[[/ontology_basics/images/RDFBones_CRIDs.png]
+[[/ontology_basics/images/RDFBones_CRIDs.png]]
 
 Skeletal material and other [[objects | Physical-objects]] are commonly referenced in or related to various systems of ordering:
 
