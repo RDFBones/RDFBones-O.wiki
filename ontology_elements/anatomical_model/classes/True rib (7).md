@@ -50,5 +50,5 @@ The whole true rib (7).
 
 [[Bone groups: True ribs | Bone-groups:-True ribs]]
 
-[[Bone: True rib (7) | Bone-groups:-True rib (7)]]
+[[Bone: True rib (7) | Bone:-True rib (7)]]
 

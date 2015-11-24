@@ -37,6 +37,9 @@ latin: Squama occipitalis
 
 ### Examples
 
+Bone fragment from the squamous part of occipital bone.
+
+The whole squamous part of occipital bone.
  
 ### Related pages
 

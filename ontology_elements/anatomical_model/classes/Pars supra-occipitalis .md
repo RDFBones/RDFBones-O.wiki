@@ -48,5 +48,7 @@ latin:
 
 [Bone: Occipital bone | Bone:-Occipital bone]]
 
-[[Bone features: Pars supra occipitalis | Bone-features:-Pars supra occipitalis]]
+[[Bone features: Pars squama | Bone-features:-Pars squama]]
+
+[[Bone feature subgroups: Pars supra occipitalis | Bone-feature-subgroups:-Pars supra occipitalis]]
 

@@ -1,5 +1,8 @@
 * [[Thoracic bones | Thoracic-bones]]
   * [[Sternum | Sternum]]
+    * [[Manubrium sterni | Manubrium sterni]]
+    * [[Body of sternum | Body of sternum]]
+    * [[Xiphoid process | Xiphoid process]]
   * [[True ribs | True-ribs]]
     * [[True rib (1) | True-rib-(1)]]
     * [[True rib (2) | True-rib-(2)]]
