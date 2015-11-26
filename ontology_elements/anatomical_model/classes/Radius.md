@@ -45,6 +45,6 @@ The whole radius.
 
 [[Anatomical model | Anatomical-model]]
 
-[[Skeletal region: Upper limbs | Skeletal-region:-Upper limbs]]
+[[Skeletal region: Upper limbs | Skeletal-region:-Upper-limbs]]
 
 [[Bone: Radius  | Bone-groups:-Radius]]

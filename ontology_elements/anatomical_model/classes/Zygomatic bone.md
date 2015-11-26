@@ -48,8 +48,8 @@ The whole zygomatic bone.
 
 [[Skeletal regions: Skull | Skeletal-regions:-Skull]]
 
-[[Bone groups: Facial bone | Bone-groups:-Facial bone]]
+[[Bone groups: Facial bone | Bone-groups:-Facial-bone]]
 
-[[Bone: Zygomatic bone | Bone:-Zygomatic bone]]
+[[Bone: Zygomatic bone | Bone:-Zygomatic-bone]]
 
 

@@ -46,5 +46,5 @@ The zygomatic bone, the nasal bone, the maxillae and the mandible.
 
 [[Skeletal regions: Skull | Skeletal-regions:-Skull]]
 
-[[Bone groups: Facial bones | Bone-groups:-Facial bones]]
+[[Bone groups: Facial bones | Bone-groups:-Facial-bones]]
 

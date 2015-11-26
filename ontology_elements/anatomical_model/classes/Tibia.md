@@ -45,7 +45,7 @@ The whole tibia.
 
 [[Anatomical model | Anatomical-model]]
 
-[[Skeletal region:  Lower limbs | Skeletal-region:-Lower limbs]]
+[[Skeletal region:  Lower limbs | Skeletal-region:-Lower-limbs]]
 
 [[Bone: Tibia  | Bone-groups:-Tibia]]
 

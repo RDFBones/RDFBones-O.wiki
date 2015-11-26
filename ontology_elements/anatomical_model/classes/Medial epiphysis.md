@@ -45,5 +45,5 @@ latin:
 
 [[Bone: Clavicle  | Bone:-Clavicle]]
 
-[[Bone features: Medial epiphysis | Bone-features:-Medial epiphysis]]
+[[Bone features: Medial epiphysis | Bone-features:-Medial-epiphysis]]
 

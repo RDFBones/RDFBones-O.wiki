@@ -40,8 +40,8 @@ latin:
 
 [[Anatomical model | Anatomical-model]]
 
-[[Skeletal region: Upper limbs | Skeletal-region:-Upper limbs]]
+[[Skeletal region: Upper limbs | Skeletal-region:-Upper-limbs]]
 
 [[Bone: Ulna  | Bone-groups:-Ulna]]
 
-[[Bone features: Proximal epiphysis (ulna) | Bone-features:-Proximal epiphysis (ulna)]]
+[[Bone features: Proximal epiphysis (ulna) | Bone-features:-Proximal-epiphysis-(ulna)]]

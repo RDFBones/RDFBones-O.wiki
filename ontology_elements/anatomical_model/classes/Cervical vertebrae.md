@@ -46,7 +46,7 @@ All cervical vertebrae.
 
 [[Anatomical model | Anatomical-model]]
 
-[[Skeletal regions: Vertebral column | Skeletal-regions:-Vertebral column]]
+[[Skeletal regions: Vertebral column | Skeletal-regions:-Vertebral-column]]
 
-[[Bone groups: Cervical vertebra | Bone-groups:-Cervical vertebra]]
+[[Bone groups: Cervical vertebra | Bone-groups:-Cervical-vertebra]]
 

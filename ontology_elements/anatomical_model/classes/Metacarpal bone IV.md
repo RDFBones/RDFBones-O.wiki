@@ -45,10 +45,10 @@ The whole metacarpal bone IV.
 
 [[Anatomical model | Anatomical-model]]
 
-[[Skeletal regions: Upper limbs | Skeletal-regions:-Upper limbs]]
+[[Skeletal regions: Upper limbs | Skeletal-regions:-Upper-limbs]]
 
-[[Bone groups: Bones of the hand  | Bone-groups:-Bones of the hand]]
+[[Bone groups: Bones of the hand  | Bone-groups:-Bones-of-the-hand]]
 
-[[Bone subgroups: Metacarpal bones | Bone-subgroups:-Metacarpal bones]]
+[[Bone subgroups: Metacarpal bones | Bone-subgroups:-Metacarpal-bones]]
 
-[[Bone: Metacarpal bone IV| Bone:-Metacarpal bone IV]]
+[[Bone: Metacarpal bone IV| Bone:-Metacarpal-bone-IV]]

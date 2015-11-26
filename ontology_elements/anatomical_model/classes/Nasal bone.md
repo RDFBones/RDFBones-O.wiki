@@ -50,7 +50,7 @@ The whole nasal bone.
 
 [[Skeletal regions: Skull | Skeletal-regions:-Skull]]
 
-[[Bone groups: Facial bones  | Bone-groups:-Facial bones]]
+[[Bone groups: Facial bones  | Bone-groups:-Facial-bones]]
 
-[[Bone: Nasal bone  | Bone-groups:-Nasal bone]]
+[[Bone: Nasal bone  | Bone-groups:-Nasal-bone]]
 

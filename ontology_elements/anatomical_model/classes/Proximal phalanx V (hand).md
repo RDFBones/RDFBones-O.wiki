@@ -46,10 +46,10 @@ The whole proximal phalanx V.
 
 [[Anatomical model | Anatomical-model]]
 
-[[Skeletal regions: Upper limbs | Skeletal-regions:-Upper limbs]]
+[[Skeletal regions: Upper limbs | Skeletal-regions:-Upper-limbs]]
 
-[[Bone groups: Bones of the hand  | Bone-groups:-Bones of the hand]]
+[[Bone groups: Bones of the hand  | Bone-groups:-Bones-of-the-hand]]
 
-[[Bone subgroups: Proximal phalanx (hand) | Bone-subgroups:-Proximal phalanx (hand)]]
+[[Bone subgroups: Proximal phalanx (hand) | Bone-subgroups:-Proximal-phalanx-(hand)]]
 
-[[Bone: Proximal phalanx V (hand) | Bone:-Proximal phalanx V (hand)]]
+[[Bone: Proximal phalanx V (hand) | Bone:-Proximal-phalanx-V-(hand)]]

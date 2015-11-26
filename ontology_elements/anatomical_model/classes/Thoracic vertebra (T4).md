@@ -47,9 +47,9 @@ The whole thoracic vertebra (T4).
 
 [[Anatomical model | Anatomical-model]]
 
-[[Skeletal regions: Vertebrae column | Skeletal-regions:-Vertebrae column]]
+[[Skeletal regions: Vertebrae column | Skeletal-regions:-Vertebrae-column]]
 
-[[Bone groups: Thoracic vertebrae  | Bone-groups:-Thoracic vertebrae]]
+[[Bone groups: Thoracic vertebrae  | Bone-groups:-Thoracic-vertebrae]]
 
-[[Bone: Thoracic vertebra (T4)  | Bone-groups:-Thoracic vertebra (T4)]]
+[[Bone: Thoracic vertebra (T4)  | Bone-groups:-Thoracic-vertebra-(T4)]]
 

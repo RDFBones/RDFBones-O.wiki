@@ -19,7 +19,6 @@
     * [[Mandible | Mandible]]
     * [[Nasal Bone | Nasal-bone]]
   * [[Sutura mendosa | Sutura mendosa]]
-  * [[Metopic fontanelle | Metopic fontanelle]]
   * [[Anterior fontanelle | Anterior fontanelle]]
   * [[Sphenoid fontanelle | Sphenoid fontanelle]]
   * [[Mastoid fontanelle | Mastoid fontanelle]]

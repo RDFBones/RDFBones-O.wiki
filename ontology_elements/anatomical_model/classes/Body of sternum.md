@@ -45,10 +45,10 @@ The whole body of sternum.
 
 [[Anatomical model | Anatomical-model]]
 
-[[Skeletal region: Thoracic bones | Skeletal-region:-Thoracic bones]
+[[Skeletal region: Thoracic bones | Skeletal-region:-Thoracic-bones]
 
 [[Bone groups: Sternum  | Bone-groups:-Sternum]]
 
-[[Bone: Body of sternum   | Bone:-Body of sternum]]
+[[Bone: Body of sternum   | Bone:-Body-of-sternum]]
 
 

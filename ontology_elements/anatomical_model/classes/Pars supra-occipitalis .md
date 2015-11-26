@@ -44,11 +44,11 @@ latin:
 
 [[Skeletal regions: Skull | Skeletal-regions:-Skull]]
 
-[[Bone groups: Cranial bones | Bone-groups:-Cranial bones]]
+[[Bone groups: Cranial bones | Bone-groups:-Cranial-bones]]
 
-[Bone: Occipital bone | Bone:-Occipital bone]]
+[[Bone: Occipital bone | Bone:-Occipital-bone]]
 
-[[Bone features: Pars squama | Bone-features:-Pars squama]]
+[[Bone features: Pars squama | Bone-features:-Pars-squama]]
 
-[[Bone feature subgroups: Pars supra occipitalis | Bone-feature-subgroups:-Pars supra occipitalis]]
+[[Bone feature subgroups: Pars supra-occipital | Bone-feature-subgroups:-Pars-supra-occipital]]
 

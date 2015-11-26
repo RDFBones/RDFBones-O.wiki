@@ -46,7 +46,7 @@ The Ilium, the ischium and the pubis.
 
 [[Anatomical model | Anatomical-model]]
 
-[[Skeletal regions: Pelvic girdle | Skeletal-regions:-Pelvic girdle]]
+[[Skeletal regions: Pelvic girdle | Skeletal-regions:-Pelvic-girdle]]
 
-[[Bone groups: Hip bone | Bone-groups:-hip bone]]
+[[Bone groups: Hip bone | Bone-groups:-Hip-bone]]
 

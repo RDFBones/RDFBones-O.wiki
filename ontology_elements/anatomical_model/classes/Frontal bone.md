@@ -48,7 +48,7 @@ The whole frontal bone.
 
 [[Skeletal regions: Skull | Skeletal-regions:-Skull]]
 
-[[Bone groups: Cranial bones  | Bone-groups:-Cranial bones]]
+[[Bone groups: Cranial bones  | Bone-groups:-Cranial-bones]]
 
-[[Bone: Frontal bone  | Bone:-Frontal bone]]
+[[Bone: Frontal bone  | Bone:-Frontal-bone]]
 

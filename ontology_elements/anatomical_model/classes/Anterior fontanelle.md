@@ -46,8 +46,8 @@ latin: Fonticulus anterior
 
 [[Skeletal regions: Skull | Skeletal-regions:-Skull]]
 
-[[Bone groups: Cranial bones  | Bone-groups: Cranial-bones]]
+[[Bone groups: Cranial bones  | Bone-groups:-Cranial-bones]]
 
-[[Bone features: Anterior fontanelle  | Bone-features: Anterior-fontanelle]]
+[[Bone features: Anterior fontanelle  | Bone-features:-Anterior-fontanelle]]
 
 

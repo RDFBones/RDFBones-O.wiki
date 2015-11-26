@@ -48,8 +48,8 @@ The whole sphenoid bone.
 
 [[Skeletal regions: Skull | Skeletal-regions:-Skull]]
 
-[[Bone groups: Cranial bones | Bone-groups:-Cranial bones]]
+[[Bone groups: Cranial bones | Bone-groups:-Cranial-bones]]
 
-[[Bone: Sphenoid bone | Bone:-Sphenoid bone]]
+[[Bone: Sphenoid bone | Bone:-Sphenoid-bone]]
 
 

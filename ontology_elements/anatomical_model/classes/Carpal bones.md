@@ -48,6 +48,6 @@ All Carpal bones.
 
 [[Skeletal regions: Upper limbs | Skeletal-regions:-Upper limbs]]
 
-[[Bone groups: Bones of the hand  | Bone-groups:-Bones of the hand ]]
+[[Bone groups: Bones of the hand  | Bone-groups:-Bones-of-the-hand]]
 
-[[Bone subgroups: Carpal bones | Bone-subgroups:-Carpal bones]]
+[[Bone subgroups: Carpal bones | Bone-subgroups:-Carpal-bones]]

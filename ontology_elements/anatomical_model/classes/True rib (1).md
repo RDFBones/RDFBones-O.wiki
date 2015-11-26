@@ -46,10 +46,10 @@ The whole true rib (1).
 
 [[Anatomical model | Anatomical-model]]
 
-[[Skeletal regions: Thoracic cage | Skeletal-regions:-Thoracic cage]]
+[[Skeletal regions: Thoracic cage | Skeletal-regions:-Thoracic-cage]]
 
-[[Bone groups: True ribs | Bone-groups:-True ribs]]
+[[Bone groups: True ribs | Bone-groups:-True-ribs]]
 
-[[Bone: True rib (1) | Bone:-True rib (1)]]
+[[Bone: True rib (1) | Bone:-True-rib-(1)]]
 
 

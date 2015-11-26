@@ -46,5 +46,5 @@ latin:
 
 [[Bone: Clavicle  | Bone:-Clavicle]]
 
-[[Bone features: Primary center  | Bone-features:-Primary center]]
+[[Bone features: Primary center  | Bone-features:-Primary-center]]
 

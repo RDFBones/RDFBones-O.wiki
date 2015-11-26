@@ -48,5 +48,5 @@ The ethmoid bone, the frontal bone, the occipital bone, the parietal bones,the s
 
 [[Skeletal regions: Skull | Skeletal-regions:-Skull]]
 
-[[Bone groups: Cranial bones | Bone-groups:-Cranial bones]]
+[[Bone groups: Cranial bones | Bone-groups:-Cranial-bones]]
 

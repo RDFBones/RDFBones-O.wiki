@@ -45,6 +45,6 @@ The whole humerus.
 
 [[Anatomical model | Anatomical-model]]
 
-[[Skeletal region: Upper limbs | Skeletal-region:-Upper limbs]]
+[[Skeletal region: Upper limbs | Skeletal-region:-Upper-limbs]]
 
 [[Bone: Humerus  | Bone-groups:-Humerus]]

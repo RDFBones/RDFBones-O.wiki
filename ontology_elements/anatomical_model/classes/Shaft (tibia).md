@@ -40,7 +40,7 @@ latin:
 
 [[Anatomical model | Anatomical-model]]
 
-[[Skeletal region: Lower limbs | Skeletal-region:-Lower limbs]]
+[[Skeletal region: Lower limbs | Skeletal-region:-Lower-limbs]]
 
-[[Bone: Shaft (tibia) | Bone-groups:-Shaft (tibia)]]
+[[Bone: Shaft (tibia) | Bone-groups:-Shaft-(tibia)]]
 

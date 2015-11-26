@@ -47,9 +47,9 @@ The whole sacral vertebra (S1).
 
 [[Anatomical model | Anatomical-model]]
 
-[[Skeletal regions: Vertebrae column | Skeletal-regions:-Vertebrae column]]
+[[Skeletal regions: Vertebrae column | Skeletal-regions:-Vertebrae-column]]
 
-[[Bone groups: Sacral vertebrae  | Bone-groups:-Sacral vertebrae]]
+[[Bone groups: Sacral vertebrae  | Bone-groups:-Sacral-vertebrae]]
 
-[[Bone: Sacral vertebra (S1)  | Bone-groups:-Sacral vertebra (S1)]]
+[[Bone: Sacral vertebra (S1)  | Bone-groups:-Sacral-vertebra-(S1)]]
 

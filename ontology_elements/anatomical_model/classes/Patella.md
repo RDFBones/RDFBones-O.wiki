@@ -45,7 +45,7 @@ The whole patella.
 
 [[Anatomical model | Anatomical-model]]
 
-[[Skeletal region: Lower limbs | Skeletal-region:-Lower limbs]]
+[[Skeletal region: Lower limbs | Skeletal-region:-Lower-limbs]]
 
 [[Bone: Patella | Bone-groups:-Patella]]
 

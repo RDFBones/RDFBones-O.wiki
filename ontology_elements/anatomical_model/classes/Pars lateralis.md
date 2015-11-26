@@ -45,11 +45,11 @@ The whole pars lateralis.
 
 [[Anatomical model | Anatomical-model]]
 
-[[Skeletal regions: Skull | Skeletal-regions: Skull]]
+[[Skeletal regions: Skull | Skeletal-regions:-Skull]]
 
-[[Bone groups: Cranial bones | Bone-groups: Cranial-bones]]
+[[Bone groups: Cranial bones | Bone-groups:-Cranial-bones]]
 
-[Bone: Occipital bone | Bone: Occipital-bone]]
+[Bone: Occipital bone | Bone:-Occipital-bone]]
 
-[[Bone features: Pars lateralis | Bone-features: Pars-lateralis]]
+[[Bone features: Pars lateralis | Bone-features:-Pars-lateralis]]
 

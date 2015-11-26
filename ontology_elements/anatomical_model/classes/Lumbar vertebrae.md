@@ -46,7 +46,7 @@ All lumbar vertebrae.
 
 [[Anatomical model | Anatomical-model]]
 
-[[Skeletal regions: Vertebral column | Skeletal-regions:-Vertebral column]]
+[[Skeletal regions: Vertebral column | Skeletal-regions:-Vertebral-column]]
 
-[[Bone groups: Lumbar vertebra | Bone-groups:-Lumbar vertebra]]
+[[Bone groups: Lumbar vertebrae | Bone-groups:-Lumbar-vertebrae]]
 

@@ -47,9 +47,9 @@ The whole thoracic vertebra (T10).
 
 [[Anatomical model | Anatomical-model]]
 
-[[Skeletal regions: Vertebrae column | Skeletal-regions:-Vertebrae column]]
+[[Skeletal regions: Vertebrae column | Skeletal-regions:-Vertebrae-column]]
 
-[[Bone groups: Thoracic vertebrae  | Bone-groups:-Thoracic vertebrae]]
+[[Bone groups: Thoracic vertebrae  | Bone-groups:-Thoracic-vertebrae]]
 
-[[Bone: Thoracic vertebra (T10)  | Bone-groups:-Thoracic vertebra (T10)]]
+[[Bone: Thoracic vertebra (T10)  | Bone-groups:-Thoracic-vertebra-(T10)]]
 

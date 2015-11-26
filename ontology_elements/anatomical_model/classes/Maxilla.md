@@ -50,7 +50,7 @@ The whole maxilla.
 
 [[Skeletal regions: Skull | Skeletal-regions:-Skull]]
 
-[[Bone groups: Facial bones  | Bone-groups:-Facial bones]]
+[[Bone groups: Facial bones  | Bone-groups:-Facial-bones]]
 
 [[Bone: Maxilla  | Bone-groups:-Maxilla]]
 

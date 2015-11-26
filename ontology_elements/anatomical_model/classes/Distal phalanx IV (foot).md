@@ -45,10 +45,10 @@ The whole phalanx bones IV.
 
 [[Anatomical model | Anatomical-model]]
 
-[[Skeletal regions: Lower limbs | Skeletal-regions:-Lower limbs]]
+[[Skeletal regions: Lower limbs | Skeletal-regions:-Lower-limbs]]
 
-[[Bone groups: Bones of the foot  | Bone-groups:-Bones of the foot]]
+[[Bone groups: Bones of the foot  | Bone-groups:-Bones-of-the-foot]]
 
-[[Bone subgroups: Distal phalanx (foot) | Bone-subgroups:-Distal phalanx (foot)]]
+[[Bone subgroups: Distal phalanx (foot) | Bone-subgroups:-Distal-phalanx-(foot)]]
 
-[[Bone: Distal phalanx IV (foot) | Bone:-Distal phalanx IV (foot)]]
+[[Bone: Distal phalanx IV (foot) | Bone:-Distal-phalanx-IV-(foot)]]

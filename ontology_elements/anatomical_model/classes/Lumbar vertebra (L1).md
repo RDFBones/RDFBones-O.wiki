@@ -47,9 +47,9 @@ The whole lumbar vertebra (L1).
 
 [[Anatomical model | Anatomical-model]]
 
-[[Skeletal regions: Vertebrae column | Skeletal-regions:-Vertebrae column]]
+[[Skeletal regions: Vertebrae column | Skeletal-regions:-Vertebrae-column]]
 
-[[Bone groups: Lumbar vertebrae  | Bone-groups:-Lumbar vertebrae]]
+[[Bone groups: Lumbar vertebrae  | Bone-groups:-Lumbar-vertebrae]]
 
-[[Bone: Lumbar vertebra (L1)  | Bone-groups:-Lumbar vertebra (L1)]]
+[[Bone: Lumbar vertebra (L1)  | Bone-groups:-Lumbar-vertebra-(L1)]]
 

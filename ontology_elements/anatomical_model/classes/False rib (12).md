@@ -46,9 +46,9 @@ The whole false rib (12).
 
 [[Anatomical model | Anatomical-model]]
 
-[[Skeletal regions: Thoracic cage | Skeletal-regions:-Thoracic cage]]
+[[Skeletal regions: Thoracic cage | Skeletal-regions:-Thoracic-cage]]
 
-[[Bone groups: False ribs | Bone-groups:-False ribs]]
+[[Bone groups: False ribs | Bone-groups:-False-ribs]]
 
-[[Bone: False rib (12) | Bone:-False rib (12)]]
+[[Bone: False rib (12) | Bone:-False-rib-(12)]]
 

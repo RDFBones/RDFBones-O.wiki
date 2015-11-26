@@ -46,8 +46,8 @@ latin:
 
 [[Skeletal regions: Skull | Skeletal-regions:-Skull]]
 
-[[Bone groups: Cranial bones  | Bone-groups: Cranial-bones]]
+[[Bone groups: Cranial bones  | Bone-groups:-Cranial-bones]]
 
-[[Bone features: Sagittal fontanelle| Bone-features: Sagittal-fontanelle]]
+[[Bone features: Sagittal fontanelle| Bone-features:-Sagittal-fontanelle]]
 
 

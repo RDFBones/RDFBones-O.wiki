@@ -45,6 +45,6 @@ The coxal bone, the sacrum and the coccyx.
 
 [[Anatomical model | Anatomical-model]]
 
-[[Skeletal region: Pelvic girdle | Skeletal-region:-Pelvic girdle]]
+[[Skeletal region: Pelvic girdle | Skeletal-region:-Pelvic-girdle]]
 
 

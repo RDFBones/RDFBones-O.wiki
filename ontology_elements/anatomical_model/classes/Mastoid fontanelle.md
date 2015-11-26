@@ -44,8 +44,8 @@ latin:
 
 [[Skeletal regions: Skull | Skeletal-regions:-Skull]]
 
-[[Bone groups: Cranial bones  | Bone-groups: Cranial-bones]]
+[[Bone groups: Cranial bones  | Bone-groups:-Cranial-bones]]
 
-[[Bone features: Mastoid fontanelle | Bone-features: Mastoid-fontanelle]]
+[[Bone features: Mastoid fontanelle | Bone-features:-Mastoid-fontanelle]]
 
 

@@ -47,9 +47,9 @@ The whole sacral vertebra (S2).
 
 [[Anatomical model | Anatomical-model]]
 
-[[Skeletal regions: Vertebrae column | Skeletal-regions:-Vertebrae column]]
+[[Skeletal regions: Vertebrae column | Skeletal-regions:-Vertebrae-column]]
 
-[[Bone groups: Sacral vertebrae  | Bone-groups:-Sacral vertebrae]]
+[[Bone groups: Sacral vertebrae  | Bone-groups:-Sacral-vertebrae]]
 
-[[Bone: Sacral vertebra (S2)  | Bone-groups:-Sacral vertebra (S2)]]
+[[Bone: Sacral vertebra (S2)  | Bone-groups:-Sacral-vertebra-(S2)]]
 

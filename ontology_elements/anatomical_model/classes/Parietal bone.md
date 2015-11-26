@@ -65,7 +65,7 @@ A fragment from the left parietal bone.
 
 [[Skeletal regions: Skull | Skeletal-regions:-Skull]]
 
-[[Bone groups: Cranial bone | Bone-groups:-Cranial bone]]
+[[Bone groups: Cranial bone | Bone-groups:-Cranial-bone]]
 
-[[Bone: Parietal bone  | Bone-groups:-Parietal bone]]
+[[Bone: Parietal bone  | Bone-groups:-Parietal-bone]]
 

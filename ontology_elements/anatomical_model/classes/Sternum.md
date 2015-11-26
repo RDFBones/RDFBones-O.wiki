@@ -45,7 +45,7 @@ The whole sternum.
 
 [[Anatomical model | Anatomical-model]]
 
-[[Skeletal region: Thoracic bones | Skeletal-region:-Thoracic bones]
+[[Skeletal region: Thoracic bones | Skeletal-region:-Thoracic-bones]
 
 [[Bone groups: Sternum  | Bone-groups:-Sternum]]
 

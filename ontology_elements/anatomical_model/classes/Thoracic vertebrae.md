@@ -46,7 +46,7 @@ All thoracic vertebrae.
 
 [[Anatomical model | Anatomical-model]]
 
-[[Skeletal regions: vertebral column | Skeletal-regions:-vertebral column]]
+[[Skeletal regions: Vertebral column | Skeletal-regions:-Vertebral-column]]
 
-[[Bone groups: Thoracic vertebrae| Bone-groups:-Thoracic vertebrae]]
+[[Bone groups: Thoracic vertebrae| Bone-groups:-Thoracic-vertebrae]]
 

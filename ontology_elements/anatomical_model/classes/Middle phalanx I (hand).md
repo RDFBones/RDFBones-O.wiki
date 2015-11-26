@@ -46,10 +46,10 @@ The whole middle phalanx I.
 
 [[Anatomical model | Anatomical-model]]
 
-[[Skeletal regions: Upper limbs | Skeletal-regions:-Upper limbs]]
+[[Skeletal regions: Upper limbs | Skeletal-regions:-Upper-limbs]]
 
-[[Bone groups: Bones of the hand  | Bone-groups:-Bones of the hand]]
+[[Bone groups: Bones of the hand  | Bone-groups:-Bones-of-the-hand]]
 
-[[Bone subgroups: Middle phalanx (hand) | Bone-subgroups:-Middle phalanx (hand)]]
+[[Bone subgroups: Middle phalanx (hand) | Bone-subgroups:-Middle-phalanx-(hand)]]
 
-[[Bone: Middle phalanx I (hand) | Bone:-Middle phalanx I (hand)]]
+[[Bone: Middle phalanx I (hand) | Bone:-Middle-phalanx-I-(hand)]]

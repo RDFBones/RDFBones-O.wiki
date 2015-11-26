@@ -47,9 +47,9 @@ The whole lumbar vertebra (L3).
 
 [[Anatomical model | Anatomical-model]]
 
-[[Skeletal regions: Vertebrae column | Skeletal-regions:-Vertebrae column]]
+[[Skeletal regions: Vertebrae column | Skeletal-regions:-Vertebrae-column]]
 
-[[Bone groups: Lumbar vertebrae  | Bone-groups:-Lumbar vertebrae]]
+[[Bone groups: Lumbar vertebrae  | Bone-groups:-Lumbar-vertebrae]]
 
-[[Bone: Lumbar vertebra (L3)  | Bone-groups:-Lumbar vertebra (L3)]]
+[[Bone: Lumbar vertebra (L3)  | Bone-groups:-Lumbar-vertebra-(L3)]]
 

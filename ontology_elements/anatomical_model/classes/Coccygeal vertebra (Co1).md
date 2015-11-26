@@ -47,9 +47,9 @@ The whole coccygeal vertebra (Co1).
 
 [[Anatomical model | Anatomical-model]]
 
-[[Skeletal regions: Vertebrae column | Skeletal-regions:-Vertebrae column]]
+[[Skeletal regions: Vertebrae column | Skeletal-regions:-Vertebrae-column]]
 
-[[Bone groups: Coccygeal vertebrae  | Bone-groups:-Coccygeal vertebrae]]
+[[Bone groups: Coccygeal vertebrae  | Bone-groups:-Coccygeal-vertebrae]]
 
-[[Bone: Coccygeal vertebra (Co1)  | Bone-groups:-Coccygeal vertebra (Co1)]]
+[[Bone: Coccygeal vertebra (Co1)  | Bone-groups:-Coccygeal-vertebra-(Co1)]]
 

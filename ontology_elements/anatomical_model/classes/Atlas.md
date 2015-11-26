@@ -46,9 +46,9 @@ The whole atlas.
 
 [[Anatomical model | Anatomical-model]]
 
-[[Skeletal regions: Vertebrae column | Skeletal-regions:-Vertebrae column]]
+[[Skeletal regions: Vertebrae column | Skeletal-regions:-Vertebrae-column]]
 
-[[Bone groups: Cervical vertebrae  | Bone-groups:-Cervical vertebrae]]
+[[Bone groups: Cervical vertebrae  | Bone-groups:-Cervical-vertebrae]]
 
 [[Bone: Atlas  | Bone-groups:-Atlas]]
 

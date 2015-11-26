@@ -47,9 +47,9 @@ The whole cervical vertebra (C7).
 
 [[Anatomical model | Anatomical-model]]
 
-[[Skeletal regions: Vertebrae column | Skeletal-regions:-Vertebrae column]]
+[[Skeletal regions: Vertebrae column | Skeletal-regions:-Vertebrae-column]]
 
-[[Bone groups: Cervical vertebrae  | Bone-groups:-Cervical vertebrae]]
+[[Bone groups: Cervical vertebrae  | Bone-groups:-Cervical-vertebrae]]
 
-[[Bone: Cervical vertebra (C7)  | Bone-groups:-Cervical vertebra (C7)]]
+[[Bone: Cervical vertebra (C7)  | Bone-groups:-Cervical-vertebra-(C7)]]
 

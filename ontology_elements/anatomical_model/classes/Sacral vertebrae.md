@@ -1,4 +1,4 @@
-## Vertebrae sacrales
+## Sacral vertebrae
 
 [[obo | OBO]]:FMA_12526
 
@@ -46,7 +46,7 @@ All sacral vertebrae.
 
 [[Anatomical model | Anatomical-model]]
 
-[[Skeletal regions: Vertebral column | Skeletal-regions:-Vertebral column]]
+[[Skeletal regions: Vertebral column | Skeletal-regions:-Vertebral-column]]
 
-[[Bone groups: Vertebrae sacrales| Bone-groups:-Vertebrae sacrales]]
+[[Bone groups: Sacral vertebrae | Bone-groups:-Sacral-vertebrae]]
 

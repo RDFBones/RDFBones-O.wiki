@@ -48,8 +48,8 @@ The whole occipital bone.
 
 [[Skeletal regions: Skull | Skeletal-regions:-Skull]]
 
-[[Bone groups: Cranial bones | Bone-groups:-Cranial bones]]
+[[Bone groups: Cranial bones | Bone-groups:-Cranial-bones]]
 
-[[Bone: Occipital bone | Bone:-Occipital bone]]
+[[Bone: Occipital bone | Bone:-Occipital-bone]]
 
 

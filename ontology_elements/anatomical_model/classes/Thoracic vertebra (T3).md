@@ -47,9 +47,9 @@ The whole thoracic vertebra (T3).
 
 [[Anatomical model | Anatomical-model]]
 
-[[Skeletal regions: Vertebrae column | Skeletal-regions:-Vertebrae column]]
+[[Skeletal regions: Vertebrae column | Skeletal-regions:-Vertebrae-column]]
 
-[[Bone groups: Thoracic vertebrae  | Bone-groups:-Thoracic vertebrae]]
+[[Bone groups: Thoracic vertebrae  | Bone-groups:-Thoracic-vertebrae]]
 
-[[Bone: Thoracic vertebra (T3)  | Bone-groups:-Thoracic vertebra (T3)]]
+[[Bone: Thoracic vertebra (T3)  | Bone-groups:-Thoracic-vertebra-(T3)]]
 

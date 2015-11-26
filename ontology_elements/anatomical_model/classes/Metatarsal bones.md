@@ -45,8 +45,8 @@ All metatarsal bones.
 
 [[Anatomical model | Anatomical-model]]
 
-[[Skeletal regions: Lower limbs | Skeletal-regions:-Lower limbs]]
+[[Skeletal regions: Lower limbs | Skeletal-regions:-Lower-limbs]]
 
-[[Bone groups: Bones of the foot  | Bone-groups:-Bones of the foot]]
+[[Bone groups: Bones of the foot  | Bone-groups:-Bones-of-the-foot]]
 
-[[Bone subgroups: Metatarsal bones | Bone-subgroups:-Metatarsal bones]]
+[[Bone subgroups: Metatarsal bones | Bone-subgroups:-Metatarsal-bones]]

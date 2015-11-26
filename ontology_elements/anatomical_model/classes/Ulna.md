@@ -45,6 +45,6 @@ The whole ulna.
 
 [[Anatomical model | Anatomical-model]]
 
-[[Skeletal region: Upper limbs | Skeletal-region:-Upper limbs]]
+[[Skeletal region: Upper limbs | Skeletal-region:-Upper-limbs]]
 
 [[Bone: Ulna  | Bone-groups:-Ulna]]

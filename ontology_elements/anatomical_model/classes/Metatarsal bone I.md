@@ -44,10 +44,10 @@ The whole metatarsal bone I.
 
 [[Anatomical model | Anatomical-model]]
 
-[[Skeletal regions: Lower limbs | Skeletal-regions:-Lower limbs]]
+[[Skeletal regions: Lower limbs | Skeletal-regions:-Lower-limbs]]
 
-[[Bone groups: Bones of the foot  | Bone-groups:-Bones of the foot ]]
+[[Bone groups: Bones of the foot  | Bone-groups:-Bones-of-the-foot]]
 
-[[Bone subgroups: Metatarsal bones | Bone-subgroups:-Metatarsal bones ]]
+[[Bone subgroups: Metatarsal bones | Bone-subgroups:-Metatarsal-bones]]
 
-[[Bone: Metatarsal bone I| Bone:-Metatarsal bone I]]
+[[Bone: Metatarsal bone I| Bone:-Metatarsal-bone-I]]

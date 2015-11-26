@@ -43,11 +43,11 @@ latin: Sutura mendosa
 
 [[Anatomical model | Anatomical-model]]
 
-[[Skeletal regions: Skull | Skeletal-regions: Skull]]
+[[Skeletal regions: Skull | Skeletal-regions:-Skull]]
 
-[[Bone groups: Cranial bones | Bone-groups: Cranial-bones]]
+[[Bone groups: Cranial bones | Bone-groups:-Cranial-bones]]
 
-[[Bone: Occipital bone | Bone: Occipital-bone]]
+[[Bone: Occipital bone | Bone:-Occipital-bone]]
 
-[[Bone features: Sutura mendosa  | Bone-features: Sutura-mendosa]]
+[[Bone features: Sutura mendosa  | Bone-features:-Sutura-mendosa]]
 
