@@ -1,6 +1,6 @@
 ## Atlas
 
-[[fma | FMA]]:FMA_63493
+[[obo | OBO]]:FMA_63493
 
 [[galen | GALEN]]:Atlas
 

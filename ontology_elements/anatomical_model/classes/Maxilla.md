@@ -1,6 +1,6 @@
 ## Maxilla
 
-[[fma | FMA]]:FMA_9711
+[[obo | OBO]]:FMA_9711
 
 [[galen | GALEN]]:Maxilla
 

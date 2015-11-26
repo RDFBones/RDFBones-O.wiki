@@ -1,6 +1,6 @@
 ## Lumbar vertebra (L3) 
 
-[[fma | FMA]]:FMA_63518
+[[obo | OBO]]:FMA_63518
 
 [[galen | GALEN]]:ThirdLumbarVertebra
 

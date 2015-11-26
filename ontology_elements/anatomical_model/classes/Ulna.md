@@ -1,6 +1,6 @@
 ## Ulna
 
-[[fma | FMA]]:FMA_23466
+[[obo | OBO]]:FMA_23466
 
 [[galen | GALEN]]:Ulna
 
@@ -45,6 +45,6 @@ The whole ulna.
 
 [[Anatomical model | Anatomical-model]]
 
-[[Skeletal region: Bones of the upper limb | Skeletal-region:-Bones of the upper limb]]
+[[Skeletal region: Upper limbs | Skeletal-region:-Upper limbs]]
 
 [[Bone: Ulna  | Bone-groups:-Ulna]]

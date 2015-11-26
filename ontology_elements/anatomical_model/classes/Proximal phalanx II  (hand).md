@@ -1,6 +1,6 @@
 ## Proximal phalanx II (hand)
 
-[[fma | FMA]]:FMA_23919
+[[obo | OBO]]:FMA_23919
 
 [[galen | GALEN]]:ProximalPhalanxOfIndexFinger
 
@@ -46,11 +46,11 @@ The whole proximal phalanx II.
 
 [[Anatomical model | Anatomical-model]]
 
-[[Skeletal regions: Bones of the upper limb | Skeletal-regions:-Bones of the upper limb]]
+[[Skeletal regions: Upper limbs | Skeletal-regions:-Upper limbs]]
 
 [[Bone groups: Bones of the hand  | Bone-groups:-Bones of the hand]]
 
 [[Bone subgroups: Proximal phalanx (hand) | Bone-subgroups:-Proximal phalanx (hand)]]
 
-[[Bone: Proximal phalanx II (hand) | Bone:-Proximal phalanx II (hand) ]]
+[[Bone: Proximal phalanx II (hand) | Bone:-Proximal phalanx II (hand)]]
 

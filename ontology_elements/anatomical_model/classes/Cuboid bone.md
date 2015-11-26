@@ -1,6 +1,6 @@
 ## Cuboid bone
 
-[[fma | FMA]]:FMA_24527
+[[obo | OBO]]:FMA_24527
 
 [[galen | GALEN]]:Cuboid
 
@@ -50,5 +50,5 @@ The whole cuboid bone.
 
 [[Bone groups: Bones of the foot | Bone-groups:-Bones of the foot]]
 
-[[Bone: Cuboid bone | Bone-groups:-Cuboid-bone]]
+[[Bone: Cuboid bone | Bone:-Cuboid-bone]]
 

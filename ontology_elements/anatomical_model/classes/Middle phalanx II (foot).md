@@ -1,6 +1,6 @@
 ## Middle phalanx II (foot)
 
-[[fma | FMA]]:FMA_32623
+[[obo | OBO]]:FMA_32623
 
 [[galen | GALEN]]:MiddlePhalanxOfSecondToe
 
@@ -47,10 +47,10 @@ The whole middle phalanx II.
 
 [[Anatomical model | Anatomical-model]]
 
-[[Skeletal regions: Bones of the lower limb | Skeletal-regions:-Bones of the lower limb]]
+[[Skeletal regions: Lower limbs | Skeletal-regions:-Lower limbs]]
 
-[[Bone groups: Bones of the foot  | Bone-groups:-Bones of the foot ]]
+[[Bone groups: Bones of the foot | Bone-groups:-Bones of the foot ]]
 
-[[Bone subgroups: Middle phalanx (foot)| Bone-subgroups:-Middle phalanx (foot)]]
+[[Bone subgroups: Middle phalanx (foot) | Bone-subgroups:-Middle phalanx (foot)]]
 
-[[Bone: Middle phalanx II (foot)| Bone:-Middle phalanx II (foot)]]
+[[Bone: Middle phalanx II (foot) | Bone:-Middle phalanx II (foot)]]

@@ -1,6 +1,6 @@
 ## distal phalanx III (foot)
 
-[[fma | FMA]]:FMA_32629
+[[obo | OBO]]:FMA_32629
 
 [[galen | GALEN]]:DistalPhalanxOfThirdToe
 
@@ -39,16 +39,16 @@ latin: Phalanx distalis
 
 Bone fragment from the distal phalanx III.
 
-The whole phalanx bones III.
+The whole phalanx bone III.
  
 ### Related pages
 
 [[Anatomical model | Anatomical-model]]
 
-[[Skeletal regions: Bones of the lower limb | Skeletal-regions:-Bones of the lower limb]]
+[[Skeletal regions: Lower limbs | Skeletal-regions:-Lower limbs]]
 
 [[Bone groups: Bones of the foot  | Bone-groups:-Bones of the foot]]
 
-[[Bone subgroups: Distal phalanx (foot) | Bone-subgroups:-distal phalanx (foot)]]
+[[Bone subgroups: Distal phalanx (foot) | Bone-subgroups:-Distal phalanx (foot)]]
 
 [[Bone: Distal phalanx III (foot) | Bone:-Distal phalanx III (foot)]]

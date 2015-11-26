@@ -1,6 +1,6 @@
 ## Distal epiphysis (radius)
 
-[[fma | FMA]]:FMA_33776
+[[obo | OBO]]:FMA_33776
 
 [[galen | GALEN]]:DistalEpiphysisOfRadius
 
@@ -40,8 +40,8 @@ latin:
 
 [[Anatomical model | Anatomical-model]]
 
-[[Skeletal region: Bones of the upper limb | Skeletal-region:-Bones of the upper limb]]
+[[Skeletal region: Upper limbs | Skeletal-region:-Upper limbs]]
 
-[[Bone: Radius  | Bone: Radius]]
+[[Bone: Radius  | Bone:-Radius]]
 
-[[Bone features: Distal epiphysis (radius)  | Bone-features: Distal epiphysis (radius)]]
+[[Bone features: Distal epiphysis (radius)  | Bone-features:-Distal epiphysis (radius)]]

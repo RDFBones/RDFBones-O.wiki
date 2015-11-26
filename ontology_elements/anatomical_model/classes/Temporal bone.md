@@ -1,6 +1,6 @@
 ## Temporal bone
 
-[[fma | FMA]]:FMA_52737
+[[obo | OBO]]:FMA_52737
 
 [[galen | GALEN]]:TemporalBone
 

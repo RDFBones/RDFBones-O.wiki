@@ -1,6 +1,6 @@
 ## Middle phalanx (foot)
 
-[[fma | FMA]]:FMA_75817
+[[obo | OBO]]:FMA_75817
 
 [[galen | GALEN]]:MiddlePhalanx
 
@@ -47,8 +47,8 @@ All middle phalanx bones.
 
 [[Anatomical model | Anatomical-model]]
 
-[[Skeletal regions: Bones of the lower limb | Skeletal-regions:-Bones of the lower limb]]
+[[Skeletal regions: Lower limbs | Skeletal-regions:-Lower limbs]]
 
-[[Bone groups: Bones of the foot  | Bone-groups:-Bones of the foot ]]
+[[Bone groups: Bones of the foot | Bone-groups:-Bones of the foot]]
 
-[[Bone subgroups: Middle phalanx (foot)| Bone-subgroups:-Middle phalanx (foot)]]
+[[Bone subgroups: Middle phalanx (foot) | Bone-subgroups:-Middle phalanx (foot)]]

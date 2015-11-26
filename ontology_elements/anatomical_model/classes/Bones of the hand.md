@@ -1,6 +1,6 @@
 ## Bones of the hand
 
-[[fma | FMA]]:FMA_9712
+[[obo | OBO]]:FMA_9712
 
 [[galen | GALEN]]:Hand
 
@@ -46,7 +46,7 @@ All bones of the capals, the metacarpals and the phalanges.
 
 [[Anatomical model | Anatomical-model]]
 
-[[Skeletal regions: Bones of the upper limb | Skeletal-regions:-Bones of the upper limb]]
+[[Skeletal regions: Upper limbs | Skeletal-regions:-Upper limbs]]
 
 [[Bone groups: Bones of the hand | Bone-groups:-Bones of the hand]]
 

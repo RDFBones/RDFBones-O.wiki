@@ -1,6 +1,6 @@
 ## Frontal (metopic) suture 
 
-[[fma | FMA]]:
+[[obo | OBO]]:
 
 [[galen | GALEN]]:
 
@@ -43,10 +43,10 @@ latin: Sutura frontalis
 
 [[Skeletal regions: Skull | Skeletal-regions:-Skull]]
 
-[[Bone groups: Cranial bones  | Bone-groups: Cranial-bones]]
+[[Bone groups: Cranial bones | Bone-groups:-Cranial bones]]
 
-[[Bone: Frontal bones  | Bone: Frontal-bone]]
+[[Bone: Frontal bones | Bone:-Frontal bone]]
 
-[[Bone features: Frontal (metopic) suture | Bone-features: Frontal (metopic) suture]]
+[[Bone features: Frontal (metopic) suture | Bone-features:-Frontal (metopic) suture]]
 
 

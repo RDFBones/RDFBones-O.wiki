@@ -1,6 +1,6 @@
 ## Proximal epiphysis (tibia)
 
-[[fma | FMA]]:FMA_33113
+[[obo | OBO]]:FMA_33113
 
 [[galen | GALEN]]:ProximalEpiphysisOfTibia
 
@@ -40,7 +40,7 @@ latin:
 
 [[Anatomical model | Anatomical-model]]
 
-[[Skeletal region:  Bones of the lower limb | Skeletal-region:-Bones of the lower limb]]
+[[Skeletal region:  Lower limbs | Skeletal-region:-Lower limbs]]
 
-[[Bone: Proximal epiphysis (tibia)  | Bone-groups: Proximal epiphysis (tibia)]]
+[[Bone: Proximal epiphysis (tibia) | Bone-groups: Proximal epiphysis (tibia)]]
 

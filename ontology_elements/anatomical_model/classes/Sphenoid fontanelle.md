@@ -1,6 +1,6 @@
 ## Sphenoid fontanelle 
 
-[[fma | FMA]]:FMA_75441
+[[obo | OBO]]:FMA_75441
 
 [[galen | GALEN]]:
 
@@ -49,5 +49,6 @@ latin:
 [[Bone groups: Cranial bones  | Bone-groups: Cranial-bones]]
 
 [[Bone features: Sphenoid fontanelle | Bone-features: Sphenoid-fontanelle]]
+
 
 

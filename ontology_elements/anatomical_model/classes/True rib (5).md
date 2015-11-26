@@ -1,6 +1,6 @@
 ## True rib (5)
 
-[[fma | FMA]]FMA_7776
+[[obo | OBO]]FMA_7776
 
 [[galen | GALEN]]:FifthRib
 
@@ -50,5 +50,5 @@ The whole true rib (5).
 
 [[Bone groups: True ribs | Bone-groups:-True ribs]]
 
-[[Bone: True rib (5) | Bone-groups:-True rib (5)]]
+[[Bone: True rib (5) | Bone:-True rib (5)]]
 

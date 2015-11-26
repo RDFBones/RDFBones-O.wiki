@@ -1,6 +1,6 @@
 ## Middle phalanx (hand)
 
-[[fma | FMA]]:FMA_75817
+[[obo | OBO]]:FMA_75817
 
 [[galen | GALEN]]:MiddlePhalanx
 
@@ -47,7 +47,7 @@ All middle phalanx bones.
 
 [[Anatomical model | Anatomical-model]]
 
-[[Skeletal regions: Bones of the Bones of the upper limb | Skeletal-regions:-upper limb]]
+[[Skeletal regions: Upper limbs | Skeletal-regions:-Upper limbs]]
 
 [[Bone groups: Bones of the hand  | Bone-groups:-Bones of the hand]]
 

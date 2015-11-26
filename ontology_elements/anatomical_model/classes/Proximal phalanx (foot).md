@@ -1,6 +1,6 @@
 ## Proximal phalanx (foot)
 
-[[fma | FMA]]:FMA_75828
+[[obo | OBO]]:FMA_75828
 
 [[galen | GALEN]]:ProximalPhalanx
 <!---
@@ -45,8 +45,8 @@ All proximal phalanx bones.
 
 [[Anatomical model | Anatomical-model]]
 
-[[Skeletal regions: Bones of the lower limb | Skeletal-regions:-Bones of the lower limb]]
+[[Skeletal regions: Lower limbs | Skeletal-regions:-Lower limbs]]
 
 [[Bone groups: Bones of the foot  | Bone-groups:-Bones of the foot]]
 
-[[Bone subgroups: Proximal phalanx (foot)| Bone-subgroups:-Proximal phalanx (foot)]]
+[[Bone subgroups: Proximal phalanx (foot) | Bone-subgroups:-Proximal phalanx (foot)]]

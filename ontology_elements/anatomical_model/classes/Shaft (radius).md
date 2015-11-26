@@ -1,6 +1,6 @@
 ## Shaft (radius)
 
-[[fma | FMA]]:FMA_33782
+[[obo | OBO]]:FMA_33782
 
 [[galen | GALEN]]:RadialShaft
 
@@ -40,7 +40,7 @@ latin:
 
 [[Anatomical model | Anatomical-model]]
 
-[[Skeletal region: Bones of the upper limb | Skeletal-region:-Bones of the upper limb]]
+[[Skeletal region: Upper limbs | Skeletal-region:-Upper limbs]]
 
 [[Bone: Radius  | Bone: Radius]]
 

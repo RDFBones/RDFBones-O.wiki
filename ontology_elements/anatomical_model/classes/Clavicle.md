@@ -1,6 +1,6 @@
 ## Clavicle
 
-[[fma | FMA]]:FMA_13321
+[[obo | OBO]]:FMA_13321
 
 [[galen | GALEN]]:Clavicle
 

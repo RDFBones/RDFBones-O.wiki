@@ -1,6 +1,6 @@
 ## Pisiform
 
-[[fma | FMA]]FMA_23718
+[[obo | OBO]]FMA_23718
 
 [[galen | GALEN]]:Pisiform
 
@@ -46,11 +46,11 @@ The whole pisiform bone.
 
 [[Anatomical model | Anatomical-model]]
 
-[[Skeletal regions: Bones of the upper limb | Skeletal-regions:-Bones of the upper limb]]
+[[Skeletal regions: Upper limbs | Skeletal-regions:-Upper limbs]]
 
-[[Bone groups: Bones of the hand  | Bone-groups:-bones of the hand ]]
+[[Bone groups: Bones of the hand  | Bone-groups:-Bones of the hand]]
 
-[[Bone subgroups: Carpal bones | Bone-subgroups:-Carpal bones ]]
+[[Bone subgroups: Carpal bones | Bone-subgroups:-Carpal bones]]
 
 [[Bone: Pisiform | Bone-groups:-Pisiform]]
 

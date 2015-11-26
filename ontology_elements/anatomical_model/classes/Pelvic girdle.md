@@ -1,6 +1,6 @@
 ## Pelvic girdle
 
-[[fma | FMA]]:FMA_16581
+[[obo | OBO]]:FMA_16581
 
 [[galen | GALEN]]:Pelvic girdle
 

@@ -1,6 +1,6 @@
 ## Cervical vertebra (C4) 
 
-[[fma | FMA]]:FMA_63497
+[[obo | OBO]]:FMA_63497
 
 [[galen | GALEN]]:FourthCervicalVertebra
 

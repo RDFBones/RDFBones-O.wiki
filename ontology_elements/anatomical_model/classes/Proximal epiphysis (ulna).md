@@ -1,6 +1,6 @@
 ## Proximal epiphysis (ulna)
 
-[[fma | FMA]]:FMA_33751
+[[obo | OBO]]:FMA_33751
 
 [[galen | GALEN]]:ProximalEpiphysisOfUlna
 
@@ -40,8 +40,8 @@ latin:
 
 [[Anatomical model | Anatomical-model]]
 
-[[Skeletal region: Bones of the upper limb | Skeletal-region:-Bones of the upper limb]]
+[[Skeletal region: Upper limbs | Skeletal-region:-Upper limbs]]
 
 [[Bone: Ulna  | Bone-groups:-Ulna]]
 
-[[Bone features: Proximal epiphysis (ulna) | Bone-features: Proximal epiphysis (ulna)]]
+[[Bone features: Proximal epiphysis (ulna) | Bone-features:-Proximal epiphysis (ulna)]]

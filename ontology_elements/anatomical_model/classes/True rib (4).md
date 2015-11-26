@@ -1,6 +1,6 @@
 ## True rib (4)
 
-[[fma | FMA]]FMA_7749
+[[obo | OBO]]FMA_7749
 
 [[galen | GALEN]]:FourthRib
 
@@ -50,5 +50,5 @@ The whole true rib (4).
 
 [[Bone groups: True ribs | Bone-groups:-True ribs]]
 
-[[Bone: True rib (4) | Bone-groups:-True rib (4)]]
+[[Bone: True rib (4) | Bone:-True rib (4)]]
 

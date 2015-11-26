@@ -1,6 +1,6 @@
 ## Proximal phalanx V (foot)
 
-[[fma | FMA]]:FMA_32621
+[[obo | OBO]]:FMA_32621
 
 [[galen | GALEN]]:ProximalPhalanxFifthToe
 <!---
@@ -45,10 +45,10 @@ The whole proximal phalanx V.
 
 [[Anatomical model | Anatomical-model]]
 
-[[Skeletal regions: Bones of the lower limb | Skeletal-regions:-Bones of the lower limb]]
+[[Skeletal regions: Lower limbs | Skeletal-regions:-Lower limbs]]
 
 [[Bone groups: Bones of the foot  | Bone-groups:-Bones of the foot]]
 
-[[Bone subgroups: Proximal phalanx (foot)| Bone-subgroups:-Proximal phalanx (foot)]]
+[[Bone subgroups: Proximal phalanx (foot) | Bone-subgroups:-Proximal phalanx (foot)]]
 
-[[Bone: Proximal phalanx V (foot)| Bone:-Proximal phalanx V (foot)]]
+[[Bone: Proximal phalanx V (foot) | Bone:-Proximal phalanx V (foot)]]

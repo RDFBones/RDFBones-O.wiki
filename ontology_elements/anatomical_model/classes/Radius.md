@@ -1,6 +1,6 @@
 ## Radius
 
-[[fma | FMA]]:FMA_23463
+[[obo | OBO]]:FMA_23463
 
 [[galen | GALEN]]:Radius
 
@@ -45,6 +45,6 @@ The whole radius.
 
 [[Anatomical model | Anatomical-model]]
 
-[[Skeletal region: Bones of the upper limb | Skeletal-region:-Bones of the upper limb]]
+[[Skeletal region: Upper limbs | Skeletal-region:-Upper limbs]]
 
 [[Bone: Radius  | Bone-groups:-Radius]]

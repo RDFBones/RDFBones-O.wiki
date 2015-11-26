@@ -1,6 +1,6 @@
 ## True rib (1)
 
-[[fma | FMA]]FMA_7597
+[[obo | OBO]]FMA_7597
 
 [[galen | GALEN]]:FirstRib
 
@@ -50,5 +50,6 @@ The whole true rib (1).
 
 [[Bone groups: True ribs | Bone-groups:-True ribs]]
 
-[[Bone: True rib (1) | Bone-groups:-True rib (1)]]
+[[Bone: True rib (1) | Bone:-True rib (1)]]
+
 

@@ -1,6 +1,6 @@
 ## Distal phalanx (hand)
 
-[[fma | FMA]]:FMA_75818
+[[obo | OBO]]:FMA_75818
 
 [[galen | GALEN]]:DistalPhalanx
 
@@ -46,8 +46,8 @@ All distal phalanx bones.
 
 [[Anatomical model | Anatomical-model]]
 
-[[Skeletal regions: Bones of the upper limb | Skeletal-regions:-Bones of the upper limb]]
+[[Skeletal regions: Upper limbs | Skeletal-regions:-Upper limbs]]
 
-[[Bone groups: Bones of the hand  | Bone-groups:-Bones of the hand ]]
+[[Bone groups: Bones of the hand  | Bone-groups:-Bones of the hand]]
 
 [[Bone subgroups: Distal phalanx (hand) | Bone-subgroups:-Distal phalanx (hand)]]

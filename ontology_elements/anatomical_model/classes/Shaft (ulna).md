@@ -1,6 +1,6 @@
 ## Shaft (ulna)
 
-[[fma | FMA]]:FMA_33760
+[[obo | OBO]]:FMA_33760
 
 [[galen | GALEN]]:UlnaShaft
 
@@ -41,8 +41,8 @@ latin:
 
 [[Anatomical model | Anatomical-model]]
 
-[[Skeletal region: Bones of the upper limb | Skeletal-region:-Bones of the upper limb]]
+[[Skeletal region: Upper limbs | Skeletal-region:-Upper limbs]]
 
 [[Bone: Ulna  | Bone-groups:-Ulna]]
 
-[[Bone features: Shaft (ulna)  | Bone-features: Shaft (ulna)]]
+[[Bone features: Shaft (ulna)  | Bone-features:-Shaft (ulna)]]

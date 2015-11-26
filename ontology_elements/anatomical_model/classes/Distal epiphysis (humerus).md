@@ -1,6 +1,6 @@
 ## Distal epiphysis (humerus)
 
-[[fma | FMA]]:FMA_32826
+[[obo | OBO]]:FMA_32826
 
 [[galen | GALEN]]:DistalEpiphysisOfHumerus
 
@@ -45,9 +45,9 @@ The whole humerus.
 
 [[Anatomical model | Anatomical-model]]
 
-[[Skeletal region: Bones of the upper limb | Skeletal-region: Bones-of-the-upper-limb]]
+[[Skeletal region: Upper limbs | Skeletal-region:-Upper limbs]]
 
-[[Bone: Humerus  | Bone: Humerus]]
+[[Bone: Humerus  | Bone:-Humerus]]
 
-[[Bone features: Distal epiphysis (humerus) | Bone-features: Distal-epiphysis-(humerus)]]
+[[Bone features: Distal epiphysis (humerus) | Bone-features:-Distal epiphysis (humerus)]]
 

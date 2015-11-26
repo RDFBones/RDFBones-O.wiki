@@ -1,6 +1,6 @@
 ## Middle phalanx III (foot)
 
-[[fma | FMA]]:FMA_32624
+[[obo | OBO]]:FMA_32624
 
 [[galen | GALEN]]:MiddlePhalanxOfThirdToe
 
@@ -47,10 +47,10 @@ The whole middle phalanx III.
 
 [[Anatomical model | Anatomical-model]]
 
-[[Skeletal regions: Bones of the lower limb | Skeletal-regions:-Bones of the lower limb]]
+[[Skeletal regions: Lower limbs | Skeletal-regions:-Lower limbs]]
 
-[[Bone groups: Bones of the foot  | Bone-groups:-Bones of the foot ]]
+[[Bone groups: Bones of the foot | Bone-groups:-Bones of the foot ]]
 
-[[Bone subgroups: Middle phalanx (foot)| Bone-subgroups:-Middle phalanx (foot)]]
+[[Bone subgroups: Middle phalanx (foot) | Bone-subgroups:-Middle phalanx (foot)]]
 
-[[Bone: Middle phalanx III (foot)| Bone:-Middle phalanx III (foot)]]
+[[Bone: Middle phalanx III (foot) | Bone:-Middle phalanx III (foot)]]

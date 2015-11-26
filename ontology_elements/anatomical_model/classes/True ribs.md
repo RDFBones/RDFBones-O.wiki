@@ -1,6 +1,6 @@
 ## True ribs
 
-[[fma | FMA]]FMA_7592
+[[obo | OBO]]FMA_7592
 
 [[galen | GALEN]]:Rib
 

@@ -1,6 +1,6 @@
 ## Coccygeal vertebra (Co3) 
 
-[[fma | FMA]]:FMA_35497
+[[obo | OBO]]:FMA_35497
 
 [[galen | GALEN]]:
 

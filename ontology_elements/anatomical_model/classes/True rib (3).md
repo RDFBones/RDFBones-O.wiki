@@ -1,6 +1,6 @@
 ## True rib (3)
 
-[[fma | FMA]]FMA_7638
+[[obo | OBO]]FMA_7638
 
 [[galen | GALEN]]:ThirdRib
 
@@ -50,5 +50,5 @@ The whole true rib (3).
 
 [[Bone groups: True ribs | Bone-groups:-True ribs]]
 
-[[Bone: True rib (3) | Bone-groups:-True rib (3)]]
+[[Bone: True rib (3) | Bone:-True rib (3)]]
 

@@ -1,6 +1,6 @@
 ## Thoracic vertebra (T10) 
 
-[[fma | FMA]]:FMA_63512
+[[obo | OBO]]:FMA_63512
 
 [[galen | GALEN]]:TenthThoracicVertebra
 

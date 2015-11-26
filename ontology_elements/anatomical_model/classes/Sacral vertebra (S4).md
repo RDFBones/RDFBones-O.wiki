@@ -1,6 +1,6 @@
 ## Sacral vertebra (S4) 
 
-[[fma | FMA]]:FMA_63525
+[[obo | OBO]]:FMA_63525
 
 [[galen | GALEN]]:FourthSacralVertebra
 

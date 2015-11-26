@@ -1,6 +1,6 @@
 ## Tibia
 
-[[fma | FMA]]:FMA_24476
+[[obo | OBO]]:FMA_24476
 
 [[galen | GALEN]]:Tibia
 
@@ -45,7 +45,7 @@ The whole tibia.
 
 [[Anatomical model | Anatomical-model]]
 
-[[Skeletal region:  Bones of the lower limb | Skeletal-region:-Bones of the lower limb]]
+[[Skeletal region:  Lower limbs | Skeletal-region:-Lower limbs]]
 
 [[Bone: Tibia  | Bone-groups:-Tibia]]
 

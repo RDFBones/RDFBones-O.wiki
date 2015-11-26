@@ -1,6 +1,6 @@
 ## Sternum
 
-[[fma | FMA]]:FMA_7485
+[[obo | OBO]]:FMA_7485
 
 [[galen | GALEN]]:Sternum
 
@@ -47,5 +47,5 @@ The whole sternum.
 
 [[Skeletal region: Thoracic bones | Skeletal-region:-Thoracic bones]
 
-[[Bone: Sternum  | Bone-groups:-Sternum]]
+[[Bone groups: Sternum  | Bone-groups:-Sternum]]
 

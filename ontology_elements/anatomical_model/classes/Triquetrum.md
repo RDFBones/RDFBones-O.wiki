@@ -1,6 +1,6 @@
 ## Triquetrum
 
-[[fma | FMA]]FMA_23715
+[[obo | OBO]]FMA_23715
 
 [[galen | GALEN]]:Triquetral
 
@@ -46,11 +46,11 @@ The whole triquetrum bone.
 
 [[Anatomical model | Anatomical-model]]
 
-[[Skeletal regions: Bones of the upper limb | Skeletal-regions:-Bones of the upper limb]]
+[[Skeletal regions: Upper limbs | Skeletal-regions:-Upper limbs]]
 
-[[Bone groups: Bones of the hand  | Bone-groups:-bones of the hand ]]
+[[Bone groups: Bones of the hand  | Bone-groups:-Bones of the hand]]
 
-[[Bone subgroups: Carpal bones | Bone-subgroups:-Carpal bones ]]
+[[Bone subgroups: Carpal bones | Bone-subgroups:-Carpal bones]]
 
 [[Bone: Triquetrum | Bone-groups:-Triquetrum]]
 

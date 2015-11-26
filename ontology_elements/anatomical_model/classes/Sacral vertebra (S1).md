@@ -1,6 +1,6 @@
 ## Sacral vertebra (S1) 
 
-[[fma | FMA]]:FMA_63522
+[[obo | OBO]]:FMA_63522
 
 [[galen | GALEN]]:FirstSacralVertebra
 

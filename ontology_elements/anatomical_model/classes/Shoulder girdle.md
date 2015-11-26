@@ -1,6 +1,6 @@
 ## Shoulder girdle
 
-[[fma | FMA]]:FMA_25202
+[[obo | OBO]]:FMA_25202
 
 [[galen | GALEN]]:Shoulder
 

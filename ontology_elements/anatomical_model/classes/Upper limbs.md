@@ -1,6 +1,6 @@
-## Bones of the upper limb
+## Upper limbs
 
-[[fma | FMA]]:FMA_7183
+[[obo | OBO]]:FMA_7183
 
 [[galen | GALEN]]:Upper limb
 
@@ -43,6 +43,6 @@ The humerus, the radius, the ulna, the carpal bones, the metacarpal bones and th
 
 ### Related pages
 
-[[Anatomical model | Anatomical-model]]
+[[Anatomical model | -Anatomical model]]
 
-[[Skeletal region: Bones of the upper limb | Skeletal-region:-Bones of the upper limb]]
+[[Skeletal region: Upper limbs | Skeletal-region:-Upper limbs]]

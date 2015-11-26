@@ -2,19 +2,19 @@
 
 ### In general
 
-[[fma | FMA]]:FMA_9613
+[[obo | OBO]]:FMA_9613
 
 [[galen | GALEN]]:ParietalBone
 
 ### Left parietal bone
 
-[[fma | FMA]]:FMA_52789
+[[obo | OBO]]:FMA_52789
 
 [[galen | GALEN]]:LeftParietalBone
 
 ### Right parietal bone
 
-[[fma | FMA]]:FMA_52788
+[[obo | OBO]]:FMA_52788
 
 [[galen | GALEN]]:RightParietalBone
 

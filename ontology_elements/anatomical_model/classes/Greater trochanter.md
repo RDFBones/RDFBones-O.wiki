@@ -1,6 +1,6 @@
 ## Greater trochanter (femur)
 
-[[fma | FMA]]:FMA_51542
+[[obo | OBO]]:FMA_51542
 
 [[galen | GALEN]]:GreaterTrochanter
 

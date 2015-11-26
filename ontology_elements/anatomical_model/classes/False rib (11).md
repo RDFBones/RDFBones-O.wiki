@@ -1,6 +1,6 @@
 ## False rib (11)
 
-[[fma | FMA]]FMA_8499
+[[obo | OBO]]FMA_8499
 
 [[galen | GALEN]]:EleventhRib
 
@@ -50,5 +50,5 @@ The whole false rib (11).
 
 [[Bone groups: False ribs | Bone-groups:-False ribs]]
 
-[[Bone: False rib (11) | Bone-groups:-False rib (11)]]
+[[Bone: False rib (11) | Bone:-False rib (11)]]
 

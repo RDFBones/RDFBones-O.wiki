@@ -1,6 +1,6 @@
 ## Pars basilaris 
 
-[[fma | FMA]]:
+[[obo | OBO]]:
 
 [[galen | GALEN]]:
 
@@ -37,7 +37,9 @@ latin: Pars basilaris ossis occipitalis
 
 ### Examples
 
- 
+Bone fragment from the pars basilaris.
+
+The whole pars basilaris.
 
 ### Related pages
 

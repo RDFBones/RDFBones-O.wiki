@@ -1,6 +1,6 @@
 ## False rib (8)
 
-[[fma | FMA]]FMA_8120
+[[obo | OBO]]FMA_8120
 
 [[galen | GALEN]]:EighthRib
 
@@ -50,5 +50,5 @@ The whole false rib (8).
 
 [[Bone groups: False ribs | Bone-groups:-False ribs]]
 
-[[Bone: False rib (8) | Bone-groups:-False rib (8)]]
+[[Bone: False rib (8) | Bone:-False rib (8)]]
 

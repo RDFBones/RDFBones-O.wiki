@@ -1,6 +1,6 @@
 ## Metacarpal bone V
 
-[[fma | FMA]]:FMA_23903
+[[obo | OBO]]:FMA_23903
 
 [[galen | GALEN]]:FifthMetacarpal
 
@@ -45,7 +45,7 @@ The whole metacarpal bone V.
 
 [[Anatomical model | Anatomical-model]]
 
-[[Skeletal regions: Bones of the upper limb | Skeletal-regions:-Bones of the upper limb]]
+[[Skeletal regions: Upper limbs | Skeletal-regions:-Upper limbs]]
 
 [[Bone groups: Bones of the hand  | Bone-groups:-Bones of the hand]]
 

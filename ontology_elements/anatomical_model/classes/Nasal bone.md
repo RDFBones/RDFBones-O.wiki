@@ -1,6 +1,6 @@
 ## Nasal Bone
 
-[[fma | FMA]]:FMA_52745
+[[obo | OBO]]:FMA_52745
 
 [[galen | GALEN]]:NasalBone
 

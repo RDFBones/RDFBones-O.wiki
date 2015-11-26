@@ -1,6 +1,6 @@
 ## Fibula
 
-[[fma | FMA]]:FMA_24479
+[[obo | OBO]]:FMA_24479
 
 [[galen | GALEN]]:Fibula
 
@@ -45,7 +45,7 @@ The whole fibula.
 
 [[Anatomical model | Anatomical-model]]
 
-[[Skeletal region:  Bones of the lower limb | Skeletal-region:-Bones of the lower limb]]
+[[Skeletal region: Lower limbs | Skeletal-region:-Lower limbs]]
 
-[[Bone: Fibula  | Bone-groups:-Fibula]]
+[[Bone: Fibula | Bone-groups:-Fibula]]
 

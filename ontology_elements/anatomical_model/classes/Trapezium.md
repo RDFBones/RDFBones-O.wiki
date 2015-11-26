@@ -1,6 +1,6 @@
 ## Trapezium
 
-[[fma | FMA]]FMA_23721
+[[obo | OBO]]FMA_23721
 
 [[galen | GALEN]]:Trapezium
 
@@ -46,11 +46,11 @@ The whole trapezium bone.
 
 [[Anatomical model | Anatomical-model]]
 
-[[Skeletal regions: Bones of the upper limb | Skeletal-regions:-Bones of the upper limb]]
+[[Skeletal regions: Upper limbs | Skeletal-regions:-Upper limbs]]
 
-[[Bone groups: Bones of the hand  | Bone-groups:-bones of the hand ]]
+[[Bone groups: Bones of the hand  | Bone-groups:-Bones of the hand]]
 
-[[Bone subgroups: Carpal bones | Bone-subgroups:-Carpal bones ]]
+[[Bone subgroups: Carpal bones | Bone-subgroups:-Carpal bones]]
 
 [[Bone: Trapezium | Bone-groups:-Trapezium]]
 

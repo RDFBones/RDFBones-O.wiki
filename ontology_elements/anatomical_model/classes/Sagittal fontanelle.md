@@ -1,6 +1,6 @@
 ## Sagittal fontanelle 
 
-[[fma | FMA]]:
+[[obo | OBO]]:
 
 [[galen | GALEN]]:
 

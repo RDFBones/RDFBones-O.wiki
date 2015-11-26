@@ -1,6 +1,6 @@
 ## Patella
 
-[[fma | FMA]]:FMA_24485
+[[obo | OBO]]:FMA_24485
 
 [[galen | GALEN]]:Patella
 
@@ -45,7 +45,7 @@ The whole patella.
 
 [[Anatomical model | Anatomical-model]]
 
-[[Skeletal region:  Bones of the lower limb | Skeletal-region:-Bones of the lower limb]]
+[[Skeletal region: Lower limbs | Skeletal-region:-Lower limbs]]
 
-[[Bone: Patella  | Bone-groups:-Patella]]
+[[Bone: Patella | Bone-groups:-Patella]]
 

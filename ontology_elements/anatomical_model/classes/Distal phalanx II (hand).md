@@ -1,6 +1,6 @@
 ## Distal phalanx II (hand)
 
-[[fma | FMA]]:FMA_23946
+[[obo | OBO]]:FMA_23946
 
 [[galen | GALEN]]:DistalPhalanxOfIndexFinger
 
@@ -39,14 +39,14 @@ latin: Phalanx distalis
 
 Bone fragment from the distal phalanx II.
 
-The whole phalanx bones II.
+The whole phalanx bone II.
  
 
 ### Related pages
 
 [[Anatomical model | Anatomical-model]]
 
-[[Skeletal regions: Bones of the upper limb | Skeletal-regions:-Bones of the upper limb]]
+[[Skeletal regions: Upper limbs | Skeletal-regions:-Upper limbs]]
 
 [[Bone groups: Bones of the hand  | Bone-groups:-Bones of the hand ]]
 

@@ -1,6 +1,6 @@
 ## Metacarpal bones
 
-[[fma | FMA]]:FMA_9612
+[[obo | OBO]]:FMA_9612
 
 [[galen | GALEN]]:Metacarpal bone
 
@@ -45,7 +45,7 @@ All metacarpal bones.
 
 [[Anatomical model | Anatomical-model]]
 
-[[Skeletal regions: Bones of the upper limb | Skeletal-regions:-Bones of the upper limb]]
+[[Skeletal regions: Upper limbs | Skeletal-regions:-Upper limbs]]
 
 [[Bone groups: Bones of the hand  | Bone-groups:-Bones of the hand]]
 

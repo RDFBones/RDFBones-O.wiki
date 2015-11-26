@@ -1,6 +1,6 @@
 ## Middle phalanx V (hand)
 
-[[fma | FMA]]:FMA_23936
+[[obo | OBO]]:FMA_23936
 
 [[galen | GALEN]]:MiddlePhalanxOfLittleFinger
 
@@ -46,10 +46,10 @@ The whole middle phalanx V.
 
 [[Anatomical model | Anatomical-model]]
 
-[[Skeletal regions: Bones of the Bones of the upper limb | Skeletal-regions:-upper limb]]
+[[Skeletal regions: Upper limbs | Skeletal-regions:-Upper limbs]]
 
 [[Bone groups: Bones of the hand  | Bone-groups:-Bones of the hand]]
 
 [[Bone subgroups: Middle phalanx (hand)| Bone-subgroups:-Middle phalanx (hand)]]
 
-[[Bone: Middle phalanx V (hand)| Bone:-Middle phalanx V (hand)]]
+[[Bone: Middle phalanx V (hand) | Bone:-Middle phalanx V (hand)]]

@@ -1,6 +1,6 @@
 ## Distal phalanx V (hand)
 
-[[fma | FMA]]:FMA_23949
+[[obo | OBO]]:FMA_23949
 
 [[galen | GALEN]]:DistalPhalanxOfLittleFinger
 
@@ -39,14 +39,14 @@ latin: Phalanx distalis
 
 Bone fragment from the distal phalanx V.
 
-The whole phalanx bones V.
+The whole phalanx bone V.
  
 
 ### Related pages
 
 [[Anatomical model | Anatomical-model]]
 
-[[Skeletal regions: Bones of the upper limb | Skeletal-regions:-Bones of the upper limb]]
+[[Skeletal regions: Upper limbs | Skeletal-regions:-Upper limbs]]
 
 [[Bone groups: Bones of the hand  | Bone-groups:-Bones of the hand ]]
 

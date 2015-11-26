@@ -1,6 +1,6 @@
 ## Proximal phalanx IV (foot)
 
-[[fma | FMA]]:FMA_32620
+[[obo | OBO]]:FMA_32620
 
 [[galen | GALEN]]:ProximalPhalanxFourthToe
 <!---
@@ -45,10 +45,10 @@ The whole proximal phalanx IV.
 
 [[Anatomical model | Anatomical-model]]
 
-[[Skeletal regions: Bones of the lower limb | Skeletal-regions:-Bones of the lower limb]]
+[[Skeletal regions: Lower limbs | Skeletal-regions:-Lower limbs]]
 
 [[Bone groups: Bones of the foot  | Bone-groups:-Bones of the foot]]
 
-[[Bone subgroups: Proximal phalanx (foot)| Bone-subgroups:-Proximal phalanx (foot)]]
+[[Bone subgroups: Proximal phalanx (foot) | Bone-subgroups:-Proximal phalanx (foot)]]
 
-[[Bone: Proximal phalanx IV (foot)| Bone:-Proximal phalanx IV (foot)]]
+[[Bone: Proximal phalanx IV (foot) | Bone:-Proximal phalanx IV (foot)]]

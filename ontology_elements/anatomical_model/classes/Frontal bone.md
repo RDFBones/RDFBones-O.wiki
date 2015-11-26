@@ -1,6 +1,6 @@
 ## Frontal bone
 
-[[fma | FMA]]:FMA_52734
+[[obo | OBO]]:FMA_52734
 
 [[galen | GALEN]]:FrontalBone
 
@@ -46,9 +46,9 @@ The whole frontal bone.
 
 [[Anatomical model | Anatomical-model]]
 
-[[Skeletal regions: Skull | Skeletal-regions: Skull]]
+[[Skeletal regions: Skull | Skeletal-regions:-Skull]]
 
-[[Bone groups: Cranial bones  | Bone-groups: Cranial-bones]]
+[[Bone groups: Cranial bones  | Bone-groups:-Cranial bones]]
 
-[[Bone: Frontal bone  | Bone: Frontal-bone]]
+[[Bone: Frontal bone  | Bone:-Frontal bone]]
 

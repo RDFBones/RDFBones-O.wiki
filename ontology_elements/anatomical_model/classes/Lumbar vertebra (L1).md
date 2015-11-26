@@ -1,6 +1,6 @@
 ## Lumbar vertebra (L1) 
 
-[[fma | FMA]]:FMA_63516
+[[obo | OBO]]:FMA_63516
 
 [[galen | GALEN]]:FirstLumbarVertebra
 

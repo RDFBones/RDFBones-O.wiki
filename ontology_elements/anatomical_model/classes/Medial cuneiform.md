@@ -1,6 +1,6 @@
 ## Medial cuneiform
 
-[[fma | FMA]]:FMA_24518
+[[obo | OBO]]:FMA_24518
 
 [[galen | GALEN]]:MedialCuneiform
 
@@ -46,8 +46,8 @@ The whole medial cuneiform.
 
 [[Anatomical model | Anatomical-model]]
 
-[[Skeletal regions: Bones of the lower limb | Skeletal-regions:-Bones-of-the-lower-limb]]
+[[Skeletal regions: Lower limbs | Skeletal-regions:-Lower limbs]]
 
-[[Bone groups: Bones of the foot  | Bone-groups:-Bones-of-the-foot ]]
+[[Bone groups: Bones of the foot  | Bone-groups:-Bones of the foot]]
 
-[[Bone subgroups: Medial cuneiform | Bone-subgroups:-Medial-cuneiform ]]
+[[Bone: Medial cuneiform | Bone:-Medial cuneiform]]

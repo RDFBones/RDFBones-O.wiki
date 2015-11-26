@@ -1,6 +1,6 @@
 ## Sutura mendosa
 
-[[fma | FMA]]:
+[[obo | OBO]]:
 
 [[galen | GALEN]]:
 

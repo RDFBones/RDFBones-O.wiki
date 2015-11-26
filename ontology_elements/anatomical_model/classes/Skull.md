@@ -1,6 +1,6 @@
 ## Skull
 
-[[fma | FMA]]:FMA_46565
+[[obo | OBO]]:FMA_46565
 
 [[galen | GALEN]]:Skull
 

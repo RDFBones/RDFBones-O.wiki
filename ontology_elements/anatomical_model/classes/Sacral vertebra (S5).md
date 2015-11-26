@@ -1,6 +1,6 @@
 ## Sacral vertebra (S5) 
 
-[[fma | FMA]]:FMA_63526
+[[obo | OBO]]:FMA_63526
 
 [[galen | GALEN]]:FifthSacralVertebra
 

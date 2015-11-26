@@ -1,6 +1,6 @@
 ## Thoracic vertebra (T12) 
 
-[[fma | FMA]]:FMA_63514
+[[obo | OBO]]:FMA_63514
 
 [[galen | GALEN]]:TwelfthThoracicVertebra
 

@@ -1,6 +1,6 @@
 ## Thoracic vertebra (T6) 
 
-[[fma | FMA]]:FMA_63508
+[[obo | OBO]]:FMA_63508
 
 [[galen | GALEN]]:SixthThoracicVertebra
 

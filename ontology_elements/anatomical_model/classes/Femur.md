@@ -1,6 +1,6 @@
 ## Femur
 
-[[fma | FMA]]:FMA_9611
+[[obo | OBO]]:FMA_9611
 
 [[galen | GALEN]]:Femur
 
@@ -45,7 +45,7 @@ The whole femur.
 
 [[Anatomical model | Anatomical-model]]
 
-[[Skeletal region:  Bones of the lower limb | Skeletal-region:-Bones of the lower limb]]
+[[Skeletal region: Lower limbs | Skeletal-region:-Lower limbs]]
 
-[[Bone: Femur  | Bone-groups:-Femur]]
+[[Bone: Femur | Bone-groups:-Femur]]
 

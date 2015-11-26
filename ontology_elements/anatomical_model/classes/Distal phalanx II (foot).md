@@ -1,6 +1,6 @@
 ## distal phalanx II (foot)
 
-[[fma | FMA]]:FMA_32628
+[[obo | OBO]]:FMA_32628
 
 [[galen | GALEN]]:DistalPhalanxOfSecondToe
 
@@ -39,16 +39,16 @@ latin: Phalanx distalis
 
 Bone fragment from the distal phalanx II.
 
-The whole phalanx bones II.
+The whole phalanx bone II.
  
 ### Related pages
 
 [[Anatomical model | Anatomical-model]]
 
-[[Skeletal regions: Bones of the lower limb | Skeletal-regions:-Bones of the lower limb]]
+[[Skeletal regions: Lower limbs | Skeletal-regions:-Lower limbs]]
 
 [[Bone groups: Bones of the foot  | Bone-groups:-Bones of the foot]]
 
-[[Bone subgroups: Distal phalanx (foot) | Bone-subgroups:-distal phalanx (foot)]]
+[[Bone subgroups: Distal phalanx (foot) | Bone-subgroups:-Distal phalanx (foot)]]
 
 [[Bone: Distal phalanx II (foot) | Bone:-Distal phalanx II (foot)]]

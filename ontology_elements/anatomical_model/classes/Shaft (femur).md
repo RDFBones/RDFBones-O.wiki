@@ -1,6 +1,6 @@
 ## Shaft (femur)
 
-[[fma | FMA]]:FMA_32847
+[[obo | OBO]]:FMA_32847
 
 [[galen | GALEN]]:
 
@@ -40,9 +40,9 @@ latin:
 
 [[Anatomical model | Anatomical-model]]
 
-[[Skeletal region: Bones of the upper limb | Skeletal-region: Bones-of-the-upper-limb]]
+[[Skeletal region: Lower limbs | Skeletal-region:-Lower limbs]]
 
-[[Bone: Humerus  | Bone: Humerus]]
+[[Bone: Humerus | Bone:-Humerus]]
 
-[[Bone features: Shaft (femur)  | Bone-features: Shaft-(femur)]]
+[[Bone features: Shaft (femur) | Bone-features:-Shaft (femur)]]
 

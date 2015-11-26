@@ -1,6 +1,6 @@
 ## Lumbar vertebra (L5) 
 
-[[fma | FMA]]:FMA_63520
+[[obo | OBO]]:FMA_63520
 
 [[galen | GALEN]]:FifthLumbarVertebra
 

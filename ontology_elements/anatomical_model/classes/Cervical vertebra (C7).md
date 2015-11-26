@@ -1,6 +1,6 @@
 ## Cervical vertebra (C7) 
 
-[[fma | FMA]]:FMA_63500
+[[obo | OBO]]:FMA_63500
 
 [[galen | GALEN]]:SeventhCervicalVertebra
 

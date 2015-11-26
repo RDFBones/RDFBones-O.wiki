@@ -1,6 +1,6 @@
 ## Metacarpal bone III
 
-[[fma | FMA]]:FMA_23901
+[[obo | OBO]]:FMA_23901
 
 [[galen | GALEN]]:ThirdMetacarpal
 
@@ -45,7 +45,7 @@ The whole metacarpal bone III.
 
 [[Anatomical model | Anatomical-model]]
 
-[[Skeletal regions: Bones of the upper limb | Skeletal-regions:-Bones of the upper limb]]
+[[Skeletal regions: Upper limbs | Skeletal-regions:-Upper limbs]]
 
 [[Bone groups: Bones of the hand  | Bone-groups:-Bones of the hand]]
 

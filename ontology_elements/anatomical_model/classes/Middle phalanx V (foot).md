@@ -1,6 +1,6 @@
 ## Middle phalanx V (foot)
 
-[[fma | FMA]]:FMA_32626
+[[obo | OBO]]:FMA_32626
 
 [[galen | GALEN]]:MiddlePhalanxOfFifthToe
 
@@ -47,10 +47,10 @@ The whole middle phalanx V.
 
 [[Anatomical model | Anatomical-model]]
 
-[[Skeletal regions: Bones of the lower limb | Skeletal-regions:-Bones of the lower limb]]
+[[Skeletal regions: Lower limbs | Skeletal-regions:-Lower limbs]]
 
-[[Bone groups: Bones of the foot  | Bone-groups:-Bones of the foot ]]
+[[Bone groups: Bones of the foot | Bone-groups:-Bones of the foot ]]
 
-[[Bone subgroups: Middle phalanx (foot)| Bone-subgroups:-Middle phalanx (foot)]]
+[[Bone subgroups: Middle phalanx (foot) | Bone-subgroups:-Middle phalanx (foot)]]
 
-[[Bone: Middle phalanx V (foot)| Bone:-Middle phalanx V (foot)]]
+[[Bone: Middle phalanx V (foot) | Bone:-Middle phalanx V (foot)]]

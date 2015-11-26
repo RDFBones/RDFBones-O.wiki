@@ -1,6 +1,6 @@
 ## Tarsus
 
-[[fma | FMA]]:FMA_24491
+[[obo | OBO]]:FMA_24491
 
 [[galen | GALEN]]:TarsalBone
 
@@ -46,7 +46,7 @@ All tarsal bones.
 
 [[Anatomical model | Anatomical-model]]
 
-[[Skeletal regions: Bones of the lower limb | Skeletal-regions:-Bones of the lower limb]]
+[[Skeletal regions: Lower limbs | Skeletal-regions:-Lower limbs]]
 
 [[Bone groups: Bones of the foot  | Bone-groups:-Bones of the foot ]]
 

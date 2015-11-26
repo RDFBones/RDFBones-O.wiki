@@ -1,6 +1,6 @@
 ## Pubis
 
-[[fma | FMA]]:FMA_16595
+[[obo | OBO]]:FMA_16595
 
 [[galen | GALEN]]:Pubis
 

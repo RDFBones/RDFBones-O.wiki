@@ -1,6 +1,6 @@
 ## Ischium
 
-[[fma | FMA]]:FMA_16592
+[[obo | OBO]]:FMA_16592
 
 [[galen | GALEN]]:Ischium
 
@@ -48,7 +48,7 @@ The whole ischium.
 
 [[Skeletal regions: Pelvic girdle | Skeletal-regions:-Pelvic girdle]]
 
-[[Bone groups: Hip bone | Bone-groups:-hip bone]]
+[[Bone groups: Hip bone | Bone-groups:-Hip bone]]
 
-[[Bone: Ischium | Bone-groups:-Ischium]]
+[[Bone: Ischium | Bone:-Ischium]]
 

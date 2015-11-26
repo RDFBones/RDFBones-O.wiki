@@ -1,6 +1,6 @@
 ## Distal phalanx IV (hand)
 
-[[fma | FMA]]:FMA_23948
+[[obo | OBO]]:FMA_23948
 
 [[galen | GALEN]]:DistalPhalanxOfRingFinger
 
@@ -39,14 +39,14 @@ latin: Phalanx distalis
 
 Bone fragment from the distal phalanx IV.
 
-The whole phalanx bones IV.
+The whole phalanx bone IV.
  
 
 ### Related pages
 
 [[Anatomical model | Anatomical-model]]
 
-[[Skeletal regions: Bones of the upper limb | Skeletal-regions:-Bones of the upper limb]]
+[[Skeletal regions: Upper limbs | Skeletal-regions:-Upper limbs]]
 
 [[Bone groups: Bones of the hand  | Bone-groups:-Bones of the hand ]]
 

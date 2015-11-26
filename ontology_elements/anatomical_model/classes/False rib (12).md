@@ -1,6 +1,6 @@
 ## False rib (12)
 
-[[fma | FMA]]FMA_8515
+[[obo | OBO]]FMA_8515
 
 [[galen | GALEN]]:TwelfthRib
 
@@ -50,5 +50,5 @@ The whole false rib (12).
 
 [[Bone groups: False ribs | Bone-groups:-False ribs]]
 
-[[Bone: False rib (12) | Bone-groups:-False rib (12)]]
+[[Bone: False rib (12) | Bone:-False rib (12)]]
 

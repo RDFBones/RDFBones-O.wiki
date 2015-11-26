@@ -1,6 +1,6 @@
 ## Axis
 
-[[fma | FMA]]:FMA_63494
+[[obo | OBO]]:FMA_63494
 
 [[galen | GALEN]]:Axis
 

@@ -1,6 +1,6 @@
 ## Thoracic vertebra (T4) 
 
-[[fma | FMA]]:FMA_63506
+[[obo | OBO]]:FMA_63506
 
 [[galen | GALEN]]:FourthThoracicVertebra
 

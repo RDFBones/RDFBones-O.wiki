@@ -1,6 +1,6 @@
 ## Distal epiphysis (tibia)
 
-[[fma | FMA]]:FMA_33116
+[[obo | OBO]]:FMA_33116
 
 [[galen | GALEN]]:DistalEpiphysisOfTibia
 
@@ -41,7 +41,7 @@ latin:
 
 [[Anatomical model | Anatomical-model]]
 
-[[Skeletal region:  Bones of the lower limb | Skeletal-region:-Bones of the lower limb]]
+[[Skeletal region: Lower limbs | Skeletal-region:-Lower limbs]]
 
-[[Bone: Distal epiphysis (tibia)  | Bone-groups:-Distal-epiphysis-(tibia)]]
+[[Bone: Distal epiphysis (tibia) | Bone-groups:-Distal epiphysis (tibia)]]
 

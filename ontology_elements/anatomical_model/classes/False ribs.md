@@ -1,6 +1,6 @@
 ## False ribs
 
-[[fma | FMA]]FMA_7594
+[[obo | OBO]]FMA_7594
 
 [[galen | GALEN]]:
 

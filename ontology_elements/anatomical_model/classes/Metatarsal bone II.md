@@ -1,6 +1,6 @@
 ## Metatarsal bone II
 
-[[fma | FMA]]:FMA_24503
+[[obo | OBO]]:FMA_24503
 
 [[galen | GALEN]]:SecondMetatarsal
 
@@ -44,7 +44,7 @@ The whole metatarsal bone II.
 
 [[Anatomical model | Anatomical-model]]
 
-[[Skeletal regions: Bones of the lower limb | Skeletal-regions:-Bones of the lower limb]]
+[[Skeletal regions: Lower limbs | Skeletal-regions:-Lower limbs]]
 
 [[Bone groups: Bones of the foot  | Bone-groups:-Bones of the foot]]
 

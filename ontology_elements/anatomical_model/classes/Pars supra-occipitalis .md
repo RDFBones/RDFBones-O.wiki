@@ -1,6 +1,6 @@
 ## Pars supra-occipital
 
-[[fma | FMA]]:
+[[obo | OBO]]:
 
 [[galen | GALEN]]:
 
@@ -29,7 +29,6 @@ $List properties that have the element as their range.$
 
 ## Usage note
 
-the colder part of that has no cpommen bonderz with the occipital bones
 
 ### Synonyms
 
@@ -43,11 +42,13 @@ latin:
 
 [[Anatomical model | Anatomical-model]]
 
-[[Skeletal regions: Skull | Skeletal-regions: Skull]]
+[[Skeletal regions: Skull | Skeletal-regions:-Skull]]
 
-[[Bone groups: Cranial bones | Bone-groups: Cranial-bones]]
+[[Bone groups: Cranial bones | Bone-groups:-Cranial bones]]
 
-[Bone: Occipital bone  | Bone: Occipital-bone]]
+[Bone: Occipital bone | Bone:-Occipital bone]]
 
-[[Bone features: Pars supra-occipitalis  | Bone-features: Pars supra-occipitalis]]
+[[Bone features: Pars squama | Bone-features:-Pars squama]]
+
+[[Bone feature subgroups: Pars supra occipitalis | Bone-feature-subgroups:-Pars supra occipitalis]]
 

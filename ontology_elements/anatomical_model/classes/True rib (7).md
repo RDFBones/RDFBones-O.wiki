@@ -1,6 +1,6 @@
 ## True rib (7)
 
-[[fma | FMA]]FMA_8147
+[[obo | OBO]]FMA_8147
 
 [[galen | GALEN]]:SeventhRib
 
@@ -50,5 +50,5 @@ The whole true rib (7).
 
 [[Bone groups: True ribs | Bone-groups:-True ribs]]
 
-[[Bone: True rib (7) | Bone-groups:-True rib (7)]]
+[[Bone: True rib (7) | Bone:-True rib (7)]]
 

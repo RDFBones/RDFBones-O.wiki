@@ -1,6 +1,6 @@
 ## Sacral vertebra (S2) 
 
-[[fma | FMA]]:FMA_63524
+[[obo | OBO]]:FMA_63524
 
 [[galen | GALEN]]:ThirdSacralVertebra
 
