@@ -1,6 +1,6 @@
 ## Tibia
 
-[[fma | FMA]]:FMA_24476
+[[obo | OBO]]:FMA_24476
 
 [[galen | GALEN]]:Tibia
 

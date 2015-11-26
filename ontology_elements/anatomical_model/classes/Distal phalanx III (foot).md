@@ -1,6 +1,6 @@
 ## distal phalanx III (foot)
 
-[[fma | FMA]]:FMA_32629
+[[obo | OBO]]:FMA_32629
 
 [[galen | GALEN]]:DistalPhalanxOfThirdToe
 

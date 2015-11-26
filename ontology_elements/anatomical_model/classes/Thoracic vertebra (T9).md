@@ -1,6 +1,6 @@
 ## Thoracic vertebra (T9) 
 
-[[fma | FMA]]:FMA_63511
+[[obo | OBO]]:FMA_63511
 
 [[galen | GALEN]]:NinthThoracicVertebra
 

@@ -1,6 +1,6 @@
 ## Thoracic vertebra (T8) 
 
-[[fma | FMA]]:FMA_63510
+[[obo | OBO]]:FMA_63510
 
 [[galen | GALEN]]:EighthThoracicVertebra
 

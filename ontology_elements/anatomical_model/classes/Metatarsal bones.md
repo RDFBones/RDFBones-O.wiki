@@ -1,6 +1,6 @@
 ## Metatarsal bones
 
-[[fma | FMA]]:FMA_24492
+[[obo | OBO]]:FMA_24492
 
 [[galen | GALEN]]:Metatarsal
 

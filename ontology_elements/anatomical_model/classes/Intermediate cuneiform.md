@@ -1,6 +1,6 @@
 ## Intermediate cuneiform
 
-[[fma | FMA]]:FMA_24519
+[[obo | OBO]]:FMA_24519
 
 [[galen | GALEN]]:IntermediateCuneiform
 

@@ -1,6 +1,6 @@
 ## Vertebrae sacrales
 
-[[fma | FMA]]:FMA_12526
+[[obo | OBO]]:FMA_12526
 
 [[galen | GALEN]]:SacralVertebra
 

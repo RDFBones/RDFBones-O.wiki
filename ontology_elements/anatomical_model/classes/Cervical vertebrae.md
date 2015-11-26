@@ -1,6 +1,6 @@
 ## Cervical vertebrae
 
-[[fma | FMA]]:FMA_9915
+[[obo | OBO]]:FMA_9915
 
 [[galen | GALEN]]:CervicalVertebra
 

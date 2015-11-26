@@ -1,6 +1,6 @@
 ## Vertebral column
 
-[[fma | FMA]]:FMA_13478
+[[obo | OBO]]:FMA_13478
 
 [[galen | GALEN]]:Vertebra
 

@@ -1,6 +1,6 @@
 ## Middle phalanx (foot)
 
-[[fma | FMA]]:FMA_75817
+[[obo | OBO]]:FMA_75817
 
 [[galen | GALEN]]:MiddlePhalanx
 

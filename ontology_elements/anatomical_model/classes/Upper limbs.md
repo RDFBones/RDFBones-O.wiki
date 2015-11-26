@@ -1,6 +1,6 @@
 ## Upper limbs
 
-[[fma | FMA]]:FMA_7183
+[[obo | OBO]]:FMA_7183
 
 [[galen | GALEN]]:Upper limb
 

@@ -1,6 +1,6 @@
 ## Talus
 
-[[fma | FMA]]:FMA_9708
+[[obo | OBO]]:FMA_9708
 
 [[galen | GALEN]]:Talus
 

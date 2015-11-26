@@ -1,6 +1,6 @@
 ##  Carpal bones
 
-[[fma | FMA]]:FMA_23889
+[[obo | OBO]]:FMA_23889
 
 [[galen | GALEN]]:CarpalBone
 

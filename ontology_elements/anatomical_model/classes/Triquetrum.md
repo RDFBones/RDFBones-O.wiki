@@ -1,6 +1,6 @@
 ## Triquetrum
 
-[[fma | FMA]]FMA_23715
+[[obo | OBO]]FMA_23715
 
 [[galen | GALEN]]:Triquetral
 

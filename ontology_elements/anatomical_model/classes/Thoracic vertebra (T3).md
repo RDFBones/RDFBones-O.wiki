@@ -1,6 +1,6 @@
 ## Thoracic vertebra (T3) 
 
-[[fma | FMA]]:FMA_63505
+[[obo | OBO]]:FMA_63505
 
 [[galen | GALEN]]:ThirdThoracicVertebra
 

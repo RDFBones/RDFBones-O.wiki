@@ -1,6 +1,6 @@
 ## Xiphoid process
 
-[[fma | FMA]]:FMA_7488
+[[obo | OBO]]:FMA_7488
 
 [[galen | GALEN]]:
 

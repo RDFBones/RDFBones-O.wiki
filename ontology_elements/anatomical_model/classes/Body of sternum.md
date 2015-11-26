@@ -1,6 +1,6 @@
 ## Body of sternum
 
-[[fma | FMA]]:FMA_7487
+[[obo | OBO]]:FMA_7487
 
 [[galen | GALEN]]:
 

@@ -1,6 +1,6 @@
 ## Hip bone
 
-[[fma | FMA]]:FMA_16585
+[[obo | OBO]]:FMA_16585
 
 [[galen | GALEN]]:Hip
 

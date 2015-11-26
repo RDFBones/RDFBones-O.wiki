@@ -1,6 +1,6 @@
 ## Thoracic bones
 
-[[fma | FMA]]:FMA_7481
+[[obo | OBO]]:FMA_7481
 
 [[galen | GALEN]]:Thorax
 

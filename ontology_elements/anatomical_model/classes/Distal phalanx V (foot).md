@@ -1,6 +1,6 @@
 ## distal phalanx V (foot)
 
-[[fma | FMA]]:FMA_32631
+[[obo | OBO]]:FMA_32631
 
 [[galen | GALEN]]:DistalPhalanxOfFifthToe
 

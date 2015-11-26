@@ -1,6 +1,6 @@
 ## Manubrium sterni 
 
-[[fma | FMA]]:FMA_7486
+[[obo | OBO]]:FMA_7486
 
 [[galen | GALEN]]:ManubriumSterni
 

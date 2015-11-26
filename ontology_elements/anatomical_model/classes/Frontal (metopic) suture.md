@@ -1,6 +1,6 @@
 ## Frontal (metopic) suture 
 
-[[fma | FMA]]:
+[[obo | OBO]]:
 
 [[galen | GALEN]]:
 

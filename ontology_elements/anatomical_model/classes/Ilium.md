@@ -1,6 +1,6 @@
 ## Ilium
 
-[[fma | FMA]]:FMA_16589
+[[obo | OBO]]:FMA_16589
 
 [[galen | GALEN]]:Ilium
 

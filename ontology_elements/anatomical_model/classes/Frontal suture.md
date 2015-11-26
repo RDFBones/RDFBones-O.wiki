@@ -1,6 +1,6 @@
 ## Frontal suture
 
-[[fma | FMA]]:FMA_52989
+[[obo | OBO]]:FMA_52989
 
 [[galen | GALEN]]:FrontalSuture
 

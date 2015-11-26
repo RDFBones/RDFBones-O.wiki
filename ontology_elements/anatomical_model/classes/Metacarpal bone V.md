@@ -1,6 +1,6 @@
 ## Metacarpal bone V
 
-[[fma | FMA]]:FMA_23903
+[[obo | OBO]]:FMA_23903
 
 [[galen | GALEN]]:FifthMetacarpal
 

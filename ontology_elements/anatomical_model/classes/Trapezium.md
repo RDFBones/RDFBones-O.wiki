@@ -1,6 +1,6 @@
 ## Trapezium
 
-[[fma | FMA]]FMA_23721
+[[obo | OBO]]FMA_23721
 
 [[galen | GALEN]]:Trapezium
 

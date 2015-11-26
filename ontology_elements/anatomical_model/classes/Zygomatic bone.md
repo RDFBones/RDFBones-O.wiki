@@ -1,6 +1,6 @@
 ## Zypomatic bone
 
-[[fma | FMA]]:FMA_52747
+[[obo | OBO]]:FMA_52747
 
 [[galen | GALEN]]:ZygomaticBone
 

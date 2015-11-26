@@ -1,6 +1,6 @@
 ## Thoracic vertebra (T5) 
 
-[[fma | FMA]]:FMA_63507
+[[obo | OBO]]:FMA_63507
 
 [[galen | GALEN]]:FifthThoracicVertebra
 

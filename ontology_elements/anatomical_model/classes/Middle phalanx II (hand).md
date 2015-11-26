@@ -1,6 +1,6 @@
 ## Middle phalanx II (hand)
 
-[[fma | FMA]]:FMA_23933
+[[obo | OBO]]:FMA_23933
 
 [[galen | GALEN]]:MiddlePhalanxOfIndexFinger
 

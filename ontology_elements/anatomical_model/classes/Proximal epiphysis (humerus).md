@@ -1,6 +1,6 @@
 ## Proximal epiphysis 
 
-[[fma | FMA]]:FMA_23362
+[[obo | OBO]]:FMA_23362
 
 [[galen | GALEN]]:ProximalEpiphysisOfHumerus
 

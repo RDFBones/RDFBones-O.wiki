@@ -1,6 +1,6 @@
 ## Lumbar vertebra (L4) 
 
-[[fma | FMA]]:FMA_63519
+[[obo | OBO]]:FMA_63519
 
 [[galen | GALEN]]:FourthLumbarVertebra
 

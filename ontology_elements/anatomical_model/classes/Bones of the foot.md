@@ -1,6 +1,6 @@
 ## Bones of the foot
 
-[[fma | FMA]]:FMA_9664
+[[obo | OBO]]:FMA_9664
 
 [[galen | GALEN]]:Foot
 

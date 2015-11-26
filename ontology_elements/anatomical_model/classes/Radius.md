@@ -1,6 +1,6 @@
 ## Radius
 
-[[fma | FMA]]:FMA_23463
+[[obo | OBO]]:FMA_23463
 
 [[galen | GALEN]]:Radius
 

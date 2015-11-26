@@ -1,6 +1,6 @@
 ## Thoracic vertebra (T7) 
 
-[[fma | FMA]]:FMA_63509
+[[obo | OBO]]:FMA_63509
 
 [[galen | GALEN]]:SeventhThoracicVertebra
 

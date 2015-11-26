@@ -1,6 +1,6 @@
 ## Os sacrum
 
-[[fma | FMA]]:FMA_16202
+[[obo | OBO]]:FMA_16202
 
 [[galen | GALEN]]:Sacrum
 

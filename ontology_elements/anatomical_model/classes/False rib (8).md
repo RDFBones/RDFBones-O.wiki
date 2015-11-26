@@ -1,6 +1,6 @@
 ## False rib (8)
 
-[[fma | FMA]]FMA_8120
+[[obo | OBO]]FMA_8120
 
 [[galen | GALEN]]:EighthRib
 

@@ -1,6 +1,6 @@
 ## Femoral head
 
-[[fma | FMA]]:
+[[obo | OBO]]:
 
 [[galen | GALEN]]:FemoralHead
 

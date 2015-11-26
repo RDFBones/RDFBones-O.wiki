@@ -1,6 +1,6 @@
 ## distal phalanx II (foot)
 
-[[fma | FMA]]:FMA_32628
+[[obo | OBO]]:FMA_32628
 
 [[galen | GALEN]]:DistalPhalanxOfSecondToe
 

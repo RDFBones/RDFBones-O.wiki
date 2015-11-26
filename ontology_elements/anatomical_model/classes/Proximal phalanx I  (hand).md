@@ -1,6 +1,6 @@
 ## Proximal phalanx I (hand)
 
-[[fma | FMA]]:FMA_23918
+[[obo | OBO]]:FMA_23918
 
 [[galen | GALEN]]:ProximalPhalanxOfFinger
 

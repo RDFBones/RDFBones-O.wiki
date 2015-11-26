@@ -1,6 +1,6 @@
 ## Proximal epiphysis (radius)
 
-[[fma | FMA]]:FMA_39780
+[[obo | OBO]]:FMA_39780
 
 [[galen | GALEN]]:ProximalEpiphysisOfRadius
 

@@ -1,6 +1,6 @@
 ## Shaft (femur)
 
-[[fma | FMA]]:FMA_32847
+[[obo | OBO]]:FMA_32847
 
 [[galen | GALEN]]:
 

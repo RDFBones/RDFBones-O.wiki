@@ -1,6 +1,6 @@
 ## True rib (2)
 
-[[fma | FMA]]FMA_7620
+[[obo | OBO]]FMA_7620
 
 [[galen | GALEN]]:SecondRib
 

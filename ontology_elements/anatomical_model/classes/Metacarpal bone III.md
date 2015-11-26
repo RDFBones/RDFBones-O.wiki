@@ -1,6 +1,6 @@
 ## Metacarpal bone III
 
-[[fma | FMA]]:FMA_23901
+[[obo | OBO]]:FMA_23901
 
 [[galen | GALEN]]:ThirdMetacarpal
 

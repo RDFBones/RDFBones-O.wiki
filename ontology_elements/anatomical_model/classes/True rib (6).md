@@ -1,6 +1,6 @@
 ## True rib (6)
 
-[[fma | FMA]]FMA_8147
+[[obo | OBO]]FMA_8147
 
 [[galen | GALEN]]:SixthRib
 

@@ -1,6 +1,6 @@
 ## Middle phalanx V (hand)
 
-[[fma | FMA]]:FMA_23936
+[[obo | OBO]]:FMA_23936
 
 [[galen | GALEN]]:MiddlePhalanxOfLittleFinger
 

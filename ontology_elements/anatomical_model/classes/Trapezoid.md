@@ -1,6 +1,6 @@
 ## Trapezoid
 
-[[fma | FMA]]FMA_23724
+[[obo | OBO]]FMA_23724
 
 [[galen | GALEN]]:Trapezoid
 

@@ -1,6 +1,6 @@
 ## Lower limbs
 
-[[fma | FMA]]:FMA_7184
+[[obo | OBO]]:FMA_7184
 
 [[galen | GALEN]]:Lower limb
 

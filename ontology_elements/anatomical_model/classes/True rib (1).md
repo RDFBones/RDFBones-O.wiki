@@ -1,6 +1,6 @@
 ## True rib (1)
 
-[[fma | FMA]]FMA_7597
+[[obo | OBO]]FMA_7597
 
 [[galen | GALEN]]:FirstRib
 

@@ -1,6 +1,6 @@
 ## Distal epiphysis (radius)
 
-[[fma | FMA]]:FMA_33776
+[[obo | OBO]]:FMA_33776
 
 [[galen | GALEN]]:DistalEpiphysisOfRadius
 

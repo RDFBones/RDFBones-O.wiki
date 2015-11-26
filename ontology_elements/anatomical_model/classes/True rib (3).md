@@ -1,6 +1,6 @@
 ## True rib (3)
 
-[[fma | FMA]]FMA_7638
+[[obo | OBO]]FMA_7638
 
 [[galen | GALEN]]:ThirdRib
 

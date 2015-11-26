@@ -1,6 +1,6 @@
 ## Pars squama
 
-[[fma | FMA]]:FMA_52883
+[[obo | OBO]]:FMA_52883
 
 [[galen | GALEN]]:
 

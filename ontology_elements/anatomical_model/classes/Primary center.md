@@ -1,6 +1,6 @@
 ## Primary center
 
-[[fma | FMA]]:FMA_75447
+[[obo | OBO]]:FMA_75447
 
 [[galen | GALEN]]:
 

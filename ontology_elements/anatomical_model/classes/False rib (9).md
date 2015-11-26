@@ -1,6 +1,6 @@
 ## False rib (9)
 
-[[fma | FMA]]FMA_8337
+[[obo | OBO]]FMA_8337
 
 [[galen | GALEN]]:NinthRib
 

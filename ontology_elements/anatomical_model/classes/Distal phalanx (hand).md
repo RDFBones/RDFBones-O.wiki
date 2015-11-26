@@ -1,6 +1,6 @@
 ## Distal phalanx (hand)
 
-[[fma | FMA]]:FMA_75818
+[[obo | OBO]]:FMA_75818
 
 [[galen | GALEN]]:DistalPhalanx
 

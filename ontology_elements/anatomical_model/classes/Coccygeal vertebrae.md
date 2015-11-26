@@ -1,6 +1,6 @@
 ## Coccygeal vertebrae
 
-[[fma | FMA]]:FMA_12527
+[[obo | OBO]]:FMA_12527
 
 [[galen | GALEN]]:CoccygealVertebra
 

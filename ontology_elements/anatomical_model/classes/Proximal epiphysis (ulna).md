@@ -1,6 +1,6 @@
 ## Proximal epiphysis (ulna)
 
-[[fma | FMA]]:FMA_33751
+[[obo | OBO]]:FMA_33751
 
 [[galen | GALEN]]:ProximalEpiphysisOfUlna
 

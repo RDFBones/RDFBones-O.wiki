@@ -1,6 +1,6 @@
 ## Sphenoid fontanelle 
 
-[[fma | FMA]]:FMA_75441
+[[obo | OBO]]:FMA_75441
 
 [[galen | GALEN]]:
 

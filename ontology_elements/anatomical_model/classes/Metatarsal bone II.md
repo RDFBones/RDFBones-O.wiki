@@ -1,6 +1,6 @@
 ## Metatarsal bone II
 
-[[fma | FMA]]:FMA_24503
+[[obo | OBO]]:FMA_24503
 
 [[galen | GALEN]]:SecondMetatarsal
 

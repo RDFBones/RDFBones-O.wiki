@@ -1,6 +1,6 @@
 ## Cervical vertebra (C6) 
 
-[[fma | FMA]]:FMA_63499
+[[obo | OBO]]:FMA_63499
 
 [[galen | GALEN]]:SixthCervicalVertebra
 

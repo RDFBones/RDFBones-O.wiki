@@ -1,6 +1,6 @@
 ## Proximal phalanx (foot)
 
-[[fma | FMA]]:FMA_75828
+[[obo | OBO]]:FMA_75828
 
 [[galen | GALEN]]:ProximalPhalanx
 <!---

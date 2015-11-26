@@ -1,6 +1,6 @@
 ## Proximal phalanx V (foot)
 
-[[fma | FMA]]:FMA_32621
+[[obo | OBO]]:FMA_32621
 
 [[galen | GALEN]]:ProximalPhalanxFifthToe
 <!---

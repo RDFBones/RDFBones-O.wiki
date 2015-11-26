@@ -1,6 +1,6 @@
 ## Proximal epiphysis (tibia)
 
-[[fma | FMA]]:FMA_33113
+[[obo | OBO]]:FMA_33113
 
 [[galen | GALEN]]:ProximalEpiphysisOfTibia
 

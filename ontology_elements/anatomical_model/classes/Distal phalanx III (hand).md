@@ -1,6 +1,6 @@
 ## Distal phalanx III (hand)
 
-[[fma | FMA]]:FMA_23947
+[[obo | OBO]]:FMA_23947
 
 [[galen | GALEN]]:DistalPhalanxOfMiddleFinger
 

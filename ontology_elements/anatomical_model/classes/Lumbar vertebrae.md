@@ -1,6 +1,6 @@
 ## Lumbar vertebrae
 
-[[fma | FMA]]:FMA_9921
+[[obo | OBO]]:FMA_9921
 
 [[galen | GALEN]]:LumbarVertebra
 

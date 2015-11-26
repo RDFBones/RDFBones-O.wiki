@@ -1,6 +1,6 @@
 ## Metacarpal bone I
 
-[[fma | FMA]]:FMA_23899
+[[obo | OBO]]:FMA_23899
 
 [[galen | GALEN]]:FirstMetacarpal
 

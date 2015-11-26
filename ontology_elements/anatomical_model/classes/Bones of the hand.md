@@ -1,6 +1,6 @@
 ## Bones of the hand
 
-[[fma | FMA]]:FMA_9712
+[[obo | OBO]]:FMA_9712
 
 [[galen | GALEN]]:Hand
 

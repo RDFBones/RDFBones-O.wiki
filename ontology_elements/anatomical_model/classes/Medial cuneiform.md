@@ -1,6 +1,6 @@
 ## Medial cuneiform
 
-[[fma | FMA]]:FMA_24518
+[[obo | OBO]]:FMA_24518
 
 [[galen | GALEN]]:MedialCuneiform
 

@@ -1,6 +1,6 @@
 ## Navicular
 
-[[fma | FMA]]:FMA_24499
+[[obo | OBO]]:FMA_24499
 
 [[galen | GALEN]]:Navicular
 

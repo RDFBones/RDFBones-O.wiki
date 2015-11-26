@@ -1,6 +1,6 @@
 ## distal phalanx (foot)
 
-[[fma | FMA]]:FMA_75830
+[[obo | OBO]]:FMA_75830
 
 [[galen | GALEN]]:DistalPhalanx
 

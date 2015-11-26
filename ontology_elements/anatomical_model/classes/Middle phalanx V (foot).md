@@ -1,6 +1,6 @@
 ## Middle phalanx V (foot)
 
-[[fma | FMA]]:FMA_32626
+[[obo | OBO]]:FMA_32626
 
 [[galen | GALEN]]:MiddlePhalanxOfFifthToe
 

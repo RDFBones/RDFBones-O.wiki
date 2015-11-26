@@ -1,6 +1,6 @@
 ## Femur
 
-[[fma | FMA]]:FMA_9611
+[[obo | OBO]]:FMA_9611
 
 [[galen | GALEN]]:Femur
 

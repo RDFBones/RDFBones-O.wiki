@@ -1,6 +1,6 @@
 ## Sternum
 
-[[fma | FMA]]:FMA_7485
+[[obo | OBO]]:FMA_7485
 
 [[galen | GALEN]]:Sternum
 

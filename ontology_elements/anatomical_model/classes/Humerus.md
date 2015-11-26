@@ -1,6 +1,6 @@
 ## Humerus
 
-[[fma | FMA]]:FMA_13303
+[[obo | OBO]]:FMA_13303
 
 [[galen | GALEN]]:Humerus
 

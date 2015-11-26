@@ -1,6 +1,6 @@
 ## Middle phalanx IV (hand)
 
-[[fma | FMA]]:FMA_23935
+[[obo | OBO]]:FMA_23935
 
 [[galen | GALEN]]:MiddlePhalanxOfRingFinger
 

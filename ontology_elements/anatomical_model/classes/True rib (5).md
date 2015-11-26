@@ -1,6 +1,6 @@
 ## True rib (5)
 
-[[fma | FMA]]FMA_7776
+[[obo | OBO]]FMA_7776
 
 [[galen | GALEN]]:FifthRib
 

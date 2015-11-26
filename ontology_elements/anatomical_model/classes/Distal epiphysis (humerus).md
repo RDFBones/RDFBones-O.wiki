@@ -1,6 +1,6 @@
 ## Distal epiphysis (humerus)
 
-[[fma | FMA]]:FMA_32826
+[[obo | OBO]]:FMA_32826
 
 [[galen | GALEN]]:DistalEpiphysisOfHumerus
 

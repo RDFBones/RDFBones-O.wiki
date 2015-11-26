@@ -1,6 +1,6 @@
 ## Cervical vertebra (C3) 
 
-[[fma | FMA]]:FMA_63496
+[[obo | OBO]]:FMA_63496
 
 [[galen | GALEN]]:ThirdCervicalVertebra
 

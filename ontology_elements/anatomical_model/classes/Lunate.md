@@ -1,6 +1,6 @@
 ## Lunate
 
-[[fma | FMA]]FMA_23712
+[[obo | OBO]]FMA_23712
 
 [[galen | GALEN]]:Lunate
 

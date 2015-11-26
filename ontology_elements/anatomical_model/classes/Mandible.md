@@ -1,6 +1,6 @@
 ## Mandible
 
-[[fma | FMA]]:FMA_52748
+[[obo | OBO]]:FMA_52748
 
 [[galen | GALEN]]:Mandible
 

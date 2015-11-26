@@ -1,6 +1,6 @@
 ## Pars supra-occipital
 
-[[fma | FMA]]:
+[[obo | OBO]]:
 
 [[galen | GALEN]]:
 

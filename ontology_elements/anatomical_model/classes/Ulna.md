@@ -1,6 +1,6 @@
 ## Ulna
 
-[[fma | FMA]]:FMA_23466
+[[obo | OBO]]:FMA_23466
 
 [[galen | GALEN]]:Ulna
 

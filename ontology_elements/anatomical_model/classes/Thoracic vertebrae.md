@@ -1,6 +1,6 @@
 ## Thoracic vertebrae
 
-[[fma | FMA]]:FMA_9139
+[[obo | OBO]]:FMA_9139
 
 [[galen | GALEN]]:ThoracicVertebra
 

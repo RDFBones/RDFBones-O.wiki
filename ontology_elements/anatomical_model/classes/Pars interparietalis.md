@@ -1,6 +1,6 @@
 ## Pars interparietalis
 
-[[fma | FMA]]:
+[[obo | OBO]]:
 
 [[galen | GALEN]]:
 

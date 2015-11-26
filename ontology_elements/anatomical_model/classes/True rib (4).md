@@ -1,6 +1,6 @@
 ## True rib (4)
 
-[[fma | FMA]]FMA_7749
+[[obo | OBO]]FMA_7749
 
 [[galen | GALEN]]:FourthRib
 

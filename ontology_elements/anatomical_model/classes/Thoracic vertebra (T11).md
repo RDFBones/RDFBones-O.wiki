@@ -1,6 +1,6 @@
 ## Thoracic vertebra (T11) 
 
-[[fma | FMA]]:FMA_63513
+[[obo | OBO]]:FMA_63513
 
 [[galen | GALEN]]:EleventhThoracicVertebra
 

@@ -1,6 +1,6 @@
 ## Thoracic vertebra (T1) 
 
-[[fma | FMA]]:FMA_63503
+[[obo | OBO]]:FMA_63503
 
 [[galen | GALEN]]:FirstThoracicVertebra
 

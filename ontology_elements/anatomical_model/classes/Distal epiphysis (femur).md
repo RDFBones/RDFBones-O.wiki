@@ -1,6 +1,6 @@
 ## Distal epiphysis (femur)
 
-[[fma | FMA]]:FMA_32844
+[[obo | OBO]]:FMA_32844
 
 [[galen | GALEN]]:DistalEpiphysealCartiage
 

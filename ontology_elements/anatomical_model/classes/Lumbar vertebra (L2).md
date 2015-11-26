@@ -1,6 +1,6 @@
 ## Lumbar vertebra (L2) 
 
-[[fma | FMA]]:FMA_63517
+[[obo | OBO]]:FMA_63517
 
 [[galen | GALEN]]:SecondLumbarVertebra
 

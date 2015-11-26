@@ -1,6 +1,6 @@
 ## Thoracic vertebra (T2) 
 
-[[fma | FMA]]:FMA_63504
+[[obo | OBO]]:FMA_63504
 
 [[galen | GALEN]]:SecondThoracicVertebra
 

@@ -1,6 +1,6 @@
 ## Metatarsal bone I
 
-[[fma | FMA]]:FMA_24502
+[[obo | OBO]]:FMA_24502
 
 [[galen | GALEN]]:FirstMetatarsal
 

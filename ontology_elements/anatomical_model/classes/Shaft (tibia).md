@@ -1,6 +1,6 @@
 ## Shaft (tibia)
 
-[[fma | FMA]]:FMA_33125
+[[obo | OBO]]:FMA_33125
 
 [[galen | GALEN]]:TibiaShaft
 

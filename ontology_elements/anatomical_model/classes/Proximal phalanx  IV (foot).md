@@ -1,6 +1,6 @@
 ## Proximal phalanx IV (foot)
 
-[[fma | FMA]]:FMA_32620
+[[obo | OBO]]:FMA_32620
 
 [[galen | GALEN]]:ProximalPhalanxFourthToe
 <!---

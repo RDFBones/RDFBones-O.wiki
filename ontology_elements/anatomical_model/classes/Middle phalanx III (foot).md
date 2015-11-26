@@ -1,6 +1,6 @@
 ## Middle phalanx III (foot)
 
-[[fma | FMA]]:FMA_32624
+[[obo | OBO]]:FMA_32624
 
 [[galen | GALEN]]:MiddlePhalanxOfThirdToe
 

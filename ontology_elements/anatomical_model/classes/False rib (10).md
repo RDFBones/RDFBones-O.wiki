@@ -1,6 +1,6 @@
 ## False rib (11)
 
-[[fma | FMA]]FMA_7595
+[[obo | OBO]]FMA_7595
 
 [[galen | GALEN]]:EleventhRib
 

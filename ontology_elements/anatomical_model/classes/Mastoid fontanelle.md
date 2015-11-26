@@ -1,6 +1,6 @@
 ## Mastoid fontanelle 
 
-[[fma | FMA]]:FMA_75442
+[[obo | OBO]]:FMA_75442
 
 [[galen | GALEN]]:
 

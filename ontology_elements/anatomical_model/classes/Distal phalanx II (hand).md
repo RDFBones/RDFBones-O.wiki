@@ -1,6 +1,6 @@
 ## Distal phalanx II (hand)
 
-[[fma | FMA]]:FMA_23946
+[[obo | OBO]]:FMA_23946
 
 [[galen | GALEN]]:DistalPhalanxOfIndexFinger
 

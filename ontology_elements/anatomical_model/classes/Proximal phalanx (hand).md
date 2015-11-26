@@ -1,6 +1,6 @@
 ## Proximal phalanx (hand)
 
-[[fma | FMA]]:FMA_75816
+[[obo | OBO]]:FMA_75816
 
 [[galen | GALEN]]:ProximalPhalanx
 

@@ -1,6 +1,6 @@
 ## Proximal phalanx IV (hand)
 
-[[fma | FMA]]:FMA_23921
+[[obo | OBO]]:FMA_23921
 
 [[galen | GALEN]]:ProximalPhalanxOfRingFinger
 

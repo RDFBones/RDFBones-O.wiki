@@ -1,6 +1,6 @@
 ## Pars lateralis 
 
-[[fma | FMA]]:FMA_52735
+[[obo | OBO]]:FMA_52735
 
 [[galen | GALEN]]:OccipitalBone
 

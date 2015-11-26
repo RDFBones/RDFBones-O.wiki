@@ -1,6 +1,6 @@
 ## Metatarsal bone IV
 
-[[fma | FMA]]:FMA_24505
+[[obo | OBO]]:FMA_24505
 
 [[galen | GALEN]]:FourthMetatarsal
 

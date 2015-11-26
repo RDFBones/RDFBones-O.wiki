@@ -1,6 +1,6 @@
 ## Distal phalanx V (hand)
 
-[[fma | FMA]]:FMA_23949
+[[obo | OBO]]:FMA_23949
 
 [[galen | GALEN]]:DistalPhalanxOfLittleFinger
 

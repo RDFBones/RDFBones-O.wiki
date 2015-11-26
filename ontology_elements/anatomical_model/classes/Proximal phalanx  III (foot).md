@@ -1,6 +1,6 @@
 ## Proximal phalanx III (foot)
 
-[[fma | FMA]]:FMA_32619
+[[obo | OBO]]:FMA_32619
 
 [[galen | GALEN]]:ProximalPhalanxThirdToe
 <!---

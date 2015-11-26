@@ -1,6 +1,6 @@
 ## Scapula
 
-[[fma | FMA]]:FMA_13394
+[[obo | OBO]]:FMA_13394
 
 [[galen | GALEN]]:Scapula
 

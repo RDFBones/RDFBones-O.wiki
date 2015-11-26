@@ -1,6 +1,6 @@
 ## Cranial bones
 
-[[fma | FMA]]:FMA_71325
+[[obo | OBO]]:FMA_71325
 
 [[galen | GALEN]]:ComponentOfCranialBone
 

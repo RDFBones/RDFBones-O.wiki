@@ -1,6 +1,6 @@
 ## Middle phalanx II (foot)
 
-[[fma | FMA]]:FMA_32623
+[[obo | OBO]]:FMA_32623
 
 [[galen | GALEN]]:MiddlePhalanxOfSecondToe
 

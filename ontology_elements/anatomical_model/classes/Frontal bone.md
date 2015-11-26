@@ -1,6 +1,6 @@
 ## Frontal bone
 
-[[fma | FMA]]:FMA_52734
+[[obo | OBO]]:FMA_52734
 
 [[galen | GALEN]]:FrontalBone
 

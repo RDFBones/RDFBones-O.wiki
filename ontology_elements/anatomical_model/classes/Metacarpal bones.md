@@ -1,6 +1,6 @@
 ## Metacarpal bones
 
-[[fma | FMA]]:FMA_9612
+[[obo | OBO]]:FMA_9612
 
 [[galen | GALEN]]:Metacarpal bone
 

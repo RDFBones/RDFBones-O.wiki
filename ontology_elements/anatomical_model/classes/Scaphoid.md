@@ -1,6 +1,6 @@
 ## Scaphoid
 
-[[fma | FMA]]FMA_23709
+[[obo | OBO]]FMA_23709
 
 [[galen | GALEN]]:Scaphoid
 

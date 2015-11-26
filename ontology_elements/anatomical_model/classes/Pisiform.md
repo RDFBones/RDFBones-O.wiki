@@ -1,6 +1,6 @@
 ## Pisiform
 
-[[fma | FMA]]FMA_23718
+[[obo | OBO]]FMA_23718
 
 [[galen | GALEN]]:Pisiform
 

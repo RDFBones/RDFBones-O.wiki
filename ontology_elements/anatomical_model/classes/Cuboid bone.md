@@ -1,6 +1,6 @@
 ## Cuboid bone
 
-[[fma | FMA]]:FMA_24527
+[[obo | OBO]]:FMA_24527
 
 [[galen | GALEN]]:Cuboid
 

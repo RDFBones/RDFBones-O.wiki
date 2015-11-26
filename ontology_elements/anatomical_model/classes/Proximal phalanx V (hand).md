@@ -1,6 +1,6 @@
 ## Proximal phalanx V (hand)
 
-[[fma | FMA]]:FMA_23921
+[[obo | OBO]]:FMA_23921
 
 [[galen | GALEN]]:ProximalPhalanxOfLittleFinger
 

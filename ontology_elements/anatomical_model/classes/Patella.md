@@ -1,6 +1,6 @@
 ## Patella
 
-[[fma | FMA]]:FMA_24485
+[[obo | OBO]]:FMA_24485
 
 [[galen | GALEN]]:Patella
 

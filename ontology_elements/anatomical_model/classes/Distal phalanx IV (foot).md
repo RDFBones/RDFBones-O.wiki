@@ -1,6 +1,6 @@
 ## distal phalanx IV (foot)
 
-[[fma | FMA]]:FMA_32630
+[[obo | OBO]]:FMA_32630
 
 [[galen | GALEN]]:DistalPhalanxOfFourthToe
 

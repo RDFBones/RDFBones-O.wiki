@@ -1,6 +1,6 @@
 ## Hamate
 
-[[fma | FMA]]FMA_23720
+[[obo | OBO]]FMA_23720
 
 [[galen | GALEN]]:Hamate
 

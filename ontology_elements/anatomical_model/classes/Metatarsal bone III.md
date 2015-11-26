@@ -1,6 +1,6 @@
 ## Metatarsal bone III
 
-[[fma | FMA]]:FMA_24504
+[[obo | OBO]]:FMA_24504
 
 [[galen | GALEN]]:ThirdMetatarsal
 

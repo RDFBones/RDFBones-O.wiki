@@ -1,6 +1,6 @@
 ## Pars basilaris 
 
-[[fma | FMA]]:
+[[obo | OBO]]:
 
 [[galen | GALEN]]:
 

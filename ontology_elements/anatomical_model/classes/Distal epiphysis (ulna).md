@@ -1,6 +1,6 @@
 ## Distal epiphysis (ulna)
 
-[[fma | FMA]]:FMA_33754
+[[obo | OBO]]:FMA_33754
 
 [[galen | GALEN]]:DistalEpiphysisOfUlna
 

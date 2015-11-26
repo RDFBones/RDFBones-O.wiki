@@ -1,6 +1,6 @@
 ## Shaft (radius)
 
-[[fma | FMA]]:FMA_33782
+[[obo | OBO]]:FMA_33782
 
 [[galen | GALEN]]:RadialShaft
 

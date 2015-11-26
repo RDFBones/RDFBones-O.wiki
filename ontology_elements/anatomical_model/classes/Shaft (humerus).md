@@ -1,6 +1,6 @@
 ## Shaft (humerus)
 
-[[fma | FMA]]:FMA_13305
+[[obo | OBO]]:FMA_13305
 
 [[galen | GALEN]]:HumeralShaft
 

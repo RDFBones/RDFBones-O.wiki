@@ -1,6 +1,6 @@
 ## Fibula
 
-[[fma | FMA]]:FMA_24479
+[[obo | OBO]]:FMA_24479
 
 [[galen | GALEN]]:Fibula
 

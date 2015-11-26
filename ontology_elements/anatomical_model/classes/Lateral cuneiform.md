@@ -1,6 +1,6 @@
 ## Lateral cuneiform
 
-[[fma | FMA]]:FMA_24520
+[[obo | OBO]]:FMA_24520
 
 [[galen | GALEN]]:LateralCuneiform
 

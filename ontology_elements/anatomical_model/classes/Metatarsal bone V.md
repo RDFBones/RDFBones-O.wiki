@@ -1,6 +1,6 @@
 ## Metatarsal bone V
 
-[[fma | FMA]]:FMA_24506
+[[obo | OBO]]:FMA_24506
 
 [[galen | GALEN]]:FifthMetatarsal
 

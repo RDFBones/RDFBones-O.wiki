@@ -1,6 +1,6 @@
 ## Shaft (ulna)
 
-[[fma | FMA]]:FMA_33760
+[[obo | OBO]]:FMA_33760
 
 [[galen | GALEN]]:UlnaShaft
 

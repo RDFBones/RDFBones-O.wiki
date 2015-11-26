@@ -1,6 +1,6 @@
 ## Tarsus
 
-[[fma | FMA]]:FMA_24491
+[[obo | OBO]]:FMA_24491
 
 [[galen | GALEN]]:TarsalBone
 

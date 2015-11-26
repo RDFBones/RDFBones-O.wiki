@@ -1,6 +1,6 @@
 ## Anterior fontanelle 
 
-[[fma | FMA]]:FMA_75439
+[[obo | OBO]]:FMA_75439
 
 [[galen | GALEN]]:AnteriorFontanelle
 

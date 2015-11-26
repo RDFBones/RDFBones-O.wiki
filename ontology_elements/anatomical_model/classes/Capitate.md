@@ -1,6 +1,6 @@
 ## Capitate
 
-[[fma | FMA]]FMA_23727
+[[obo | OBO]]FMA_23727
 
 [[galen | GALEN]]:Capitate
 

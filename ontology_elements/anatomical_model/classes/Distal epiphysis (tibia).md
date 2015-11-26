@@ -1,6 +1,6 @@
 ## Distal epiphysis (tibia)
 
-[[fma | FMA]]:FMA_33116
+[[obo | OBO]]:FMA_33116
 
 [[galen | GALEN]]:DistalEpiphysisOfTibia
 

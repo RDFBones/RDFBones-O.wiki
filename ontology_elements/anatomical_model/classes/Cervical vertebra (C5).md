@@ -1,6 +1,6 @@
 ## Cervical vertebra (C5) 
 
-[[fma | FMA]]:FMA_63498
+[[obo | OBO]]:FMA_63498
 
 [[galen | GALEN]]:FifthCervicalVertebra
 

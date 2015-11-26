@@ -1,6 +1,6 @@
 ## Metacarpal bone II
 
-[[fma | FMA]]:FMA_23900
+[[obo | OBO]]:FMA_23900
 
 [[galen | GALEN]]:SecondMetacarpal
 

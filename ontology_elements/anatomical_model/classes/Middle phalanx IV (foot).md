@@ -1,6 +1,6 @@
 ## Middle phalanx IV (foot)
 
-[[fma | FMA]]:FMA_32625
+[[obo | OBO]]:FMA_32625
 
 [[galen | GALEN]]:MiddlePhalanxOfFourthToe
 

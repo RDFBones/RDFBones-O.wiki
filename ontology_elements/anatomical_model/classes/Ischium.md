@@ -1,6 +1,6 @@
 ## Ischium
 
-[[fma | FMA]]:FMA_16592
+[[obo | OBO]]:FMA_16592
 
 [[galen | GALEN]]:Ischium
 

@@ -1,6 +1,6 @@
 ## Calcaneus
 
-[[fma | FMA]]:FMA_24496
+[[obo | OBO]]:FMA_24496
 
 [[galen | GALEN]]:Calcaneum
 

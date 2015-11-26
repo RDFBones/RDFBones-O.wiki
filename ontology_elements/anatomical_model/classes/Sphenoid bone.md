@@ -1,6 +1,6 @@
 ## Sphenoid bone
 
-[[fma | FMA]]:FMA_52736
+[[obo | OBO]]:FMA_52736
 
 [[galen | GALEN]]:SphenoidBone
 
