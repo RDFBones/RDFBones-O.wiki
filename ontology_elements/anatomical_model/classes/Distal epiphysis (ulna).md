@@ -41,8 +41,8 @@ latin:
 
 [[Anatomical model | Anatomical-model]]
 
-[[Skeletal region: Bones of the upper limb | Skeletal-region:-Bones of the upper limb]]
+[[Skeletal region: Upper limbs | Skeletal-region:-Upper limbs]]
 
 [[Bone: Ulna  | Bone-groups:-Ulna]]
 
-[[Bone features: Distal epiphysis (ulna) | Bone-features: Distal epiphysis (ulna)]]
+[[Bone features: Distal epiphysis (ulna) | Bone-features:-Distal epiphysis (ulna)]]

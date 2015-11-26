@@ -50,5 +50,5 @@ The whole true rib (3).
 
 [[Bone groups: True ribs | Bone-groups:-True ribs]]
 
-[[Bone: True rib (3) | Bone-groups:-True rib (3)]]
+[[Bone: True rib (3) | Bone:-True rib (3)]]
 

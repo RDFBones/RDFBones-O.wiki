@@ -39,14 +39,14 @@ latin: Phalanx distalis
 
 Bone fragment from the distal phalanx III.
 
-The whole phalanx bones III.
+The whole phalanx bone III.
  
 
 ### Related pages
 
 [[Anatomical model | Anatomical-model]]
 
-[[Skeletal regions: Bones of the upper limb | Skeletal-regions:-Bones of the upper limb]]
+[[Skeletal regions: Upper limbs | Skeletal-regions:-Upper limbs]]
 
 [[Bone groups: Bones of the hand  | Bone-groups:-Bones of the hand ]]
 

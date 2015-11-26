@@ -44,7 +44,7 @@ The whole metatarsal bone III.
 
 [[Anatomical model | Anatomical-model]]
 
-[[Skeletal regions: Bones of the lower limb | Skeletal-regions:-Bones of the lower limb]]
+[[Skeletal regions: Lower limbs | Skeletal-regions:-Lower limbs]]
 
 [[Bone groups: Bones of the foot  | Bone-groups:-Bones of the foot]]
 

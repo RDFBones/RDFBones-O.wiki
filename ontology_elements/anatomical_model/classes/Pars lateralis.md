@@ -33,11 +33,13 @@ The lateral parts of the occipital bone are situated at the sides of the foramen
 
 ### Synonyms
 
-latin: 
+latin: Pars lateralis ossis occipitalis
 
 ### Examples
 
- 
+Bone fragment from the pars lateralis.
+
+The whole pars lateralis. 
 
 ### Related pages
 

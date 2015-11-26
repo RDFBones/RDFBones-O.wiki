@@ -46,12 +46,12 @@ The whole proximal phalanx III.
 
 [[Anatomical model | Anatomical-model]]
 
-[[Skeletal regions: Bones of the upper limb | Skeletal-regions:-Bones of the upper limb]]
+[[Skeletal regions: Upper limbs | Skeletal-regions:-Upper limbs]]
 
 [[Bone groups: Bones of the hand  | Bone-groups:-Bones of the hand]]
 
 [[Bone subgroups: Proximal phalanx (hand) | Bone-subgroups:-Proximal phalanx (hand)]]
 
-[[Bone: Proximal phalanx III (hand) | Bone:-Proximal phalanx III (hand) ]]
+[[Bone: Proximal phalanx III (hand) | Bone:-Proximal phalanx III (hand)]]
 
 

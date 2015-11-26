@@ -50,5 +50,5 @@ The whole false rib (8).
 
 [[Bone groups: False ribs | Bone-groups:-False ribs]]
 
-[[Bone: False rib (8) | Bone-groups:-False rib (8)]]
+[[Bone: False rib (8) | Bone:-False rib (8)]]
 

@@ -1,4 +1,4 @@
-## Bones of the lower limb
+## Lower limbs
 
 [[fma | FMA]]:FMA_7184
 
@@ -45,4 +45,4 @@ The femur, the patella, the tibia, the fibula, the tarsal bones, the metatarsal 
 
 [[Anatomical model | Anatomical-model]]
 
-[[Skeletal region: Bones of the lower limb | Skeletal-region:-Bones of the lower limb]]
+[[Skeletal region: Lower limbs | Skeletal-region:-Lower limbs]]
