@@ -29,7 +29,9 @@ $List properties that have the element as their range.$
 
 ## Usage note
 
-The temporal bones are located on each lower side of the skull just underneath the temple. Use this class for all bones that are known to be part of the temporal bones, but which could not be identified exactly.
+The temporal bones are located on each lower side of the skull just underneath the temple. 
+
+Use [[obo | OBO]]:FMA_52737 ('Temporal bone') for all bones that are known to be part of the temporal bones, but for which laterality could not be identified exactly. Use [[obo | OBO]]:FMA_52739 ('Left temporal bone') and [[obo | OBO]]:FMA_52738 ('Right temporal bone') for bones of known laterality.
 
 ### Synonyms
 

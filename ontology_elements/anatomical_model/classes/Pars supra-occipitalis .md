@@ -29,14 +29,17 @@ $List properties that have the element as their range.$
 
 ## Usage note
 
+The supra-occipital part of occipital bone, is united with the temporal bone. Use this class for all bones that are known to be part of the pars supra-occipital, but which could not be identified exactly. 
 
 ### Synonyms
 
-latin: 
+latin: Pars supra-occipital ossis occipitalis
 
 ### Examples
 
- 
+Bone fragment from the pars supra-occipital.
+
+The whole pars supra-occipital. 
 
 ### Related pages
 

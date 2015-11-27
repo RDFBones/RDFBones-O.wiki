@@ -29,7 +29,7 @@ $List properties that have the element as their range.$
 
 ## Usage note
 
-The basilar part of the occipital bone extends forward and upward from the foramen magnum, and presents in front an area more or less quadrilateral in outline.
+The basilar part of the occipital bone extends forward and upward from the foramen magnum, and presents in front an area more or less quadrilateral in outline. Use this class for all bones that are known to be part of the pars basilaris, but which could not be identified exactly. 
 
 ### Synonyms
 

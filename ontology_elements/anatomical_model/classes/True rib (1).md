@@ -29,7 +29,9 @@ $List properties that have the element as their range.$
 
 ## Usage note
 
-The true rib (1) is the first rib that are attached to the sternum by a costal cartilage. Use this class for all bones that are known to be part of the true rib (1), but which could not be identified exactly. 
+The true rib (1) is the first rib that are attached to the sternum by a costal cartilage. 
+
+Use [[obo | OBO]]:FMA_7597 ('First rib') for all bones that are known to be part of the temporal bones, but for which laterality could not be identified exactly. Use [[obo | OBO]]:FMA_7987 ('Left first rib') and [[obo | OBO]]:FMA_7857 ('Right first rib') for bones of known laterality.
 
 ### Synonyms
 

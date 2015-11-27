@@ -29,15 +29,17 @@ $List properties that have the element as their range.$
 
 ## Usage note
 
-
+The pars interparietalis is the part of occipital bone, which connects to the pariatel bone. Use this class for all bones that are known to be part of the pars interparietalis, but which could not be identified exactly. 
 
 ### Synonyms
 
-latin: 
+latin: Pars interparietalis ossis occipitalis
 
 ### Examples
 
- 
+Bone fragment from the pars interparietalis.
+
+The whole pars interparietalis. 
 
 ### Related pages
 
