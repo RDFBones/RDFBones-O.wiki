@@ -1,21 +1,18 @@
-## represents
+## is physical representation of
 
-:represents
-
-<!---
-This part is a comment and will not be visible until relations are researched.
+:physicalRepresentation
 
 ## Relations
 
 ### Domain
 
-$Cite classes that are in the domain of the property.$
-$[[ontology prefix | page name]]:uri$
+[[crm | CIDOC-CRM]]:[[E22\_Man-Made_Object | Man-made-object]]
 
 ### Range
 
-$Cite classes that are in the range of the property.$
-$[[ontology prefix | page name]]:uri$
+[[obo | OBO]]:BFO_0000040 ('Material Entity')
+
+<!---
 
 ### Is subproperty of
 
@@ -25,9 +22,11 @@ $[[ontology prefix | page name]]:uri$
 
 $[[ontology prefix | page name]]:uri$
 
+-->
+
 ### Is inverse of
 
-$[[ontology prefix | page name]]:uri$
+:[[hasPhysicalRepresentation | hasPhysicalRepresentation]]
 
 -->
 
@@ -47,8 +46,8 @@ $Other names for the same concept.$
 
 ### Examples
 
-* a cast of a mandible
-* a wax moulage, showing a form of skin disease
+* a cast of a mandible is this mandible's physical representation
+* the fact that a wax moulage illustrates the outward appearance of a certain skin disease
 
 ### Related pages
 
