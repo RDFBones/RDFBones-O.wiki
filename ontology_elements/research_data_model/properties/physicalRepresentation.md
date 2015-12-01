@@ -28,8 +28,6 @@ $[[ontology prefix | page name]]:uri$
 
 :[[hasPhysicalRepresentation | hasPhysicalRepresentation]]
 
--->
-
 ## Usage note
 
 The class refers to artistic representation, in the sense of point 2. in the [wiktionary definition](https://en.wiktionary.org/wiki/represent):
