@@ -28,7 +28,9 @@ $List properties that have the element as their range.$
 
 ## Usage note
 
-The proximal phalanx III is the first phalanx of the third toe. Use this class for all bones that are known to be part of the proximal phalanx III, but which could not be identified exactly. 
+The proximal phalanx III is the first phalanx of the third toe. 
+
+Use [[obo | OBO]]:FMA_32619 ('Proximal phalanx of third bone') for all bones that are known to be part of the parietal bones, but for which laterality could not be identified exactly. Use [[obo | OBO]]:FMA_32637 ('Proximal phalanx of left third bone') and [[obo | OBO]]:FMA_32636 ('Proximal phalanx of right third bone') for bones of known laterality.
 
 ### Synonyms
 

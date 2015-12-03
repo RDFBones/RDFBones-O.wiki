@@ -29,7 +29,9 @@ $List properties that have the element as their range.$
 
 ## Usage note
 
-The intermediate cuneiform is the middle cuneiform bone located between the navicular and the second metatarsal bones. Use this class for all bones that are known to be part of the intermediate cuneiform, but which could not be identified exactly. 
+The intermediate cuneiform is the middle cuneiform bone located between the navicular and the second metatarsal bones. 
+
+Use [[obo | OBO]]:FMA_9613 ('Intermediate cuneiform bone') for all bones that are known to be part of the parietal bones, but for which laterality could not be identified exactly. Use [[obo | OBO]]:FMA_24524 ('Left intermediate cuneiform bone') and [[obo | OBO]]:FMA_24523 ('Right intermediate cuneiform bone') for bones of known laterality.
 
 ### Synonyms
 

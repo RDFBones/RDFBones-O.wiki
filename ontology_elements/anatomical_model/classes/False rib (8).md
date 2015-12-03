@@ -29,7 +29,7 @@ $List properties that have the element as their range.$
 
 ## Usage note
 
-The false rib (8) is the first rib which have no direct cartilaginous union with the sternum. Use this class for all bones that are known to be part of the false rib (8), but which could not be identified exactly. 
+The false rib (8) is the first rib which have no direct cartilaginous union with the sternum. Use [[obo | OBO]]:FMA_8120 ('Eighth rib') for all bones that are known to be part of the temporal bones, but for which laterality could not be identified exactly. Use [[obo | OBO]]:FMA_8310 ('Left eighth rib') and [[obo | OBO]]:FMA_8283 ('Right eighth rib') for bones of known laterality.
 
 ### Synonyms
 

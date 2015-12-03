@@ -29,7 +29,9 @@ $List properties that have the element as their range.$
 
 ## Usage note
 
-The clavicle is a long bone that connect the scapula to the sternum. Use this class for all bones that are known to be part of the clavicle, but which could not be identified exactly. 
+The clavicle is a long bone that connect the scapula to the sternum. U
+
+Use [[obo | OBO]]:FMA_13321 ('Clavicle') for all bones that are known to be part of the parietal bones, but for which laterality could not be identified exactly. Use [[obo | OBO]]:FMA_13323 ('Left clavicle') and [[obo | OBO]]:FMA_13322 ('Right clavicle') for bones of known laterality.
 
 ### Synonyms
 

@@ -29,8 +29,9 @@ $List properties that have the element as their range.$
 
 ## Usage note
 
-The middle phalanx V is the middle segment of the fifth toe. Use this class for all bones that are known to be part of the middle phalanx V, but which could not be identified exactly. 
+The middle phalanx V is the middle segment of the fifth toe. 
 
+Use [[obo | OBO]]:FMA_32626 ('Middle phalanx of little toe') for all bones that are known to be part of the parietal bones, but for which laterality could not be identified exactly. Use [[obo | OBO]]:FMA_230988 ('Middle phalanx of left little toe') and [[obo | OBO]]:FMA_230986 ('Middle phalanx of right little toe') for bones of known laterality.
 
 ### Synonyms
 

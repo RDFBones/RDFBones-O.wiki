@@ -29,7 +29,7 @@ $List properties that have the element as their range.$
 
 ## Usage note
 
-The capitate  bone is a distal carpal bone which is situated between the third metacarpal bone and the lunate bone. Use this class for all bones that are known to be part of the capitate bone, but which could not be identified exactly. 
+The capitate  bone is a distal carpal bone which is situated between the third metacarpal bone and the lunate bone. Use [[obo | OBO]]:FMA_23727 ('Capitate') for all bones that are known to be part of the temporal bones, but for which laterality could not be identified exactly. Use [[obo | OBO]]:FMA_24447 ('Left capitate') and [[obo | OBO]]:FMA_24446 ('Right capitate') for bones of known laterality.
 
 ### Synonyms
 

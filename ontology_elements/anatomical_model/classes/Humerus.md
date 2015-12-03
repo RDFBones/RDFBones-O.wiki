@@ -29,7 +29,9 @@ $List properties that have the element as their range.$
 
 ## Usage note
 
-The humerus is the bone of the upper arm. Use this class for all bones that are known to be part of the humerus, but which could not be identified exactly. 
+The humerus is the bone of the upper arm. 
+
+Use [[obo | OBO]]:FMA_13303 ('Humerus') for all bones that are known to be part of the parietal bones, but for which laterality could not be identified exactly. Use [[obo | OBO]]:FMA_23131 ('Left humerus') and [[obo | OBO]]:FMA_23130 ('Right humerus') for bones of known laterality.
 
 ### Synonyms
 

@@ -29,7 +29,7 @@ $List properties that have the element as their range.$
 
 ## Usage note
 
-The middle phalanx III is the middle segment of the middle finger. Use this class for all bones that are known to be part of the middle phalanx III, but which could not be identified exactly. 
+The middle phalanx III is the middle segment of the middle finger. Use [[obo | OBO]]:FMA_23934 ('Middle phalanx of middle finger') for all bones that are known to be part of the temporal bones, but for which laterality could not be identified exactly. Use [[obo | OBO]]:FMA_23940 ('Middle phalanx of left middle finger') and [[obo | OBO]]:FMA_24456 ('Middle phalanx of right middle finger') for bones of known laterality.
 
 ### Synonyms
 

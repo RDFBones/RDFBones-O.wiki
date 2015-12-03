@@ -29,7 +29,7 @@ $List properties that have the element as their range.$
 
 ## Usage note
 
-The metacarpal bone III is the third long bone in the hand, located between the phalanges and the carpus. Use this class for all bones that are known to be part of the metacarpal bone III, but which could not be identified exactly. 
+The metacarpal bone III is the third long bone in the hand, located between the phalanges and the carpus. Use [[obo | OBO]]:FMA_23901 ('Third metacarpal bone') for all bones that are known to be part of the temporal bones, but for which laterality could not be identified exactly. Use [[obo | OBO]]:FMA_24469 ('Left third metacarpal bone') and [[obo | OBO]]:FMA_24468 ('Right third metacarpal bone') for bones of known laterality.
 
 ### Synonyms
 

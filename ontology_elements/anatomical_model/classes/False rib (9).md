@@ -29,7 +29,7 @@ $List properties that have the element as their range.$
 
 ## Usage note
 
-The false rib (9) is the second rib which have no direct cartilaginous union with the sternum. Use this class for all bones that are known to be part of the false rib (9), but which could not be identified exactly. 
+The false rib (9) is the second rib which have no direct cartilaginous union with the sternum. Use [[obo | OBO]]:FMA_8337 ('Ninth rib') for all bones that are known to be part of the temporal bones, but for which laterality could not be identified exactly. Use [[obo | OBO]]:FMA_8391 ('Left ninth rib') and [[obo | OBO]]:FMA_8364 ('Right ninth rib') for bones of known laterality.
 
 ### Synonyms
 

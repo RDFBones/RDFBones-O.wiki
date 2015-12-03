@@ -28,7 +28,9 @@ $List properties that have the element as their range.$
 
 ## Usage note
 
-The proximal phalanx V is the first phalanx of the fifth toe. Use this class for all bones that are known to be part of the proximal phalanx V, but which could not be identified exactly. 
+The proximal phalanx V is the first phalanx of the fifth toe. 
+
+Use [[obo | OBO]]:FMA_32621 ('Proximal phalanx of little bone') for all bones that are known to be part of the parietal bones, but for which laterality could not be identified exactly. Use [[obo | OBO]]:FMA_32641 ('Proximal phalanx of left little bone') and [[obo | OBO]]:FMA_32640 ('Proximal phalanx of right little bone') for bones of known laterality.
 
 ### Synonyms
 

@@ -29,7 +29,7 @@ $List properties that have the element as their range.$
 
 ## Usage note
 
-The middle phalanx IV is the middle segment of the little finger. Use this class for all bones that are known to be part of the middle phalanx IV, but which could not be identified exactly. 
+The middle phalanx IV is the middle segment of the little finger. Use [[obo | OBO]]:FMA_23936 ('Middle phalanx of little finger') for all bones that are known to be part of the temporal bones, but for which laterality could not be identified exactly. Use [[obo | OBO]]:FMA_23944 ('Middle phalanx of left little finger') and [[obo | OBO]]:FMA_24458 ('Middle phalanx of right little finger') for bones of known laterality.
 
 ### Synonyms
 

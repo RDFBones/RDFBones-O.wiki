@@ -29,7 +29,9 @@ $List properties that have the element as their range.$
 
 ## Usage note
 
-The radius is the lateral bone of the two forearm bones. Use this class for all bones that are known to be part of the radius, but which could not be identified exactly. 
+The radius is the lateral bone of the two forearm bones. 
+
+Use [[obo | OBO]]:FMA_23463 ('Radius') for all bones that are known to be part of the parietal bones, but for which laterality could not be identified exactly. Use [[obo | OBO]]:FMA_23465 ('Left radius') and [[obo | OBO]]:FMA_23464 ('Right radius') for bones of known laterality.
 
 ### Synonyms
 

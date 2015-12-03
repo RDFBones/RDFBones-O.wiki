@@ -29,11 +29,13 @@ $List properties that have the element as their range.$
 
 ## Usage note
 
-The os coxae consist of the ilium, ischium and the pubis. Use this class for all bones that are known to be part of the hip, but which could not be identified exactly. 
+The os coxae consist of the ilium, ischium and the pubis. 
+
+Use [[obo | OBO]]:FMA_16585 ('Hip bone') for all bones that are known to be part of the parietal bones, but for which laterality could not be identified exactly. Use [[obo | OBO]]:FMA_16587 ('Left hip bone') and [[obo | OBO]]:FMA_16586 ('Right hip bone') for bones of known laterality.
 
 ### Synonyms
 
-latin: os coxae
+latin: Os coxae
 
 ### Examples
 

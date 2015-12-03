@@ -29,7 +29,9 @@ $List properties that have the element as their range.$
 
 ## Usage note
 
-The metatarsal bone V is the fifth long bone in the foot, located between the the tarsus and the toes. Use this class for all bones that are known to be part of the metatarsal bone V, but which could not be identified exactly. 
+The metatarsal bone V is the fifth long bone in the foot, located between the the tarsus and the toes. 
+
+Use [[obo | OBO]]:FMA_24506 ('Fifth metatarsal bone') for all bones that are known to be part of the parietal bones, but for which laterality could not be identified exactly. Use [[obo | OBO]]:FMA_24516 ('Left fifth metatarsal bone') and [[obo | OBO]]:FMA_24515 ('Right fifth metatarsal bone') for bones of known laterality.
 
 ### Synonyms
 

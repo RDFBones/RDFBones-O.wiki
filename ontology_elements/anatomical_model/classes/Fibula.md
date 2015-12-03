@@ -29,7 +29,9 @@ $List properties that have the element as their range.$
 
 ## Usage note
 
-The fibula is the smaller of the two bones in the leg below the knees and located on the lateral side of the tibia. Use this class for all bones that are known to be part of the fibula, but which could not be identified exactly. 
+The fibula is the smaller of the two bones in the leg below the knees and located on the lateral side of the tibia. 
+
+Use [[obo | OBO]]:FMA_24479 ('Fibula') for all bones that are known to be part of the parietal bones, but for which laterality could not be identified exactly. Use [[obo | OBO]]:FMA_24481 ('Left fibula') and [[obo | OBO]]:FMA_24480 ('Right fibula') for bones of known laterality.
 
 ### Synonyms
 

@@ -28,7 +28,9 @@ $List properties that have the element as their range.$
 
 ## Usage note
 
-The proximal phalanx II is the first phalanx of the second toe. Use this class for all bones that are known to be part of the proximal phalanx II, but which could not be identified exactly. 
+The proximal phalanx II is the first phalanx of the second toe. 
+
+Use [[obo | OBO]]:FMA_32618 ('Proximal phalanx of second bone') for all bones that are known to be part of the parietal bones, but for which laterality could not be identified exactly. Use [[obo | OBO]]:FMA_32635 ('Proximal phalanx of left second bone') and [[obo | OBO]]:FMA_32634 ('Proximal phalanx of right second bone') for bones of known laterality.
 
 ### Synonyms
 

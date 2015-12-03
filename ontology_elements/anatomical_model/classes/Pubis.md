@@ -29,7 +29,9 @@ $List properties that have the element as their range.$
 
 ## Usage note
 
-The pubis forms the anterior and inferior borders of the obturator foramen. Bone which forms the anterior and inferior borders of the obturator foramen. Use this class for all bones that are known to be part of the pubis, but which could not be identified exactly. 
+The pubis forms the anterior and inferior borders of the obturator foramen. Bone which forms the anterior and inferior borders of the obturator foramen. 
+
+Use [[obo | OBO]]:FMA_16595 ('Pubis') for all bones that are known to be part of the parietal bones, but for which laterality could not be identified exactly. Use [[obo | OBO]]:FMA_16597 ('Left pubis') and [[obo | OBO]]:FMA_16596 ('Right pubis') for bones of known laterality.
 
 ### Synonyms
 

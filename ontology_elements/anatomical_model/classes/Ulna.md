@@ -29,7 +29,9 @@ $List properties that have the element as their range.$
 
 ## Usage note
 
-The ulna is the medial bone of the two forearm bones. Use this class for all bones that are known to be part of the ulna, but which could not be identified exactly. 
+The ulna is the medial bone of the two forearm bones. 
+
+Use [[obo | OBO]]:FMA_23466 ('Ulna') for all bones that are known to be part of the parietal bones, but for which laterality could not be identified exactly. Use [[obo | OBO]]:FMA_23468 ('Left ulna') and [[obo | OBO]]:FMA_23467 ('Right ulna') for bones of known laterality.
 
 ### Synonyms
 

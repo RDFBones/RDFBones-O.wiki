@@ -29,8 +29,7 @@ $List properties that have the element as their range.$
 
 ## Usage note
 
-The pisiform bone is a proximal carpal bone residing on the palmar aspect of the triquetrum with which it articulates. It is pea-shaped sesamoid bone within the tendon of the flexor carpi ulnaris. Use this class for all bones that are known to be part of the pisiform bone, but which could not be identified exactly. 
-
+The pisiform bone is a proximal carpal bone residing on the palmar aspect of the triquetrum with which it articulates. It is pea-shaped sesamoid bone within the tendon of the flexor carpi ulnaris. Use [[obo | OBO]]:FMA_23718 ('Pisiform') for all bones that are known to be part of the temporal bones, but for which laterality could not be identified exactly. Use [[obo | OBO]]:FMA_24442 ('Left pisiform') and [[obo | OBO]]:FMA_24441 ('Right pisiform') for bones of known laterality.
 ### Synonyms
 
 latin: Os pisiforme

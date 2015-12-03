@@ -29,7 +29,7 @@ $List properties that have the element as their range.$
 
 ## Usage note
 
-The proximal phalanx II is the first phalanx of the the index finger. Use this class for all bones that are known to be part of the proximal phalanx II, but which could not be identified exactly. 
+The proximal phalanx II is the first phalanx of the the index finger. Use [[obo | OBO]]:FMA_23919 ('Proximal phalanx of index finger') for all bones that are known to be part of the temporal bones, but for which laterality could not be identified exactly. Use [[obo | OBO]]:FMA_71915 ('Proximal phalanx of left index finger') and [[obo | OBO]]:FMA_24451 ('Proximal phalanx of rightindex finger') for bones of known laterality.
 
 ### Synonyms
 

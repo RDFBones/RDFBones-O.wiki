@@ -1,8 +1,8 @@
-## Calcaneus
+## Distal phalanx (foot)
 
-[[obo | OBO]]:FMA_24496
+[[obo | OBO]]:FMA_75830
 
-[[galen | GALEN]]:Calcaneum
+[[galen | GALEN]]:DistalPhalanx
 
 <!---
 This part is a comment and will not be visible until relations are researched.
@@ -29,17 +29,17 @@ $List properties that have the element as their range.$
 
 ## Usage note
 
-The Calcaneus is a bone of the tarsus of the foot which constitutes the heel. Use this class for all bones that are known to be part of the foot, but which could not be identified exactly. 
+The distal phalanx is the first phalanx of the toes. Use this class for all bones that are known to be part of the distal phalanx, but which could not be identified exactly. 
 
 ### Synonyms
 
-latin: Os calcis
+latin: Phalanx distalis
 
 ### Examples
 
-Bone fragment from the calcaneus.
+Bone fragment from the distal phalanx bones of the toe.
 
-The whole calcaneus. 
+All distal phalanx bones.
  
 
 ### Related pages
@@ -48,7 +48,7 @@ The whole calcaneus.
 
 [[Skeletal regions: Lower limbs | Skeletal-regions:-Lower-limbs]]
 
-[[Bone groups: Bones of the foot | Bone-groups:-Bones-of-the-foot]]
+[[Bone groups: Bones of the foot  | Bone-groups:-Bones-of-the-foot]]
 
-[[Bone: Calcaneus | Bone:-Calcaneus]]
+[[Bone subgroups: Distal phalanx (foot) | Bone-subgroups:-Distal-phalanx-(foot)]]
 

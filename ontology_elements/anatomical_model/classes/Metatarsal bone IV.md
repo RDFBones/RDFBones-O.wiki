@@ -29,7 +29,9 @@ $List properties that have the element as their range.$
 
 ## Usage note
 
-The metatarsal bone IV is the fourth long bone in the foot, located between the the tarsus and the toes. Use this class for all bones that are known to be part of the metatarsal bone IV, but which could not be identified exactly. 
+The metatarsal bone IV is the fourth long bone in the foot, located between the the tarsus and the toes. 
+
+Use [[obo | OBO]]:FMA_24505 ('Fourth metatarsal bone') for all bones that are known to be part of the parietal bones, but for which laterality could not be identified exactly. Use [[obo | OBO]]:FMA_24514 ('Left fourth metatarsal bone') and [[obo | OBO]]:FMA_24513 ('Right fourth metatarsal bone') for bones of known laterality.
 
 ### Synonyms
 

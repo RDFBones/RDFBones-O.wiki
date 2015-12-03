@@ -29,7 +29,7 @@ $List properties that have the element as their range.$
 
 ## Usage note
 
-The hamate bone is a distal carpal bone which is situated between the fourth and fifth metacarpal bones and the capitate and the triquetrum bone. Use this class for all bones that are known to be part of the hamate bone, but which could not be identified exactly. 
+The hamate bone is a distal carpal bone which is situated between the fourth and fifth metacarpal bones and the capitate and the triquetrum bone. Use [[obo | OBO]]:FMA_23720 ('Hamate') for all bones that are known to be part of the temporal bones, but for which laterality could not be identified exactly. Use [[obo | OBO]]:FMA_24449 ('Left hamate') and [[obo | OBO]]:FMA_24448 ('Right hamate') for bones of known laterality.
 
 ### Synonyms
 
