@@ -10,9 +10,9 @@ Even better compatibility between different inventory schemes can be obtained by
 
 The standard set of skeletal elements contains the following skeletal regions (go to the respective pages to see skeletal elements within these regions):
 
-* [[Skull | Skeletal-region:-skull]]
-* [[Shoulder girdles | Skeletal-region:-shoulder-girdles]]
-* [[Upper limbs | Skeletal-region:-upper-limbs]]
+* [[Skull | Skeletal-region_skull]]
+* [[Shoulder girdles | Skeletal-region_shoulder-girdles]]
+* [[Upper limbs | Skeletal-region_upper-limbs]]
 * [[Vertebral column | Skeletal-region:-vertebral-column]]
 * [[Thoracic bones | Skeletal-region:-thoracic-bones]]
 * [[Pelvic girdle | Skeletal-region:-pelvic-girdle]]
