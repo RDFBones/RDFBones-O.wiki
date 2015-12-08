@@ -45,8 +45,8 @@ latin: Sutura frontalis
 
 [[Bone groups: Cranial bones | Cranial-bones]]
 
-[[Bone: Frontal bones | Frontal-bone]]
+[[Bone: Frontal bone | Frontal-bone]]
 
-[[Bone features: Frontal (metopic) suture | Frontal-metopic)-suture]]
+[[Bone features: Frontal (metopic) suture | Frontal-(metopic)-suture]]
 
 
