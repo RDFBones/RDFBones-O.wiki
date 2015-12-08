@@ -49,7 +49,7 @@ The whole sacral vertebra (S3).
 
 [[Skeletal regions: Vertebrae column | Skeletal-regions_Vertebrae-column]]
 
-[[Bone groups: Sacral vertebrae  | Bone-groups_Sacral-vertebrae]]
+[[Bone groups: Sacral vertebrae  |Sacral-vertebrae]]
 
 [[Bone: Sacral vertebra (S3)  | Bone:-Sacral-vertebra-(S3)]]
 
