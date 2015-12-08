@@ -47,7 +47,7 @@ The whole greater trochanter of the femur.
 
 [[Anatomical model | Anatomical-model]]
 
-[[Skeletal region: Bones of the upper limb | Skeletal-region_Bones-of-the-upper-limb]]
+[[Skeletal region: Bones of the upper limb | Bones-of-the-upper-limb]]
 
 [[Bone: Humerus  | Humerus]]
 
