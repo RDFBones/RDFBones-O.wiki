@@ -47,7 +47,7 @@ The whole coccygeal vertebra (Co4).
 
 [[Anatomical model | Anatomical-model]]
 
-[[Skeletal regions: Vertebrae column | Skeletal-regions:-Vertebrae-column]]
+[[Skeletal regions: Vertebrae column | Skeletal-regions_Vertebrae-column]]
 
 [[Bone groups: Coccygeal vertebrae  | Bone-groups:-Coccygeal-vertebrae]]
 

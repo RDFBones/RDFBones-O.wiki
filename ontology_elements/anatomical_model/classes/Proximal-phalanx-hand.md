@@ -46,7 +46,7 @@ All proximal phalanx bones.
 
 [[Anatomical model | Anatomical-model]]
 
-[[Skeletal regions: Upper limbs | Skeletal-regions:-Upper-limbs]]
+[[Skeletal regions: Upper limbs | Skeletal-regions_Upper-limbs]]
 
 [[Bone groups: Bones of the hand  | Bone-groups:-Bones-of-the-hand]]
 

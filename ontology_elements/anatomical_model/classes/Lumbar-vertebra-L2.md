@@ -47,7 +47,7 @@ The whole lumbar vertebra (L2).
 
 [[Anatomical model | Anatomical-model]]
 
-[[Skeletal regions: Vertebrae column | Skeletal-regions:-Vertebrae-column]]
+[[Skeletal regions: Vertebrae column | Skeletal-regions_Vertebrae-column]]
 
 [[Bone groups: Lumbar vertebrae  | Bone-groups:-Lumbar-vertebrae]]
 

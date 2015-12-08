@@ -47,7 +47,7 @@ The whole mandible.
 
 [[Anatomical model | Anatomical-model]]
 
-[[Skeletal regions: Skull | Skeletal-regions:-Skull]]
+[[Skeletal regions: Skull | Skeletal-regions_Skull]]
 
 [[Bone groups: Facial bones  | Bone-groups:-Facial-bones]]
 

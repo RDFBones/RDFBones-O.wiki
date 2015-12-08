@@ -46,7 +46,7 @@ All coccygeal vertebrae.
 
 [[Anatomical model | Anatomical-model]]
 
-[[Skeletal regions: Vertebral column | Skeletal-regions:-Vertebral-column]]
+[[Skeletal regions: Vertebral column | Skeletal-regions_Vertebral-column]]
 
 [[Bone groups: Coccygeal vertebrae | Bone-groups:-Coccygeal-vertebrae]]
 

@@ -48,7 +48,7 @@ The whole intermediate cuneiform.
 
 [[Anatomical model | Anatomical-model]]
 
-[[Skeletal regions: Lower limbsb | Skeletal-regions:-Lower-limbs]]
+[[Skeletal regions: Lower limbsb | Skeletal-regions_Lower-limbs]]
 
 [[Bone groups: Bones of the foot  | Bone-groups:-Bones-of-the-foot]]
 

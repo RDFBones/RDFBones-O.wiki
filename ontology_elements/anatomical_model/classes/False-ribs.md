@@ -46,7 +46,7 @@ All false ribs.
 
 [[Anatomical model | Anatomical-model]]
 
-[[Skeletal regions: Thoracic cage | Skeletal-regions:-Thoracic-cage]]
+[[Skeletal regions: Thoracic cage | Skeletal-regions_Thoracic-cage]]
 
 [[Bone groups: False ribs| Bone-groups:-False-ribs]]
 

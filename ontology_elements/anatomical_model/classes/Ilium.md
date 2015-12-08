@@ -46,7 +46,7 @@ The whole ilium.
 
 [[Anatomical model | Anatomical-model]]
 
-[[Skeletal regions: Pelvic girdle | Skeletal-regions:-Pelvic-girdle]]
+[[Skeletal regions: Pelvic girdle | Skeletal-regions_Pelvic-girdle]]
 
 [[Bone groups: Hip bone | Bone-groups:-Hip-bone]]
 

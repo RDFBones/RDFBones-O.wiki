@@ -48,7 +48,7 @@ The whole zygomatic bone.
 
 [[Anatomical model | Anatomical-model]]
 
-[[Skeletal regions: Skull | Skeletal-regions:-Skull]]
+[[Skeletal regions: Skull | Skeletal-regions_Skull]]
 
 [[Bone groups: Facial bone | Bone-groups:-Facial-bone]]
 

@@ -63,7 +63,7 @@ A fragment from the left parietal bone.
 
 [[Anatomical model | Anatomical-model]]
 
-[[Skeletal regions: Skull | Skeletal-regions:-Skull]]
+[[Skeletal regions: Skull | Skeletal-regions_Skull]]
 
 [[Bone groups: Cranial bone | Bone-groups:-Cranial-bone]]
 

@@ -47,7 +47,7 @@ The whole sacral vertebra (S5).
 
 [[Anatomical model | Anatomical-model]]
 
-[[Skeletal regions: Vertebrae column | Skeletal-regions:-Vertebrae-column]]
+[[Skeletal regions: Vertebrae column | Skeletal-regions_Vertebrae-column]]
 
 [[Bone groups: Sacral vertebrae  | Bone-groups:-Sacral-vertebrae]]
 
