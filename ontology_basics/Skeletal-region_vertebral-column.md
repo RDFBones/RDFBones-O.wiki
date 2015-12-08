@@ -1,5 +1,5 @@
-* [[Vertebral column | Skeletal-region_vertebral-column]]
-   * [[Cervical vertebrae | Cervical-vertebra]]
+* [[Vertebral column | Vertebral-column]]
+   * [[Cervical vertebrae | Cervical-vertebrae]]
     * [[Atlas | Atlas]]
     * [[Axis | Axis]]
     * [[Cervical vertebra (C3) | Cervical-vertebra-C3]]

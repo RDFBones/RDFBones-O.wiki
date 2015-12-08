@@ -48,7 +48,7 @@ The whole true rib (4).
 
 [[Anatomical model | Anatomical-model]]
 
-[[Skeletal regions: Thoracic cage | Skeletal-region_Thoracic-cage]]
+[[Skeletal region: Thoracic bones | Skeletal-region_Thoracic-bones]]
 
 [[Bone groups: True ribs | True-ribs]]
 

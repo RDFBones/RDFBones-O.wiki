@@ -1,4 +1,4 @@
-* [[Thoracic bones | Skeletal-region_Thoracic-bones]]
+* [[Thoracic bones | Thoracic-bones]]
   * [[Sternum | Sternum]]
     * [[Manubrium sterni | Manubrium sterni]]
     * [[Body of sternum | Body of sternum]]

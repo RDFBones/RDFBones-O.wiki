@@ -48,5 +48,5 @@ All cervical vertebrae.
 
 [[Skeletal regions: Vertebral column | Skeletal-region_Vertebral-column]]
 
-[[Bone groups: Cervical vertebra | Cervical-vertebra]]
+[[Bone groups: Cervical vertebrae | Cervical-vertebrae]]
 

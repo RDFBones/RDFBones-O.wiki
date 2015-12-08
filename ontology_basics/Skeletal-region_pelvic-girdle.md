@@ -1,4 +1,4 @@
-* [[Pelvic girdle | Skeletal-region_Pelvic-girdle]]
+* [[Pelvic girdle | Pelvic-girdle]]
   * [[Hip bone | Hip-bone]]
     * [[Ilium | Ilium]]
     * [[Ischium | Ischium]]
