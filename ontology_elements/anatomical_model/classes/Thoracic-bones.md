@@ -46,4 +46,4 @@ The scapula bone and the clavicle bone.
 
 [[Anatomical model | Anatomical-model]]
 
-[[Skeletal region: Thoracic bones | Skeletal-region_Thoracic-bones]
+[[Skeletal region: Thoracic bones | Skeletal-region_Thoracic-bones]]
