@@ -47,6 +47,6 @@ latin: Sutura frontalis
 
 [[Bone: Frontal bone | Frontal-bone]]
 
-[[Bone features: Frontal (metopic) suture | Frontal-(metopic)-suture]]
+[[Bone features: Frontal (metopic) suture | Frontal-metopic-suture]]
 
 

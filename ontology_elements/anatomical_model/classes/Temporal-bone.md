@@ -50,7 +50,7 @@ The whole temporal bone.
 
 [[Skeletal regions: Skull | Skeletal-region_Skull]]
 
-[[Bone groups: Cranial bone | Cranial-bone]]
+[[Bone groups: Cranial bones | Cranial-bones]]
 
 [[Bone: Temporal bone | Temporal-bone]]
 

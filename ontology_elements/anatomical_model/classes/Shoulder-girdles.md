@@ -1,4 +1,4 @@
-## Shoulder girdle
+## Shoulder girdles
 
 [[obo | OBO]]:FMA_25202
 

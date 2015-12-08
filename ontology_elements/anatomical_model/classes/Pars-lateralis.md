@@ -49,7 +49,7 @@ The whole pars lateralis.
 
 [[Bone groups: Cranial bones | Cranial-bones]]
 
-[Bone: Occipital bone | Occipital-bone]]
+[[Bone: Occipital bone | Occipital-bone]]
 
 [[Bone features: Pars lateralis | Pars-lateralis]]
 

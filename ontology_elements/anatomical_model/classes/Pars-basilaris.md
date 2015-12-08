@@ -49,7 +49,7 @@ The whole pars basilaris.
 
 [[Bone groups: Cranial bones | Cranial-bones]]
 
-[Bone: Occipital bone | Occipital-bone]]
+[[Bone: Occipital bone | Occipital-bone]]
 
 [[Bone features: Pars basilaris | Pars-basilaris]]
 

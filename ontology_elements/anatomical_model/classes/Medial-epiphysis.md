@@ -1,6 +1,6 @@
 ## Medial epiphysis
 
-[[obo | OBO]]:F
+[[obo | OBO]]:
 
 [[galen | GALEN]]:
 
