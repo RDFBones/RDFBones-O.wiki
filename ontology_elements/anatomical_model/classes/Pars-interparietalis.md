@@ -53,5 +53,5 @@ The whole pars interparietalis.
 
 [[Bone features: Pars squama | Pars-squama]]
 
-[[Bone feature subgroups: Pars interparietalis | Bone-feature-subgroups:-Pars-interparietalis]]
+[[Bone feature subgroups: Pars interparietalis | Pars-interparietalis]]
 

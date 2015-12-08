@@ -53,5 +53,5 @@ The whole pars supra-occipital.
 
 [[Bone features: Pars squama | Pars-squama]]
 
-[[Bone feature subgroups: Pars supra-occipital | Bone-feature-subgroups:-Pars-supra-occipital]]
+[[Bone feature subgroups: Pars supra-occipital | Pars-supra-occipital]]
 

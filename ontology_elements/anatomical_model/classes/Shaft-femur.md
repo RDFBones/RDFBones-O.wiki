@@ -28,13 +28,20 @@ $List properties that have the element as their range.$
 -->
 
 ## Usage note
- 
+
+The femoral shaft is the long and straight midsection of the femur.
+
+Use [[obo | OBO]]:FMA_32847 ('Diaphysis of femur') for all bones that are known to be part of the parietal bones, but for which laterality could not be identified exactly. Use [[obo | OBO]]:FMA_32849 ('Diaphysis of left femur') and [[obo | OBO]]:FMA_32848 ('Diaphysis of right femur') for bones of known laterality.
 
 ### Synonyms
 
-latin: 
+latin: Corpus femoris
 
 ### Examples
+
+Bone fragment from the femoral shaft.
+ 
+The whole femoral shaft.
 
 ### Related pages
 

@@ -29,13 +29,19 @@ $List properties that have the element as their range.$
 
 ## Usage note
 
+The ulnar shaft is the long and straight midsection of the ulna.
+
+Use [[obo | OBO]]:FMA_33760 ('Diaphysis of ulna') for all bones that are known to be part of the parietal bones, but for which laterality could not be identified exactly. Use [[obo | OBO]]:FMA_33762 ('Diaphysis of left ulna') and [[obo | OBO]]:FMA_33761 ('Diaphysis of right ulna') for bones of known laterality.
 
 ### Synonyms
 
-latin:
+latin: Corpus ulnae
 
 ### Examples
 
+Bone fragment from the ulnar shaft.
+ 
+The whole ulnar shaft.
 
 ### Related pages
 

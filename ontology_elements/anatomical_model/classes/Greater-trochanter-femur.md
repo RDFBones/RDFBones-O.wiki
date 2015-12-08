@@ -29,12 +29,19 @@ $List properties that have the element as their range.$
 
 ## Usage note
 
+The greater trochanter of the femur is a large, irregular, quadrilateral eminence. It has a large prominence on the superolateral aspect of the femur shaft for attachment of the gluteus medius, gluteus minimus, and piriformis muscles.
+
+Use [[obo | OBO]]:FMA_51542 ('Bone of greater trochanter of femur') for all bones that are known to be part of the parietal bones, but for which laterality could not be identified exactly. Use [[obo | OBO]]:FMA_241661 ('Bone of greater trochanter of left femur') and [[obo | OBO]]:FMA_241659 ('Bone of greater trochanter of right femur') for bones of known laterality.
 
 ### Synonyms
 
-latin: H
+latin: Trochanter major
 
 ### Examples
+
+Bone fragment from the greater trochanter of the femur.
+ 
+The whole greater trochanter of the femur.
 
 ### Related pages
 
