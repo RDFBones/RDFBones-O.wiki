@@ -34,7 +34,6 @@
       * [[Proximal phalanx IV (hand) | Proximal-phalanx-IV-hand]]
       * [[Proximal phalanx V (hand) | Proximal-phalanx-V-hand]]
     * [[Middle phalanx (hand) | Middle-phalanx-hand]]
-      * [[Middle phalanx I (hand) | Middle phalanx-I-hand]]
       * [[Middle phalanx II (hand) | Middle phalanx-II-hand]]
       * [[Middle phalanx III (hand) | Middle phalanx-III-hand]]
       * [[Middle phalanx IV (hand) | Middle phalanx-IV-hand]]

@@ -1,4 +1,4 @@
-## Distal phalanx (foot)
+### Distal phalanx (foot)
 
 [[obo | OBO]]:FMA_75830
 

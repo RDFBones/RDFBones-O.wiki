@@ -53,4 +53,4 @@ The whole proximal phalanx V.
 
 [[Bone subgroups: Proximal phalanx (foot) | Proximal-phalanx-foot]]
 
-[[Bone: Proximal phalanx V (foot) | Proximal phalanx-V-foot]]
+[[Bone: Proximal phalanx V (foot) | Proximal-phalanx-V-foot]]
