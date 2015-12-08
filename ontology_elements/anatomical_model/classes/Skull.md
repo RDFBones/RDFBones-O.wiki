@@ -45,4 +45,4 @@ All cranial bones.
 
 [[Anatomical model | Anatomical-model]]
 
-[[Skeletal region: Skull | Skeletal-region:-Skull]]
+[[Skeletal region: Skull | Skeletal-region_Skull]]
