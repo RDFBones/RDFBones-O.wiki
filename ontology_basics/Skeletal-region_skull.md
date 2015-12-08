@@ -1,4 +1,4 @@
-* [[Skull | Skeletal-region_skull]]
+* [[Skull | Skeletal-region_Skull]]
   * [[Cranial bones | Cranial-bones]]
     * [[Frontal bone | Frontal-bone]]
       * [[Frontal suture | Frontal-suture]]
