@@ -40,9 +40,9 @@ latin:
 
 [[Anatomical model | Anatomical-model]]
 
-[[Skeletal region: Lower limbs | Skeletal-region:-Lower-limbs]]
+[[Skeletal region: Lower limbs | Skeletal-region_Lower-limbs]]
 
-[[Bone: Humerus | Bone:-Humerus]]
+[[Bone: Humerus | Humerus]]
 
-[[Bone features: Shaft (femur) | Bone-features:-Shaft-(femur)]]
+[[Bone features: Shaft (femur) | Shaft-femur]]
 

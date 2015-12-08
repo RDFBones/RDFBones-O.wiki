@@ -48,9 +48,9 @@ The whole nasal bone.
 
 [[Anatomical model | Anatomical-model]]
 
-[[Skeletal regions: Skull | Skeletal-regions_Skull]]
+[[Skeletal regions: Skull | Skeletal-region_Skull]]
 
-[[Bone groups: Facial bones  | Bone-groups:-Facial-bones]]
+[[Bone groups: Facial bones  | Facial-bones]]
 
-[[Bone: Nasal bone  | Bone-groups:-Nasal-bone]]
+[[Bone: Nasal bone  | Nasal-bone]]
 

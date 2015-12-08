@@ -45,10 +45,10 @@ The whole metacarpal bone III.
 
 [[Anatomical model | Anatomical-model]]
 
-[[Skeletal regions: Upper limbs | Skeletal-regions_Upper-limbs]]
+[[Skeletal regions: Upper limbs | Skeletal-region_Upper-limbs]]
 
-[[Bone groups: Bones of the hand  | Bone-groups:-Bones-of-the-hand]]
+[[Bone groups: Bones of the hand  | Bones-of-the-hand]]
 
-[[Bone subgroups: Metacarpal bones | Bone-subgroups:-Metacarpal-bones]]
+[[Bone subgroups: Metacarpal bones | Metacarpal-bones]]
 
-[[Bone: Metacarpal bone III| Bone:-Metacarpal-bone-III]]
+[[Bone: Metacarpal bone III| Metacarpal-bone-III]]

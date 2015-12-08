@@ -46,7 +46,7 @@ The ethmoid bone, the frontal bone, the occipital bone, the parietal bones,the s
 
 [[Anatomical model | Anatomical-model]]
 
-[[Skeletal regions: Skull | Skeletal-regions_Skull]]
+[[Skeletal regions: Skull | Skeletal-region_Skull]]
 
-[[Bone groups: Cranial bones | Bone-groups:-Cranial-bones]]
+[[Bone groups: Cranial bones | Cranial-bones]]
 

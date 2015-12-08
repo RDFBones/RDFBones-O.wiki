@@ -47,9 +47,9 @@ The whole thoracic vertebra (T7).
 
 [[Anatomical model | Anatomical-model]]
 
-[[Skeletal regions: Vertebrae column | Skeletal-regions_Vertebrae-column]]
+[[Skeletal regions: Vertebrae column | Skeletal-region_Vertebral-column]]
 
-[[Bone groups: Thoracic vertebrae  | Bone-groups:-Thoracic-vertebrae]]
+[[Bone groups: Thoracic vertebrae  | Thoracic-vertebrae]]
 
-[[Bone: Thoracic vertebra (T7)  | Bone:-Thoracic-vertebra-(T7)]]
+[[Bone: Thoracic vertebra (T7)  | Thoracic-vertebra-T7]]
 

@@ -45,13 +45,13 @@ The whole pars supra-occipital.
 
 [[Anatomical model | Anatomical-model]]
 
-[[Skeletal regions: Skull | Skeletal-regions_Skull]]
+[[Skeletal regions: Skull | Skeletal-region_Skull]]
 
-[[Bone groups: Cranial bones | Bone-groups:-Cranial-bones]]
+[[Bone groups: Cranial bones | Cranial-bones]]
 
-[[Bone: Occipital bone | Bone:-Occipital-bone]]
+[[Bone: Occipital bone | Occipital-bone]]
 
-[[Bone features: Pars squama | Bone-features:-Pars-squama]]
+[[Bone features: Pars squama | Pars-squama]]
 
 [[Bone feature subgroups: Pars supra-occipital | Bone-feature-subgroups:-Pars-supra-occipital]]
 

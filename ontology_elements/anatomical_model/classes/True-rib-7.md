@@ -48,9 +48,9 @@ The whole true rib (7).
 
 [[Anatomical model | Anatomical-model]]
 
-[[Skeletal regions: Thoracic cage | Skeletal-regions_Thoracic-cage]]
+[[Skeletal regions: Thoracic cage | Skeletal-region_Thoracic-cage]]
 
-[[Bone groups: True ribs | Bone-groups:-True-ribs]]
+[[Bone groups: True ribs | True-ribs]]
 
-[[Bone: True rib (7) | Bone:-True-rib-(7)]]
+[[Bone: True rib (7) | True-rib-7]]
 

@@ -40,8 +40,8 @@ latin:
 
 [[Anatomical model | Anatomical-model]]
 
-[[Skeletal region: Upper limbs | Skeletal-region:-Upper-limbs]]
+[[Skeletal region: Upper limbs | Skeletal-region_Upper-limbs]]
 
-[[Bone: Radius  | Bone:-Radius]]
+[[Bone: Radius  | Radius]]
 
-[[Bone features: Shaft (radius) | Bone-features:-Shaft-(radius)]]
+[[Bone features: Shaft (radius) | Shaft-radius]]

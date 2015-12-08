@@ -47,9 +47,9 @@ The whole lumbar vertebra (L4).
 
 [[Anatomical model | Anatomical-model]]
 
-[[Skeletal regions: Vertebrae column | Skeletal-regions_Vertebrae-column]]
+[[Skeletal regions: Vertebrae column | Skeletal-region_Vertebral-column]]
 
-[[Bone groups: Lumbar vertebrae  | Bone-groups:-Lumbar-vertebrae]]
+[[Bone groups: Lumbar vertebrae  | Lumbar-vertebrae]]
 
-[[Bone: Lumbar vertebra (L4)  | Bone-groups:-Lumbar-vertebra-(L4)]]
+[[Bone: Lumbar vertebra (L4)  | Lumbar-vertebra-L4]]
 

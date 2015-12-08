@@ -47,9 +47,9 @@ The whole coccygeal vertebra (Co3).
 
 [[Anatomical model | Anatomical-model]]
 
-[[Skeletal regions: Vertebrae column | Skeletal-regions_Vertebrae-column]]
+[[Skeletal regions: Vertebrae column | Skeletal-region_Vertebral-column]]
 
-[[Bone groups: Coccygeal vertebrae  | Bone-groups:-Coccygeal-vertebrae]]
+[[Bone groups: Coccygeal vertebrae  | Coccygeal-vertebrae]]
 
-[[Bone: Coccygeal vertebra (Co3)  | Bone-groups:-Coccygeal-vertebra-(Co3)]]
+[[Bone: Coccygeal vertebra (Co3)  | Coccygeal-vertebra-Co3]]
 

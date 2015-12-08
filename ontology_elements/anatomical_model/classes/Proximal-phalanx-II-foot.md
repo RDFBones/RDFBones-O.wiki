@@ -47,10 +47,10 @@ The whole proximal phalanx II.
 
 [[Anatomical model | Anatomical-model]]
 
-[[Skeletal regions: Lower limbs | Skeletal-regions_Lower-limbs]]
+[[Skeletal regions: Lower limbs | Skeletal-region_Lower-limbs]]
 
-[[Bone groups: Bones of the foot  | Bone-groups:-Bones-of-the-foot]]
+[[Bone groups: Bones of the foot  | Bones-of-the-foot]]
 
-[[Bone subgroups: Proximal phalanx (foot) | Bone-subgroups:-Proximal-phalanx-(foot)]]
+[[Bone subgroups: Proximal phalanx (foot) | Proximal-phalanx-foot]]
 
-[[Bone: Proximal phalanx II (foot) | Bone:-Proximal-phalanx-II-(foot)]]
+[[Bone: Proximal phalanx II (foot) | Proximal-phalanx-II-foot]]

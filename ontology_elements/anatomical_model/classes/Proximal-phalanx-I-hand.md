@@ -46,10 +46,10 @@ The whole proximal phalanx I.
 
 [[Anatomical model | Anatomical-model]]
 
-[[Skeletal regions: Upper limbs | Skeletal-regions_Upper-limbs]]
+[[Skeletal regions: Upper limbs | Skeletal-region_Upper-limbs]]
 
-[[Bone groups: Bones of the hand  | Bone-groups:-Bones-of-the-hand]]
+[[Bone groups: Bones of the hand  | Bones-of-the-hand]]
 
-[[Bone subgroups: Proximal phalanx (hand) | Bone-subgroups:-Proximal-phalanx-(hand)]]
+[[Bone subgroups: Proximal phalanx (hand) | Proximal-phalanx-hand]]
 
-[[Bone: Proximal phalanx I (hand) | Bone:-Proximal-phalanx-I-(hand)]]
+[[Bone: Proximal phalanx I (hand) | Proximal-phalanx-I-hand]]

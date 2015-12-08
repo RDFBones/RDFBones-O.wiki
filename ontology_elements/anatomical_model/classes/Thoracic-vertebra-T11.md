@@ -47,9 +47,9 @@ The whole thoracic vertebra (T11).
 
 [[Anatomical model | Anatomical-model]]
 
-[[Skeletal regions: Vertebrae column | Skeletal-regions_Vertebrae-column]]
+[[Skeletal regions: Vertebrae column | Skeletal-region_Vertebral-column]]
 
-[[Bone groups: Thoracic vertebrae  | Bone-groups:-Thoracic-vertebrae]]
+[[Bone groups: Thoracic vertebrae  | Thoracic-vertebrae]]
 
-[[Bone: Thoracic vertebra (T11)  | Bone:-Thoracic-vertebra-(T11)]]
+[[Bone: Thoracic vertebra (T11)  | Thoracic-vertebra-T11]]
 

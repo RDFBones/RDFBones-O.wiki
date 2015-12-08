@@ -47,7 +47,7 @@ The whole femur.
 
 [[Anatomical model | Anatomical-model]]
 
-[[Skeletal region: Lower limbs | Skeletal-region:-Lower-limbs]]
+[[Skeletal region: Lower limbs | Skeletal-region_Lower-limbs]]
 
-[[Bone: Femur | Bone-groups:-Femur]]
+[[Bone: Femur | Femur]]
 

@@ -41,9 +41,9 @@ latin:
 
 [[Anatomical model | Anatomical-model]]
 
-[[Skeletal region: Upper limbs | Skeletal-region:-Upper-limbs]]
+[[Skeletal region: Upper limbs | Skeletal-region_Upper-limbs]]
 
-[[Bone: Humerus  | Bone:-Humerus]]
+[[Bone: Humerus  | Humerus]]
 
-[[Bone features: Proximal epiphysis (humerus) | Bone-features:-Proximal-epiphysis-(humerus)]]
+[[Bone features: Proximal epiphysis (humerus) | Proximal-epiphysis-humerus]]
 

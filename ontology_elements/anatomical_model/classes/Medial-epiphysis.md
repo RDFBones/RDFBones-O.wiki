@@ -41,9 +41,9 @@ latin:
 
 [[Anatomical model | Anatomical-model]]
 
-[[Skeletal region: Shoulder girdles | Skeletal-region:-Shoulder-girdles]]
+[[Skeletal region: Shoulder girdles | Skeletal-region_Shoulder-girdles]]
 
-[[Bone: Clavicle  | Bone:-Clavicle]]
+[[Bone: Clavicle  | Clavicle]]
 
-[[Bone features: Medial epiphysis | Bone-features:-Medial-epiphysis]]
+[[Bone features: Medial epiphysis | Medial-epiphysis]]
 

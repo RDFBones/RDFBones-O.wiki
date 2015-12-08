@@ -45,9 +45,9 @@ The whole humerus.
 
 [[Anatomical model | Anatomical-model]]
 
-[[Skeletal region: Upper limbs | Skeletal-region:-Upper-limbs]]
+[[Skeletal region: Upper limbs | Skeletal-region_Upper-limbs]]
 
-[[Bone: Humerus  | Bone:-Humerus]]
+[[Bone: Humerus  | Humerus]]
 
-[[Bone features: Distal epiphysis (humerus) | Bone-features:-Distal-epiphysis-(humerus)]]
+[[Bone features: Distal epiphysis (humerus) | Distal-epiphysis-humerus]]
 

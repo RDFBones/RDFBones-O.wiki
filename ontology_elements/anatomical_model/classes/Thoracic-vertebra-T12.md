@@ -47,9 +47,9 @@ The whole thoracic vertebra (T12).
 
 [[Anatomical model | Anatomical-model]]
 
-[[Skeletal regions: Vertebrae column | Skeletal-regions_Vertebrae-column]]
+[[Skeletal regions: Vertebrae column | Skeletal-region_Vertebral-column]]
 
-[[Bone groups: Thoracic vertebrae  | Bone-groups:-Thoracic-vertebrae]]
+[[Bone groups: Thoracic vertebrae  | Thoracic-vertebrae]]
 
-[[Bone: Thoracic vertebra (T12)  | Bone:-Thoracic-vertebra-(T12)]]
+[[Bone: Thoracic vertebra (T12)  | Thoracic-vertebra-T12]]
 

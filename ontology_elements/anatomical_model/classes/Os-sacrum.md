@@ -44,7 +44,7 @@ Bone fragment from the sacrum.
 
 [[Anatomical model | Anatomical-model]]
 
-[[Skeletal regions: Pelvic girdle | Skeletal-regions_Pelvic-girdle]]
+[[Skeletal regions: Pelvic girdle | Skeletal-region_Pelvic-girdle]]
 
-[[Bone groups: Os sacrum | Bone-groups:-Os-sacrum]]
+[[Bone groups: Os sacrum | Os-sacrum]]
 

@@ -47,7 +47,7 @@ The whole fibula.
 
 [[Anatomical model | Anatomical-model]]
 
-[[Skeletal region: Lower limbs | Skeletal-region:-Lower-limbs]]
+[[Skeletal region: Lower limbs | Skeletal-region_Lower-limbs]]
 
-[[Bone: Fibula | Bone-groups:-Fibula]]
+[[Bone: Fibula | Fibula]]
 

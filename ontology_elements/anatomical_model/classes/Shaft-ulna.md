@@ -41,8 +41,8 @@ latin:
 
 [[Anatomical model | Anatomical-model]]
 
-[[Skeletal region: Upper limbs | Skeletal-region:-Upper-limbs]]
+[[Skeletal region: Upper limbs | Skeletal-region_Upper-limbs]]
 
-[[Bone: Ulna  | Bone-groups:-Ulna]]
+[[Bone: Ulna  | Ulna]]
 
-[[Bone features: Shaft (ulna)  | Bone-features:-Shaft-(ulna)]]
+[[Bone features: Shaft (ulna)  | Shaft-ulna]]

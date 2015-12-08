@@ -46,10 +46,10 @@ The whole phalanx bone I.
 
 [[Anatomical model | Anatomical-model]]
 
-[[Skeletal regions: Upper limbs | Skeletal-regions_Upper-limbs]]
+[[Skeletal regions: Upper limbs | Skeletal-region_Upper-limbs]]
 
-[[Bone groups: Bones of the hand  | Bone-groups:-Bones-of-the-hand ]]
+[[Bone groups: Bones of the hand  | Bones-of-the-hand ]]
 
-[[Bone subgroups: Distal phalanx (hand) | Bone-subgroups:-Distal-phalanx-(hand)]]
+[[Bone subgroups: Distal phalanx (hand) | Distal-phalanx-hand]]
 
-[[Bone: Distal phalanx I (hand) | Bone:-Distal-phalanx-I-(hand)]]
+[[Bone: Distal phalanx I (hand) | Distal-phalanx-I-hand]]

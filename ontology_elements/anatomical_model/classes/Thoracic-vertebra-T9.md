@@ -47,9 +47,9 @@ The whole thoracic vertebra (T9).
 
 [[Anatomical model | Anatomical-model]]
 
-[[Skeletal regions: Vertebrae column | Skeletal-regions_Vertebrae-column]]
+[[Skeletal regions: Vertebrae column | Skeletal-region_Vertebral-column]]
 
-[[Bone groups: Thoracic vertebrae  | Bone-groups:-Thoracic-vertebrae]]
+[[Bone groups: Thoracic vertebrae  | Thoracic-vertebrae]]
 
-[[Bone: Thoracic vertebra (T9)  | Bone:-Thoracic-vertebra-(T9)]]
+[[Bone: Thoracic vertebra (T9)  | Thoracic-vertebra-T9]]
 

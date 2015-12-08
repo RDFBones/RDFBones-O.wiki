@@ -48,9 +48,9 @@ The whole ischium.
 
 [[Anatomical model | Anatomical-model]]
 
-[[Skeletal regions: Pelvic girdle | Skeletal-regions_Pelvic-girdle]]
+[[Skeletal regions: Pelvic girdle | Skeletal-region_Pelvic-girdle]]
 
-[[Bone groups: Hip bone | Bone-groups:-Hip bone]]
+[[Bone groups: Hip bone | Hip bone]]
 
-[[Bone: Ischium | Bone:-Ischium]]
+[[Bone: Ischium | Ischium]]
 

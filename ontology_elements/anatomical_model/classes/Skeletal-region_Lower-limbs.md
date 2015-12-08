@@ -45,4 +45,4 @@ The femur, the patella, the tibia, the fibula, the tarsal bones, the metatarsal 
 
 [[Anatomical model | Anatomical-model]]
 
-[[Skeletal region: Lower limbs | Skeletal-region:-Lower-limbs]]
+[[Skeletal region: Lower limbs | Skeletal-region_Lower-limbs]]

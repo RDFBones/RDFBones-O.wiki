@@ -45,10 +45,10 @@ The whole manubrium sterni.
 
 [[Anatomical model | Anatomical-model]]
 
-[[Skeletal region: Thoracic bones | Skeletal-region:-Thoracic-bones]
+[[Skeletal region: Thoracic bones | Skeletal-region_Thoracic-bones]
 
-[[Bone groups: Sternum  | Bone-groups:-Sternum]]
+[[Bone groups: Sternum  | Sternum]]
 
-[[Bone: Manubrium sterni   | Bone:-Manubrium-sterni]]
+[[Bone: Manubrium sterni   | Manubrium-sterni]]
 
 

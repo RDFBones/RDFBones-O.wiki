@@ -41,9 +41,9 @@ latin:
 
 [[Anatomical model | Anatomical-model]]
 
-[[Skeletal region: Lower limbs | Skeletal-region:-Lower-limbs]]
+[[Skeletal region: Lower limbs | Skeletal-region_Lower-limbs]]
 
-[[Bone: Femur | Bone:-Femur]]
+[[Bone: Femur | Femur]]
 
-[[Bone features: Femoral head | Bone-features:-Femoral-head]]
+[[Bone features: Femoral head | Femoral-head]]
 

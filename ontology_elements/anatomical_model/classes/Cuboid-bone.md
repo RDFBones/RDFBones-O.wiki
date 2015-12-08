@@ -49,9 +49,9 @@ The whole cuboid bone.
 
 [[Anatomical model | Anatomical-model]]
 
-[[Skeletal regions: Bones of the lower limb | Skeletal-regions_Bones-of-the-lower-limb]]
+[[Skeletal regions: Bones of the lower limb | Skeletal-region_Bones-of-the-lower-limb]]
 
-[[Bone groups: Bones of the foot | Bone-groups:-Bones-of-the-foot]]
+[[Bone groups: Bones of the foot | Bones-of-the-foot]]
 
-[[Bone: Cuboid bone | Bone:-Cuboid-bone]]
+[[Bone: Cuboid bone | Cuboid-bone]]
 

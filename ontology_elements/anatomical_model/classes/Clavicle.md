@@ -47,7 +47,7 @@ The whole clavicle.
 
 [[Anatomical model | Anatomical-model]]
 
-[[Skeletal region: Shoulder girdles | Skeletal-region:-Shoulder-girdles]]
+[[Skeletal region: Shoulder girdles | Skeletal-region_Shoulder-girdles]]
 
-[[Bone: Clavicle  | Bone-groups:-Clavicle]]
+[[Bone: Clavicle  | Clavicle]]
 

@@ -47,7 +47,7 @@ The whole scapula.
 
 [[Anatomical model | Anatomical-model]]
 
-[[Skeletal region: Shoulder girdles | Skeletal-region:-Shoulder-girdles]]
+[[Skeletal region: Shoulder girdles | Skeletal-region_Shoulder-girdles]]
 
-[[Bone: Scapula  | Bone:-Scapula]]
+[[Bone: Scapula  | Scapula]]
 

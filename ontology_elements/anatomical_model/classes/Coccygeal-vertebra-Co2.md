@@ -47,9 +47,9 @@ The whole coccygeal vertebra (Co2).
 
 [[Anatomical model | Anatomical-model]]
 
-[[Skeletal regions: Vertebrae column | Skeletal-regions_Vertebrae-column]]
+[[Skeletal regions: Vertebrae column | Skeletal-region_Vertebral-column]]
 
-[[Bone groups: Coccygeal vertebrae  | Bone-groups:-Coccygeal-vertebrae]]
+[[Bone groups: Coccygeal vertebrae  | Coccygeal-vertebrae]]
 
-[[Bone: Coccygeal vertebra (Co2)  | Bone-groups:-Coccygeal-vertebra-(Co2)]]
+[[Bone: Coccygeal vertebra (Co2)  | Coccygeal-vertebra-Co2]]
 

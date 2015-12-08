@@ -46,10 +46,10 @@ The whole metatarsal bone V.
 
 [[Anatomical model | Anatomical-model]]
 
-[[Skeletal regions: Lower limbs | Skeletal-regions_Lower-limbs]]
+[[Skeletal regions: Lower limbs | Skeletal-region_Lower-limbs]]
 
-[[Bone groups: Bones of the foot | Bone-groups:-Bones-of-the-foot]]
+[[Bone groups: Bones of the foot | Bones-of-the-foot]]
 
-[[Bone subgroups: Metatarsal bones | Bone-subgroups:-Metatarsal-bones]]
+[[Bone subgroups: Metatarsal bones | Metatarsal-bones]]
 
-[[Bone: Metatarsal bone V | Bone:-Metatarsal-bone]]
+[[Bone: Metatarsal bone V | Metatarsal-bone]]

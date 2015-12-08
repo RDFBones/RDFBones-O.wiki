@@ -46,11 +46,11 @@ The whole triquetrum bone.
 
 [[Anatomical model | Anatomical-model]]
 
-[[Skeletal regions: Upper limbs | Skeletal-regions_Upper-limbs]]
+[[Skeletal regions: Upper limbs | Skeletal-region_Upper-limbs]]
 
-[[Bone groups: Bones of the hand  | Bone-groups:-Bones-of-the-hand]]
+[[Bone groups: Bones of the hand  | Bones-of-the-hand]]
 
-[[Bone subgroups: Carpal bones | Bone-subgroups:-Carpal-bones]]
+[[Bone subgroups: Carpal bones | Carpal-bones]]
 
-[[Bone: Triquetrum | Bone:-Triquetrum]]
+[[Bone: Triquetrum | Triquetrum]]
 

@@ -45,10 +45,10 @@ The whole xiphoid process.
 
 [[Anatomical model | Anatomical-model]]
 
-[[Skeletal region: Thoracic bones | Skeletal-region:-Thoracic-bones]
+[[Skeletal region: Thoracic bones | Skeletal-region_Thoracic-bones]
 
-[[Bone groups: Sternum | Bone-groups:-Sternum]]
+[[Bone groups: Sternum | Sternum]]
 
-[[Bone: Xiphoid process  | Bone:-Xiphoid-process]]
+[[Bone: Xiphoid process  | Xiphoid-process]]
 
 

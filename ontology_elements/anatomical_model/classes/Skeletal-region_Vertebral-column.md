@@ -47,6 +47,6 @@ All vertebrae.
 
 [[Anatomical model | Anatomical-model]]
 
-[[Skeletal region: Vertebral column | Skeletal-region:-Vertebral-column]]
+[[Skeletal region: Vertebral column | Skeletal-region_Vertebral-column]]
 
 

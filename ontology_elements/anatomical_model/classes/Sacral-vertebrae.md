@@ -46,7 +46,7 @@ All sacral vertebrae.
 
 [[Anatomical model | Anatomical-model]]
 
-[[Skeletal regions: Vertebral column | Skeletal-regions_Vertebral-column]]
+[[Skeletal regions: Vertebral column | Skeletal-region_Vertebral-column]]
 
-[[Bone groups: Sacral vertebrae | Bone-groups:-Sacral-vertebrae]]
+[[Bone groups: Sacral vertebrae | Sacral-vertebrae]]
 

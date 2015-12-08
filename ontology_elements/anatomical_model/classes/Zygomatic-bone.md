@@ -48,10 +48,10 @@ The whole zygomatic bone.
 
 [[Anatomical model | Anatomical-model]]
 
-[[Skeletal regions: Skull | Skeletal-regions_Skull]]
+[[Skeletal regions: Skull | Skeletal-region_Skull]]
 
-[[Bone groups: Facial bone | Bone-groups:-Facial-bone]]
+[[Bone groups: Facial bone | Facial-bone]]
 
-[[Bone: Zygomatic bone | Bone:-Zygomatic-bone]]
+[[Bone: Zygomatic bone | Zygomatic-bone]]
 
 

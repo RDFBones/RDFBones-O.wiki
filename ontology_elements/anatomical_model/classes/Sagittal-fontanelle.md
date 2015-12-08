@@ -44,10 +44,10 @@ latin:
 
 [[Anatomical model | Anatomical-model]]
 
-[[Skeletal regions: Skull | Skeletal-regions_Skull]]
+[[Skeletal regions: Skull | Skeletal-region_Skull]]
 
-[[Bone groups: Cranial bones  | Bone-groups:-Cranial-bones]]
+[[Bone groups: Cranial bones  | Cranial-bones]]
 
-[[Bone features: Sagittal fontanelle| Bone-features:-Sagittal-fontanelle]]
+[[Bone features: Sagittal fontanelle| Sagittal-fontanelle]]
 
 

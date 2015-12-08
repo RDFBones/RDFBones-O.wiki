@@ -47,9 +47,9 @@ The whole thoracic vertebra (T8).
 
 [[Anatomical model | Anatomical-model]]
 
-[[Skeletal regions: Vertebrae column | Skeletal-regions_Vertebrae-column]]
+[[Skeletal regions: Vertebrae column | Skeletal-region_Vertebral-column]]
 
-[[Bone groups: Thoracic vertebrae  | Bone-groups:-Thoracic-vertebrae]]
+[[Bone groups: Thoracic vertebrae  | Thoracic-vertebrae]]
 
-[[Bone: Thoracic vertebra (T8)  | Bone:-Thoracic-vertebra-(T8)]]
+[[Bone: Thoracic vertebra (T8)  | Thoracic-vertebra-T8]]
 

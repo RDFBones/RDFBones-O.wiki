@@ -48,10 +48,10 @@ The whole middle phalanx IV.
 
 [[Anatomical model | Anatomical-model]]
 
-[[Skeletal regions: Lower limbs | Skeletal-regions_Lower-limbs]]
+[[Skeletal regions: Lower limbs | Skeletal-region_Lower-limbs]]
 
-[[Bone groups: Bones of the foot | Bone-groups:-Bones-of-the-foot ]]
+[[Bone groups: Bones of the foot | Bones-of-the-foot ]]
 
-[[Bone subgroups: Middle phalanx (foot) | Bone-subgroups:-Middle-phalanx-(foot)]]
+[[Bone subgroups: Middle phalanx (foot) | Middle-phalanx-foot]]
 
-[[Bone: Middle phalanx IV (foot) | Bone:-Middle-phalanx-IV-(foot)]]
+[[Bone: Middle phalanx IV (foot) | Middle-phalanx-IV-foot]]

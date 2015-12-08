@@ -40,9 +40,9 @@ latin: H
 
 [[Anatomical model | Anatomical-model]]
 
-[[Skeletal region: Bones of the upper limb | Skeletal-region:-Bones-of-the-upper-limb]]
+[[Skeletal region: Bones of the upper limb | Skeletal-region_Bones-of-the-upper-limb]]
 
-[[Bone: Humerus  | Bone:-Humerus]]
+[[Bone: Humerus  | Humerus]]
 
-[[Bone features: Greater trochanter (femur)  | Bone-features:-Greater-trochanter-(femur)]]
+[[Bone features: Greater trochanter (femur)  | Greater-trochanter-femur]]
 

@@ -48,9 +48,9 @@ The whole true rib (5).
 
 [[Anatomical model | Anatomical-model]]
 
-[[Skeletal regions: Thoracic cage | Skeletal-regions_Thoracic-cage]]
+[[Skeletal regions: Thoracic cage | Skeletal-region_Thoracic-cage]]
 
-[[Bone groups: True ribs | Bone-groups:-True-ribs]]
+[[Bone groups: True ribs | True-ribs]]
 
-[[Bone: True rib (5) | Bone:-True-rib-(5)]]
+[[Bone: True rib (5) | True-rib-5]]
 

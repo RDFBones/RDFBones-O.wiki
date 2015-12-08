@@ -47,9 +47,9 @@ The whole cervical vertebra (C3).
 
 [[Anatomical model | Anatomical-model]]
 
-[[Skeletal regions: Vertebrae column | Skeletal-regions_Vertebrae-column]]
+[[Skeletal regions: Vertebrae column | Skeletal-region_Vertebral-column]]
 
-[[Bone groups: Cervical vertebrae  | Bone-groups:-Cervical-vertebrae]]
+[[Bone groups: Cervical vertebrae  | Cervical-vertebrae]]
 
-[[Bone: Cervical vertebra (C3)  | Bone-groups:-Cervical-vertebra-(C3)]]
+[[Bone: Cervical vertebra (C3)  | Cervical-vertebra-C3]]
 
