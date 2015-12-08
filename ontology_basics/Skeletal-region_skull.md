@@ -8,7 +8,7 @@
     * [[Occipital Bone | Occipital-bone]]
       * [[Pars squama | Pars-squama]]
 	* [[Pars interparietalis | Pars-interparietalis]]
-	* [[Pars supra-occipitalis | Pars-supra-occipital]]
+	* [[Pars supra-occipitalis | Pars-supra-occipitalis]]
       * [[Pars lateralis | Pars-lateralis]]
       * [[Pars basilaris | Pars-basilaris]]
     * [[Sphenoid Bone | Sphenoid-bone]]
