@@ -30,7 +30,7 @@
       * [[Proximal phalanx II (foot) | Proximal-phalanx-II-foot]]
       * [[Proximal phalanx III (foot) | Proximal-phalanx-III-foot]]
       * [[Proximal phalanx IV (foot) | Proximal-phalanx-IV-foot]]
-      * [[Proximal phalanx V (foot) |[Proximal-phalanx-V-foot]]
+      * [[Proximal phalanx V (foot) | Proximal-phalanx-V-foot]]
     * [[Middle phalanx (foot) | Middle-phalanx-foot]]
        * [[Middle phalanx II (foot) | Middle-phalanx-II-foot]]
       * [[Middle phalanx III (foot) | Middle-phalanx-III-foot]]
