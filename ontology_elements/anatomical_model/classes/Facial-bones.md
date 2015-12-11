@@ -1,4 +1,4 @@
-## Facial bone
+## Facial bones
 
 [[obo | OBO]]:
 

@@ -1,4 +1,4 @@
-## Cranial bone
+## Cranial bones
 
 [[obo | OBO]]:FMA_71325
 
