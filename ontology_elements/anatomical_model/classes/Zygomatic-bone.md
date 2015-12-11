@@ -31,7 +31,7 @@ $List properties that have the element as their range.$
 
 The zygomatic bones are located at the upper and lateral part of the face. They form a large part of the lateral walls of the orbits and a part of the zygomatic archs. 
 
-Use [[obo | OBO]]:FMA_52747 ('Zygomatic bone') for all bones that are known to be part of the temporal bones, but for which laterality could not be identified exactly. Use [[obo | OBO]]:FMA_52893 ('Left zygomatic bone') and [[obo | OBO]]:FMA_52892 ('Right zygomatic bone') for bones of known laterality.
+Use [[obo | OBO]]:FMA_52747 ('Zygomatic bone') for all bones that are known to be part of the zygomatic bones, but for which laterality could not be identified exactly. Use [[obo | OBO]]:FMA_52893 ('Left zygomatic bone') and [[obo | OBO]]:FMA_52892 ('Right zygomatic bone') for bones of known laterality.
 
 ### Synonyms
 

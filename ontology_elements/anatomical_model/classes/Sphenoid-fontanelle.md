@@ -29,7 +29,7 @@ $List properties that have the element as their range.$
 
 ## Usage note
 
-The sphenoid fontanelle can be found in between the sphenoid, parietal, temporal, and frontal bones. 
+The sphenoid fontanelle can be found inbetween the sphenoid, parietal, temporal, and frontal bones. 
 
 ### Synonyms
 

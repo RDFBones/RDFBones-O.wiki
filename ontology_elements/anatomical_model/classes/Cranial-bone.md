@@ -1,4 +1,4 @@
-## Cranial bones
+## Cranial bone
 
 [[obo | OBO]]:FMA_71325
 
@@ -39,7 +39,7 @@ latin:
 
 Bone fragment from the cranial bones.
 
-The ethmoid bone, the frontal bone, the occipital bone, the parietal bones,the sphenoid bone and the temporal bones.
+The ethmoid bone, the frontal bone, the occipital bone, the parietal bones, the sphenoid bone and the temporal bones.
  
 
 ### Related pages

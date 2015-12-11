@@ -29,7 +29,7 @@ $List properties that have the element as their range.$
 
 ## Usage note
 
-The sphenoid bones is a butterfly-shaped cranial bone located between the frontal, occipital and the temporal bone side of the skull just underneath the temple. Use this class for all bones that are known to be part of the temporal bones, but which could not be identified exactly.
+The sphenoid bones is a butterfly-shaped cranial bone located between the frontal, occipital and the temporal bone temple of the skull just underneath the temple. Use this class for all bones that are known to be part of the sphenoid bone.
 
 ### Synonyms
 

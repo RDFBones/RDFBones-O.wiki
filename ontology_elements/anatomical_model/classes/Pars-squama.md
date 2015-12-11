@@ -29,7 +29,7 @@ $List properties that have the element as their range.$
 
 ## Usage note
 
-The squamous part of occipital bone, is situated above and behind the foramen magnum, and is curved from above downward and from side to side.Use this class for all bones that are known to be part of the pars squama, but which could not be identified exactly. 
+The squamous part of occipital bone, is situated above and behind the foramen magnum, and is curved from above downward and from side to side. Use this class for all bones that are known to be part of the pars squama. 
 
 ### Synonyms
 

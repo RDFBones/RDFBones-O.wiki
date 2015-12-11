@@ -29,7 +29,7 @@ $List properties that have the element as their range.$
 
 ## Usage note
 
-The occipital bone is located between the sphenoid, temporal and parietal bones. Use this class for all bones that are known to be part of the occipital bone, but which could not be identified exactly.
+The occipital bone is located between the sphenoid, temporal and parietal bones. Use this class for all bones that are known to be part of the occipital bone.
 
 ### Synonyms
 

@@ -29,8 +29,7 @@ $List properties that have the element as their range.$
 
 ## Usage note
 
-The maxilla is the lower jaw bone of the skull. Use this class for all bones that are known to be part of the mandible, but which could not be identified exactly. 
-
+The mandible is the lower jaw bone of the skull. Use this class for all bones that are known to be part of the mandible.
 
 ### Synonyms
 
