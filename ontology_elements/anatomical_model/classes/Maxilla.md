@@ -31,7 +31,7 @@ $List properties that have the element as their range.$
 
 The maxilla is the upper jaw bone of the skull. Use this class for all bones that are known to be part of the maxilla.
 
-Use [[obo | OBO]]:FMA_9711 ('Maxilla') for all bones that are known to be part of the temporal bones, but for which laterality could not be identified exactly. Use [[obo | OBO]]:FMA_53650 ('Left maxilla') and [[obo | OBO]]:FMA_53649 ('Right maxilla') for bones of known laterality.
+Use [[obo | OBO]]:FMA_9711 ('Maxilla') for all bones that are known to be part of the maxilla, but for which laterality could not be identified exactly. Use [[obo | OBO]]:FMA_53650 ('Left maxilla') and [[obo | OBO]]:FMA_53649 ('Right maxilla') for bones of known laterality.
 
 ### Synonyms
 
