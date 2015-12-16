@@ -28,8 +28,8 @@ A centrally registered identifier registry might organise items that can be grou
 To represent such a case, the [[OBI | OBI]] introduces subclasses of [[obo | OBO]]:IAO\_0000577 ('centrally registered identifier symbol') to mark specific types of Identifiers. Their range has been expanded to represent the following types of objects:
 
 * human remains (:HumanRemainsIdentifier)
-  * skeletal material (:SkeletalRemainsIdentifier)
-    * individual skeletons (:SkeletonIdentifier)
+  * human skeletal material (:HumanSkeletalRemainsIdentifier)
+    * individual human skeletons (:HumanSkeletonIdentifier)
 * artefacts (:ArtefactIdentifier)
 * specimen (e.g. mounted thin sections, obo:OBI_0001616 'specimen identifier')
 * documents (:DocumentIdentifier)
