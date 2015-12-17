@@ -16,3 +16,5 @@ Skeletal inventories are instances of the class obo:IAO\_0000100 ('data set') an
 In most cases, skeletal inventories are organised according to some reference system (cf. [[Identification and referencing systems | CRIDs]]). They are referenced by some centrally registered identifier (CRID), that is part of such a system. CRIDs are linked to the entities they reference by the obo:IAO_0000136 ('is about') property. Usally this would be the individual skeletal elements that are to be described.
 
 ### Primary skeletal inventories
+
+[[/ontology_basics/images/RDFBones-O_PrimarySkeletalInventory.png]]
