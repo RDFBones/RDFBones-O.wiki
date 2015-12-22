@@ -88,7 +88,7 @@ Other documents
 
 If a new Instance of [[bibo | BIBO]]:[[Document | Document]] is created in VIVO, the following properties are offered on the profile page.
 
-[[/ontology_basics/images/RDFBones_VivoDocument.png]]
+[[/ontology_background/images/RDFBones_VivoDocument.png]]
 
 Some of these properties relate to the [[bibo | BIBO]]:[[Document | Document]] class itself, others to its superclass [[obo | OBO]]:[[BFO_0000031 | Information-Content-Entity]] ('Information Content Entity'). Most of them are displayed because these two classes are defined as either as domain or range, or because restrictions on these properties define a class-subclass relation.
 
@@ -98,7 +98,7 @@ Actually, the object property [[obo | OBO]]:[[IAO_0000136 | is-about]] ('is abou
 
 The following additional properties are offered for subclasses of [[bibo | BIBO]]:[[Document | Document]].
 
-[[/ontology_basics/images/RDFBones_VivoDocumentSubclasses.png]]
+[[/ontology_background/images/RDFBones_VivoDocumentSubclasses.png]]
 
 ## Additions to the ontology to adapt these concepts to RDFBones
 
