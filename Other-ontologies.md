@@ -8,7 +8,7 @@ This documentation contains references to the following external ontologies from
 
   [[Open Biological Ontologies Foundry (OBO) | OBO]]
 
-    [[Ontology for Biomedical Investigations (OBI) | OBI]]
+  * [[Ontology for Biomedical Investigations (OBI) | OBI]]
 
   [[VIVO Ontology (VIVO) | VIVO]]
 
