@@ -2,7 +2,7 @@
 
 The [[Ontology for Biomedical Investigations (OBI) | OBI]] adopts its concept to represent data from the Information Artefacts Ontology (IAO). The most generic class is obo:IAO_0000027 ('Data item'), and each data item is linked to the object which it describes by the obo:IAO_0000136 ('is about') property.
 
-[[/ontology_basics/images/RDFBones-O_OBI-Data.png]]
+[[/ontology_background/images/RDFBones-O_OBI-Data.png]]
 
 A subclass of obo:IAO_0000027 ('Data item') is obo:OBI_0000042 ('Data set'). The class definition does not contain a specification how to link individual pieces of data to a set. However, a subclass of obo:OBI_0000042 ('Data set'), obo:IAO_0000584 ('Time sampled measurement data set'), provides a practical example of how data sets might be constructed. Through the restriction 'has part' some 'time stamped measurement datum' it is defined that a data set of this sort has to consist of data items of type obo:IAO_0000582 ('Time stamped measurement datum'), which are linked to the set by the obo:BFO_0000050 ('part of') property (and its inverse property obo:BFO_0000051 'has part').
 
