@@ -32,3 +32,5 @@ Primary skeletal inventories (:PrimarySkeletalInventory) are referenced by a cen
 ## Worked Example
 
 The following graph illustrates classes and instances in a simple primary skeletal inventory. The rectangle contains data instances (edged boxes), outside the rectangle the containing classes (rounded edges) and their relations are depicted. The example contains two bones, a frontal bone and a right parietal bone, from a batch of skeletal material, referenced by the 'Material-ID' identifier 0815. The frontal bone is complete, the right parietal bone only partially present.
+
+[[/ontology_basics/images/RDFBones-O_PrimarySkeletalInventory-example.png]]
