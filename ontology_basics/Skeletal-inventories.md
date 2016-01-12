@@ -28,3 +28,9 @@ Analogous to the concept of primary registries (cf. [[Identification and referen
 [[/ontology_basics/images/RDFBones-O_PrimarySkeletalInventory.png]]
 
 Primary skeletal inventories (:PrimarySkeletalInventory) are referenced by a centrally registered identifier (obo:IAO_0000577 'Centrally registered identifier') that denotes a registry (obo:IAO_0000579 'centrally registered identifier registry') which acts as primary registry (:PrimaryRegistry) for a collection (cf. [[Identification and referencing systems | CRIDs]]). They are composed of categorical data items (:Completeness2State) that can have either of the two categorical labels 'complete' and 'partly present' (cf. [[How data are represented in OBI | Data-in-OBI]]). All data refers to subclasses of :EntireBone, implying a :bonePortion of 1.0.
+
+## Worked Example
+
+The following graph illustrates classes and instances in a simple primary skeletal inventory. The rectangle contains data instances (edged boxes), outside the rectangle the containing classes (rounded edges) and their relations are depicted. The example contains two bones, a frontal bone and a right parietal bone, from a batch of skeletal material, referenced by the 'Material-ID' identifier 0815. The frontal bone is complete, the right parietal bone only partially present.
+
+[[/ontology_basics/images/RDFBones-O_PrimarySkeletalInventory-example.png]]
