@@ -28,7 +28,7 @@ $List properties that have the element as their range.$
 
 ## Usage note
 
-The proximal phalanx are the first phalanx of the toes. Use this class for all bones that are known to be part of the proximal phalanx, but which could not be identified exactly. 
+The proximal phalanx are the first phalanx of the toes. Use this class for all bones that are known to be part of the proximal phalanges, but which could not be identified exactly. 
 
 ### Synonyms
 

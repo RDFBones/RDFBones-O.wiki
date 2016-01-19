@@ -29,9 +29,9 @@ $List properties that have the element as their range.$
 
 ## Usage note
 
-The patella is the knee cap, which is embedded in the quadriceps tendonthigh bone. 
+The patella is the knee cap, which is embedded in the quadriceps tendon. 
 
-Use [[obo | OBO]]:FMA_24485('Patella') for all bones that are known to be part of the parietal bones, but for which laterality could not be identified exactly. Use [[obo | OBO]]:FMA_24487 ('Left patella') and [[obo | OBO]]:FMA_24486 ('Right patella') for bones of known laterality.
+Use [[obo | OBO]]:FMA_24485('Patella') for all bones that are known to be part of the patella, but for which laterality could not be identified exactly. Use [[obo | OBO]]:FMA_24487 ('Left patella') and [[obo | OBO]]:FMA_24486 ('Right patella') for bones of known laterality.
 
 ### Synonyms
 

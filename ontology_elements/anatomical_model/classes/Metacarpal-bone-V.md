@@ -29,7 +29,9 @@ $List properties that have the element as their range.$
 
 ## Usage note
 
-The metacarpal bone V is the fifth long bone in the hand, located between the phalanges and the carpus. Use [[obo | OBO]]:FMA_23903 ('Fifth metacarpal bone') for all bones that are known to be part of the temporal bones, but for which laterality could not be identified exactly. Use [[obo | OBO]]:FMA_24473 ('Left fifth metacarpal bone') and [[obo | OBO]]:FMA_24472 ('Right fifth metacarpal bone') for bones of known laterality.
+The metacarpal bone V is the fifth long bone in the hand, located between the phalanges and the carpus. 
+
+Use [[obo | OBO]]:FMA_23903 ('Fifth metacarpal bone') for all bones that are known to be part of the metacarpal bones V, but for which laterality could not be identified exactly. Use [[obo | OBO]]:FMA_24473 ('Left fifth metacarpal bone') and [[obo | OBO]]:FMA_24472 ('Right fifth metacarpal bone') for bones of known laterality.
 
 ### Synonyms
 

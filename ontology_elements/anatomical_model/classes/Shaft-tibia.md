@@ -30,7 +30,7 @@ $List properties that have the element as their range.$
 ## Usage note
 The tibial shaft is the long and straight midsection of the tibia.
 
-Use [[obo | OBO]]:FMA_33125 ('Diaphysis of tibia') for all bones that are known to be part of the parietal bones, but for which laterality could not be identified exactly. Use [[obo | OBO]]:FMA_33127 ('Diaphysis of left tibia') and [[obo | OBO]]:FMA_33126 ('Diaphysis of right tibia') for bones of known laterality.
+Use [[obo | OBO]]:FMA_33125 ('Diaphysis of tibia') for all bones that are known to be part of the tibial shaft, but for which laterality could not be identified exactly. Use [[obo | OBO]]:FMA_33127 ('Diaphysis of left tibia') and [[obo | OBO]]:FMA_33126 ('Diaphysis of right tibia') for bones of known laterality.
 
 ### Synonyms
 

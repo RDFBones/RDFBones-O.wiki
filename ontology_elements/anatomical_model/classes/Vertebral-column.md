@@ -29,9 +29,7 @@ $List properties that have the element as their range.$
 
 ## Usage note
 
-The vertebral column consists of twenty-four articulating vertebrae, and nine fused vertebrae in the sacrum and the coccyx.
-
-Use this class for all bones that are known to be part of the vertebral column, but which could not be identified exactly. 
+The vertebral column consists of twenty-four articulating vertebrae, and nine fused vertebrae in the sacrum and the coccyx. Use this class for all bones that are known to be part of the vertebral column. 
 
 ### Synonyms
 

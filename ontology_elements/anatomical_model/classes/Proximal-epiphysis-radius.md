@@ -31,7 +31,7 @@ $List properties that have the element as their range.$
 
 The proximal radial epiphysis is the enlarged terminal part of the radius, nearest the center of the body, made of spongy tissue and articulating with neighboring bones. 
 
-Use [[obo | OBO]]:FMA_39780 ('Proximal epiphysis of radius') for all bones that are known to be part of the parietal bones, but for which laterality could not be identified exactly. Use [[obo | OBO]]:FMA_33775 ('Proximal epiphysis of left radius') and [[obo | OBO]]:FMA_33774 ('Proximal epiphysis of right radius') for bones of known laterality.
+Use [[obo | OBO]]:FMA_39780 ('Proximal epiphysis of radius') for all bones that are known to be part of the proximal radial epiphysis, but for which laterality could not be identified exactly. Use [[obo | OBO]]:FMA_33775 ('Proximal epiphysis of left radius') and [[obo | OBO]]:FMA_33774 ('Proximal epiphysis of right radius') for bones of known laterality.
 
 ### Synonyms
 

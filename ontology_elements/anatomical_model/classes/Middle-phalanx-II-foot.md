@@ -31,7 +31,7 @@ $List properties that have the element as their range.$
 
 The middle phalanx II is the middle segment of the second toe. 
 
-Use [[obo | OBO]]:FMA_32623 ('Middle phalanx of second toe') for all bones that are known to be part of the parietal bones, but for which laterality could not be identified exactly. Use [[obo | OBO]]:FMA_32643 ('Middle phalanx of left second toe') and [[obo | OBO]]:FMA_32642 ('Middle phalanx of right second toe') for bones of known laterality.
+Use [[obo | OBO]]:FMA_32623 ('Middle phalanx of second toe') for all bones that are known to be part of the middle phalanges II, but for which laterality could not be identified exactly. Use [[obo | OBO]]:FMA_32643 ('Middle phalanx of left second toe') and [[obo | OBO]]:FMA_32642 ('Middle phalanx of right second toe') for bones of known laterality.
 
 ### Synonyms
 

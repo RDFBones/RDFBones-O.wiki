@@ -29,7 +29,9 @@ $List properties that have the element as their range.$
 
 ## Usage note
 
-The lunate bone is a proximal carpal bone which is situated between the scaphoid and triquetrum bones. Use [[obo | OBO]]:FMA_23712 ('Lunate') for all bones that are known to be part of the temporal bones, but for which laterality could not be identified exactly. Use [[obo | OBO]]:FMA_24438 ('Left lunate') and [[obo | OBO]]:FMA_24437 ('Right lunate') for bones of known laterality.
+The lunate bone is a proximal carpal bone which is situated between the scaphoid and triquetrum bones. 
+
+Use [[obo | OBO]]:FMA_23712 ('Lunate') for all bones that are known to be part of the lunate bones, but for which laterality could not be identified exactly. Use [[obo | OBO]]:FMA_24438 ('Left lunate') and [[obo | OBO]]:FMA_24437 ('Right lunate') for bones of known laterality.
 
 ### Synonyms
 

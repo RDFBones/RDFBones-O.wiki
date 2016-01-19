@@ -29,7 +29,9 @@ $List properties that have the element as their range.$
 
 ## Usage note
 
-The proximal phalanx III is the first phalanx of the the middle finger. Use [[obo | OBO]]:FMA_23920 ('Proximal phalanx of middle finger') for all bones that are known to be part of the temporal bones, but for which laterality could not be identified exactly. Use [[obo | OBO]]:FMA_71908 ('Proximal phalanx of left middle finger'') and [[obo | OBO]]:FMA_24452 ('Proximal phalanx of rightmiddle finger'') for bones of known laterality.
+The proximal phalanx III is the first phalanx of the the middle finger. 
+
+Use [[obo | OBO]]:FMA_23920 ('Proximal phalanx of middle finger') for all bones that are known to be part of the proximal phalanges III, but for which laterality could not be identified exactly. Use [[obo | OBO]]:FMA_71908 ('Proximal phalanx of left middle finger'') and [[obo | OBO]]:FMA_24452 ('Proximal phalanx of right middle finger'') for bones of known laterality.
 
 ### Synonyms
 

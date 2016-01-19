@@ -29,7 +29,7 @@ $List properties that have the element as their range.$
 
 ## Usage note
 
-The clavicle has one secondary ossification center which is represent at the medial end of the bone.
+The clavicle has one secondary ossification center which is present at the medial end of the bone.
 
 ### Synonyms
 

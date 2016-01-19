@@ -29,9 +29,9 @@ $List properties that have the element as their range.$
 
 ## Usage note
 
-The true rib (5) is the fifth rib that are attached to the sternum by a costal cartilage. 
+The true ribs (5) are the fifth ribs that are attached to the sternum by a costal cartilage. 
 
-Use [[obo | OBO]]:FMA_7776 ('Fifth rib') for all bones that are known to be part of the temporal bones, but for which laterality could not be identified exactly. Use [[obo | OBO]]:FMA_8093 ('Left fifth rib') and [[obo | OBO]]:FMA_8066 ('Right fifth rib') for bones of known laterality.
+Use [[obo | OBO]]:FMA_7776 ('Fifth rib') for all bones that are known to be part of the true ribs (5), but for which laterality could not be identified exactly. Use [[obo | OBO]]:FMA_8093 ('Left fifth rib') and [[obo | OBO]]:FMA_8066 ('Right fifth rib') for bones of known laterality.
 
 ### Synonyms
 

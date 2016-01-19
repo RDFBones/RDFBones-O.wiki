@@ -29,9 +29,9 @@ $List properties that have the element as their range.$
 
 ## Usage note
 
-The lateral cuneiform is the most lateral cuneiform bone located between the navicular and 3 rd metatarsal bones. 
+The lateral cuneiform is the most lateral cuneiform bone located between the navicular and 3rd metatarsal bones. 
 
-Use [[obo | OBO]]:FMA_24520 ('Lateral cuneiform bone') for all bones that are known to be part of the parietal bones, but for which laterality could not be identified exactly. Use [[obo | OBO]]:FMA_24526 ('Left lateral cuneiform bone') and [[obo | OBO]]:FMA_24525 ('Right lateral cuneiform bone') for bones of known laterality.
+Use [[obo | OBO]]:FMA_24520 ('Lateral cuneiform bone') for all bones that are known to be part of the lateral cuneiform, but for which laterality could not be identified exactly. Use [[obo | OBO]]:FMA_24526 ('Left lateral cuneiform bone') and [[obo | OBO]]:FMA_24525 ('Right lateral cuneiform bone') for bones of known laterality.
 
 ### Synonyms
 

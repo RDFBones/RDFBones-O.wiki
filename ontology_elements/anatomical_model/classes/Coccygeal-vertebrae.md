@@ -29,7 +29,7 @@ $List properties that have the element as their range.$
 
 ## Usage note
 
-The coccygeal vertebrae are  final segment of the vertebral column, which fuse to form the coccyx. Use this class for all bones that are known to be part of the coccygeal vertebrae, but which could not be identified exactly. 
+The coccygeal vertebrae are the final segment of the vertebral column and fuse to form the coccyx. Use this class for all bones that are known to be part of the coccygeal vertebrae. 
 
 ### Synonyms
 

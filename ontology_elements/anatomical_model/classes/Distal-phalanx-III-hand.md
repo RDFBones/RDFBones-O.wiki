@@ -29,7 +29,9 @@ $List properties that have the element as their range.$
 
 ## Usage note
 
-The distal phalanx III is the first phalanx of the middle finger. Use [[obo | OBO]]:FMA_23947 ('Distal phalanx of middle finger') for all bones that are known to be part of the temporal bones, but for which laterality could not be identified exactly. Use [[obo | OBO]]:FMA_23955 ('Distal phalanx of left middle finger') and [[obo | OBO]]:FMA_24461 ('Distal phalanx of right middle finger') for bones of known laterality.
+The distal phalanx III is the last phalanx of the middle finger. 
+
+Use [[obo | OBO]]:FMA_23947 ('Distal phalanx of middle finger') for all bones that are known to be part of the distal phalanges III, but for which laterality could not be identified exactly. Use [[obo | OBO]]:FMA_23955 ('Distal phalanx of left middle finger') and [[obo | OBO]]:FMA_24461 ('Distal phalanx of right middle finger') for bones of known laterality.
 
 ### Synonyms
 

@@ -29,9 +29,9 @@ $List properties that have the element as their range.$
 
 ## Usage note
 
-The true rib (4) is the fourth rib that are attached to the sternum by a costal cartilage. 
+The true ribs (4) are the fourth ribs that are attached to the sternum by a costal cartilage. 
 
-Use [[obo | OBO]]:FMA_7749 ('Fourth rib') for all bones that are known to be part of the temporal bones, but for which laterality could not be identified exactly. Use [[obo | OBO]]:FMA_8148 ('Left fourth rib') and [[obo | OBO]]:FMA_7957 ('Right fourth rib') for bones of known laterality.
+Use [[obo | OBO]]:FMA_7749 ('Fourth rib') for all bones that are known to be part of the true ribs (4), but for which laterality could not be identified exactly. Use [[obo | OBO]]:FMA_8148 ('Left fourth rib') and [[obo | OBO]]:FMA_7957 ('Right fourth rib') for bones of known laterality.
 
 ### Synonyms
 

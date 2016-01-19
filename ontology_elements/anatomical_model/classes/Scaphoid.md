@@ -29,7 +29,9 @@ $List properties that have the element as their range.$
 
 ## Usage note
 
-The scaphoid bone is a proximal carpal bone which is situated between the lunate and trapezium bones. Use [[obo | OBO]]:FMA_23709 ('Scaphoid') for all bones that are known to be part of the temporal bones, but for which laterality could not be identified exactly. Use [[obo | OBO]]:FMA_24436('Leftscaphoid') and [[obo | OBO]]:FMA_24435 ('Right scaphoid') for bones of known laterality.
+The scaphoid bone is a proximal carpal bone which is situated between the lunate and trapezium bones. 
+
+Use [[obo | OBO]]:FMA_23709 ('Scaphoid') for all bones that are known to be part of the scaphoid bones, but for which laterality could not be identified exactly. Use [[obo | OBO]]:FMA_24436('Leftscaphoid') and [[obo | OBO]]:FMA_24435 ('Right scaphoid') for bones of known laterality.
 
 
 ### Synonyms

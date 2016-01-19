@@ -29,9 +29,9 @@ $List properties that have the element as their range.$
 
 ## Usage note
 
-The Calcaneus is a bone of the tarsus of the foot which constitutes the heel. 
+The calcaneus is a bone of the tarsus of the foot which constitutes the heel. 
 
-Use [[obo | OBO]]:FMA_24496 ('Calcaneus') for all bones that are known to be part of the parietal bones, but for which laterality could not be identified exactly. Use [[obo | OBO]]:FMA_24498 ('Left calcaneus') and [[obo | OBO]]:FMA_24497 ('Right calcaneus') for bones of known laterality.
+Use [[obo | OBO]]:FMA_24496 ('Calcaneus') for all bones that are known to be part of the calcaneus, but for which laterality could not be identified exactly. Use [[obo | OBO]]:FMA_24498 ('Left calcaneus') and [[obo | OBO]]:FMA_24497 ('Right calcaneus') for bones of known laterality.
 
 ### Synonyms
 

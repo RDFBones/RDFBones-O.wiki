@@ -29,7 +29,7 @@ $List properties that have the element as their range.$
 
 ## Usage note
 
-The cervical vertebra (C4) is the fourth cervical vertebra of the spine. Use this class for all bones that are known to be part of the cervical vertebra (C4), but which could not be identified exactly. 
+The cervical vertebra (C4) is the fourth cervical vertebra of the spine. Use this class for all bones that are known to be part of the cervical vertebra (C4). 
 
  
 ### Synonyms

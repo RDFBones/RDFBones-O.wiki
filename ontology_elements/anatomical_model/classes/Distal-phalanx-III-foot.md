@@ -29,9 +29,9 @@ $List properties that have the element as their range.$
 
 ## Usage note
 
-The distal phalanx III is the first phalanx of the third toe. 
+The distal phalanx III is the last phalanx of the third toe. 
 
-Use [[obo | OBO]]:FMA_32629 ('Distal phalanx of third toe') for all bones that are known to be part of the parietal bones, but for which laterality could not be identified exactly. Use [[obo | OBO]]:FMA_32655 ('Distal phalanx of left third toe') and [[obo | OBO]]:FMA_32654 ('Distal phalanx of right third toe') for bones of known laterality.
+Use [[obo | OBO]]:FMA_32629 ('Distal phalanx of third toe') for all bones that are known to be part of the distal phalanges III, but for which laterality could not be identified exactly. Use [[obo | OBO]]:FMA_32655 ('Distal phalanx of left third toe') and [[obo | OBO]]:FMA_32654 ('Distal phalanx of right third toe') for bones of known laterality.
 
 ### Synonyms
 

@@ -31,7 +31,7 @@ $List properties that have the element as their range.$
 
 The proximal humeral epiphysis is the enlarged terminal part of the humerus, nearest the center of the body, made of spongy tissue and articulating with neighboring bones. 
 
-Use [[obo | OBO]]:FMA_23362 ('Proximal epiphysis of humerus') for all bones that are known to be part of the parietal bones, but for which laterality could not be identified exactly. Use [[obo | OBO]]:FMA_23364 ('Proximal epiphysis of left humerus') and [[obo | OBO]]:FMA_23363 ('Proximal epiphysis of right humerus') for bones of known laterality.
+Use [[obo | OBO]]:FMA_23362 ('Proximal epiphysis of humerus') for all bones that are known to be part of the proximal humeral epiphysis, but for which laterality could not be identified exactly. Use [[obo | OBO]]:FMA_23364 ('Proximal epiphysis of left humerus') and [[obo | OBO]]:FMA_23363 ('Proximal epiphysis of right humerus') for bones of known laterality.
 
 ### Synonyms
 

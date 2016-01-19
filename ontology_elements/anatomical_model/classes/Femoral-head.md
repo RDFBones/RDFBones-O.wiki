@@ -31,7 +31,7 @@ $List properties that have the element as their range.$
 
 The femur head is the highest part of the femur.
 
-Use [[obo | OBO]]:FMA_32851 ('Head of femur') for all bones that are known to be part of the parietal bones, but for which laterality could not be identified exactly. Use [[obo | OBO]]:FMA_55012 ('Head of left femur') and [[obo | OBO]]:FMA_55011 ('Head of right femur') for bones of known laterality.
+Use [[obo | OBO]]:FMA_32851 ('Head of femur') for all bones that are known to be part of the femur head, but for which laterality could not be identified exactly. Use [[obo | OBO]]:FMA_55012 ('Head of left femur') and [[obo | OBO]]:FMA_55011 ('Head of right femur') for bones of known laterality.
 
 ### Synonyms
 

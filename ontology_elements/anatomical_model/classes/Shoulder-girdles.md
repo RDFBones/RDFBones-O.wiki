@@ -39,7 +39,6 @@ latin: Articulationes cinguli pectoralis
 
 Bone fragment from the shoulder girdles.
  
-The scapula bone and the clavicle bone.
 
 ### Related pages
 

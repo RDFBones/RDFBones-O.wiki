@@ -29,9 +29,9 @@ $List properties that have the element as their range.$
 
 ## Usage note
 
-The distal ulnar epiphysis is the enlarged terminal part of the humerus, farthest from the center of the body, made of spongy tissue and articulating with neighboring bones. 
+The distal ulnar epiphysis is the enlarged terminal part of the ulna, farthest from the center of the body, made of spongy tissue and articulating with neighboring bones. 
 
-Use [[obo | OBO]]:FMA_33754 ('Distal epiphysis of ulna') for all bones that are known to be part of the parietal bones, but for which laterality could not be identified exactly. Use [[obo | OBO]]:FMA_33756 ('Distal epiphysis of left femur') and [[obo | OBO]]:FMA_33755 ('Distal epiphysis of right femur') for bones of known laterality.
+Use [[obo | OBO]]:FMA_33754 ('Distal epiphysis of ulna') for all bones that are known to be part of the distal ulnar epiphysis, but for which laterality could not be identified exactly. Use [[obo | OBO]]:FMA_33756 ('Distal epiphysis of left femur') and [[obo | OBO]]:FMA_33755 ('Distal epiphysis of right femur') for bones of known laterality.
 
 ### Synonyms
 

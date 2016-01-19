@@ -31,7 +31,7 @@ $List properties that have the element as their range.$
 
 The navicular is located medial to the head of the talus and the three cuneiform bones. 
 
-Use [[obo | OBO]]:FMA_24499 ('Navicular bone of foot') for all bones that are known to be part of the parietal bones, but for which laterality could not be identified exactly. Use [[obo | OBO]]:FMA_24501 ('Navicular bone of left foot') and [[obo | OBO]]:FMA_24500 ('Navicular bone of right foot') for bones of known laterality.
+Use [[obo | OBO]]:FMA_24499 ('Navicular bone of foot') for all bones that are known to be part of the navicular, but for which laterality could not be identified exactly. Use [[obo | OBO]]:FMA_24501 ('Navicular bone of left foot') and [[obo | OBO]]:FMA_24500 ('Navicular bone of right foot') for bones of known laterality.
 
 ### Synonyms
 

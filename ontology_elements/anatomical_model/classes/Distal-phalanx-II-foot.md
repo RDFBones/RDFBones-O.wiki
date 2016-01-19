@@ -29,9 +29,9 @@ $List properties that have the element as their range.$
 
 ## Usage note
 
-The distal phalanx II is the first phalanx of the second toe. 
+The distal phalanx II is the last phalanx of the second toe. 
 
-Use [[obo | OBO]]:FMA_32628 ('Distal phalanx of second toe') for all bones that are known to be part of the parietal bones, but for which laterality could not be identified exactly. Use [[obo | OBO]]:FMA_32653 ('Distal phalanx of left second toe') and [[obo | OBO]]:FMA_32652 ('Distal phalanx of right second toe') for bones of known laterality.
+Use [[obo | OBO]]:FMA_32628 ('Distal phalanx of second toe') for all bones that are known to be part of the distal phalanges II, but for which laterality could not be identified exactly. Use [[obo | OBO]]:FMA_32653 ('Distal phalanx of left second toe') and [[obo | OBO]]:FMA_32652 ('Distal phalanx of right second toe') for bones of known laterality.
 
 ### Synonyms
 

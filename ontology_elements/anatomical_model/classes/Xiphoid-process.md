@@ -29,7 +29,7 @@ $List properties that have the element as their range.$
 
 ## Usage note
 
-The xiphoid process is situated at the lower end of the sternum. Use this class for all bones that are known to be part of the xiphoid process, but which could not be identified exactly. 
+The xiphoid process is situated at the lower end of the sternum. Use this class for all bones that are known to be part of the xiphoid process. 
 
 ### Synonyms
 

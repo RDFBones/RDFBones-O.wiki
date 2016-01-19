@@ -29,7 +29,7 @@ $List properties that have the element as their range.$
 
 ## Usage note
 
-The middle phalanx is the middle segment of the toes. Use this class for all bones that are known to be part of the middle phalanx, but which could not be identified exactly. 
+The middle phalanx is the middle segment of the toes. Use this class for all bones that are known to be part of the middle phalanges, but which could not be identified exactly. 
 
 
 ### Synonyms

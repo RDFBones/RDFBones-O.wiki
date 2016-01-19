@@ -31,7 +31,7 @@ $List properties that have the element as their range.$
 
 The humeral shaft is the long and straight midsection of the humerus.
 
-Use [[obo | OBO]]:FMA_13305 ('Diaphysis of humerus') for all bones that are known to be part of the parietal bones, but for which laterality could not be identified exactly. Use [[obo | OBO]]:FMA_61589 ('Diaphysis of left humerus') and [[obo | OBO]]:FMA_61588 ('Diaphysis of right humerus') for bones of known laterality.
+Use [[obo | OBO]]:FMA_13305 ('Diaphysis of humerus') for all bones that are known to be part of the humeral shaft, but for which laterality could not be identified exactly. Use [[obo | OBO]]:FMA_61589 ('Diaphysis of left humerus') and [[obo | OBO]]:FMA_61588 ('Diaphysis of right humerus') for bones of known laterality.
 
 ### Synonyms
 

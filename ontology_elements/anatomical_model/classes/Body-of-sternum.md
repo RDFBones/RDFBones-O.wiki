@@ -29,7 +29,7 @@ $List properties that have the element as their range.$
 
 ## Usage note
 
-The body of sternum is situated between the manubrium sterni and the xiphoid process. Use this class for all bones that are known to be part of the body of sternum, but which could not be identified exactly. 
+The sternal body is situated between the manubrium sterni and the xiphoid process. Use this class for all bones that are known to be part of the sternal body. 
 
 ### Synonyms
 
@@ -37,9 +37,9 @@ latin: Corpus sterni
 
 ### Examples
 
-Bone fragment from the body of sternum.
+Bone fragment from the sternal body.
  
-The whole body of sternum.
+The whole sternal body.
 
 ### Related pages
 

@@ -31,7 +31,7 @@ $List properties that have the element as their range.$
 
 The talus is the ankle bone, which is located between the tibia, calcaneus, navicular bone, and fibula. 
 
-Use [[obo | OBO]]:FMA_9708 ('Talus') for all bones that are known to be part of the parietal bones, but for which laterality could not be identified exactly. Use [[obo | OBO]]:FMA_24483 ('Left talus') and [[obo | OBO]]:FMA_24482 ('Right talus') for bones of known laterality.
+Use [[obo | OBO]]:FMA_9708 ('Talus') for all bones that are known to be part of the talus, but for which laterality could not be identified exactly. Use [[obo | OBO]]:FMA_24483 ('Left talus') and [[obo | OBO]]:FMA_24482 ('Right talus') for bones of known laterality.
 
 ### Synonyms
 

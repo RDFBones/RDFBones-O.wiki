@@ -31,7 +31,7 @@ $List properties that have the element as their range.$
 
 The medial cuneiform is the most medial of the cuneiform bones, located between the navicular and the first metatarsal bones. 
 
-Use [[obo | OBO]]:FMA_24518 ('Medial cuneiform bone') for all bones that are known to be part of the parietal bones, but for which laterality could not be identified exactly. Use [[obo | OBO]]:FMA_24522 ('Left medial cuneiform bone') and [[obo | OBO]]:FMA_24521 ('Right medial cuneiform bone') for bones of known laterality.
+Use [[obo | OBO]]:FMA_24518 ('Medial cuneiform bone') for all bones that are known to be part of the medial cuneiform, but for which laterality could not be identified exactly. Use [[obo | OBO]]:FMA_24522 ('Left medial cuneiform bone') and [[obo | OBO]]:FMA_24521 ('Right medial cuneiform bone') for bones of known laterality.
 
 ### Synonyms
 

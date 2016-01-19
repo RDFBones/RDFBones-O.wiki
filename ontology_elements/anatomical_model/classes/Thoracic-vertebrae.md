@@ -29,7 +29,7 @@ $List properties that have the element as their range.$
 
 ## Usage note
 
-The thoracic vertebrae compose the middle segment of the vertebral column. Use this class for all bones that are known to be part of the thoracic vertebrae, but which could not be identified exactly. 
+The thoracic vertebrae compose the middle segment of the vertebral column. Use this class for all bones that are known to be part of the thoracic vertebrae. 
 
 ### Synonyms
 

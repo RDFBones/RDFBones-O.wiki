@@ -31,7 +31,7 @@ $List properties that have the element as their range.$
 
 The middle phalanx III is the middle segment of the third toe. 
 
-Use [[obo | OBO]]:FMA_32624 ('Middle phalanx of third toe') for all bones that are known to be part of the parietal bones, but for which laterality could not be identified exactly. Use [[obo | OBO]]:FMA_32645 ('Middle phalanx of left third toe') and [[obo | OBO]]:FMA_32644 ('Middle phalanx of right third toe') for bones of known laterality.
+Use [[obo | OBO]]:FMA_32624 ('Middle phalanx of third toe') for all bones that are known to be part of the middle phalanges III, but for which laterality could not be identified exactly. Use [[obo | OBO]]:FMA_32645 ('Middle phalanx of left third toe') and [[obo | OBO]]:FMA_32644 ('Middle phalanx of right third toe') for bones of known laterality.
 
 ### Synonyms
 

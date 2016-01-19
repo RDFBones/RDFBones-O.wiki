@@ -29,17 +29,19 @@ $List properties that have the element as their range.$
 
 ## Usage note
 
-The humerus is the bone of the upper arm. Use this class for all bones that are known to be part of the humerus, but which could not be identified exactly. 
+The distal humeral epiphysis is the enlarged terminal part of the humerus, farthest from the center of the body, made of spongy tissue and articulating with neighboring bones. 
+
+Use [[obo | OBO]]:FMA_32826 ('Distal epiphysis of humerus') for all bones that are known to be part of the distal humeral epiphysis, but for which laterality could not be identified exactly. Use [[obo | OBO]]:FMA_32828 ('Distal epiphysis of left humerus') and [[obo | OBO]]:FMA_32827 ('Distal epiphysis of right humerus') for bones of known laterality.
 
 ### Synonyms
 
-latin: Humerus
+latin: 
 
 ### Examples
 
-Bone fragment from the humerus. 
-
-The whole humerus.
+Bone fragment from the distal humeral epiphysis.
+ 
+The whole distal humeral epiphysis.
 
 ### Related pages
 

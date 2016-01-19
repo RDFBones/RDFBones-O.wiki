@@ -30,7 +30,7 @@ $List properties that have the element as their range.$
 
 The proximal phalanx IV is the first phalanx of the fourth toe. 
 
-Use [[obo | OBO]]:FMA_32620 ('Proximal phalanx of fourth bone') for all bones that are known to be part of the parietal bones, but for which laterality could not be identified exactly. Use [[obo | OBO]]:FMA_32639 ('Proximal phalanx of left fourth bone') and [[obo | OBO]]:FMA_32638 ('Proximal phalanx of right fourth bone') for bones of known laterality.
+Use [[obo | OBO]]:FMA_32620 ('Proximal phalanx of fourth toe') for all bones that are known to be part of the proximal phalanges IV, but for which laterality could not be identified exactly. Use [[obo | OBO]]:FMA_32639 ('Proximal phalanx of left fourth toe') and [[obo | OBO]]:FMA_32638 ('Proximal phalanx of right fourth toe') for bones of known laterality.
 
 ### Synonyms
 

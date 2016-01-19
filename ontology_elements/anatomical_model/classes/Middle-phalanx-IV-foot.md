@@ -31,7 +31,7 @@ $List properties that have the element as their range.$
 
 The middle phalanx IV is the middle segment of the fourth toe. 
 
-Use [[obo | OBO]]:FMA_32625 ('Middle phalanx of fourth toe') for all bones that are known to be part of the parietal bones, but for which laterality could not be identified exactly. Use [[obo | OBO]]:FMA_32647 ('Middle phalanx of left fourth toe') and [[obo | OBO]]:FMA_32646 ('Middle phalanx of right fourth toe') for bones of known laterality.
+Use [[obo | OBO]]:FMA_32625 ('Middle phalanx of fourth toe') for all bones that are known to be part of the middle phalanges IV, but for which laterality could not be identified exactly. Use [[obo | OBO]]:FMA_32647 ('Middle phalanx of left fourth toe') and [[obo | OBO]]:FMA_32646 ('Middle phalanx of right fourth toe') for bones of known laterality.
 
 ### Synonyms
 

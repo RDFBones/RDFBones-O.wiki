@@ -29,7 +29,9 @@ $List properties that have the element as their range.$
 
 ## Usage note
 
-The trapezium  bone is a distal carpal bone positioned between the second metacarpal and the scaphoid and between the trapezium and capitate bones. Use [[obo | OBO]]:FMA_23724 ('Trapezoid') for all bones that are known to be part of the temporal bones, but for which laterality could not be identified exactly. Use [[obo | OBO]]:FMA_24445 ('Left trapezoid') and [[obo | OBO]]:FMA_23725 ('Right trapezoid') for bones of known laterality.
+The trapezium  bone is a distal carpal bone positioned between the second metacarpal and the scaphoid and between the trapezium and capitate bones. 
+
+Use [[obo | OBO]]:FMA_23724 ('Trapezoid') for all bones that are known to be part of the trapezium bones, but for which laterality could not be identified exactly. Use [[obo | OBO]]:FMA_24445 ('Left trapezoid') and [[obo | OBO]]:FMA_23725 ('Right trapezoid') for bones of known laterality.
 
 ### Synonyms
 

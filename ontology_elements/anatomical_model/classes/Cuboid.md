@@ -31,7 +31,7 @@ $List properties that have the element as their range.$
 
 The cuboid bone is located between the calcaneus and the fourth and fifth metatarsals. 
 
-Use [[obo | OBO]]:FMA_24527 ('Cuboid bone') for all bones that are known to be part of the parietal bones, but for which laterality could not be identified exactly. Use [[obo | OBO]]:FMA_24529 ('Left cuboid bone') and [[obo | OBO]]:FMA_24528 ('Right cuboid bone') for bones of known laterality.
+Use [[obo | OBO]]:FMA_24527 ('Cuboid bone') for all bones that are known to be part of the cuboid bone, but for which laterality could not be identified exactly. Use [[obo | OBO]]:FMA_24529 ('Left cuboid bone') and [[obo | OBO]]:FMA_24528 ('Right cuboid bone') for bones of known laterality.
 
 
 ### Synonyms

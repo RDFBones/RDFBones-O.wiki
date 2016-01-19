@@ -29,7 +29,9 @@ $List properties that have the element as their range.$
 
 ## Usage note
 
-The distal phalanx II is the first phalanx of the index finger. Use [[obo | OBO]]:FMA_23946 ('Distal phalanx of index finger') for all bones that are known to be part of the temporal bones, but for which laterality could not be identified exactly. Use [[obo | OBO]]:FMA_23953 ('Distal phalanx of left index finger') and [[obo | OBO]]:FMA_24460 ('Distal phalanx of right index finger') for bones of known laterality.
+The distal phalanx II is the last phalanx of the index finger. 
+
+Use [[obo | OBO]]:FMA_23946 ('Distal phalanx of index finger') for all bones that are known to be part of the distal phalanges II, but for which laterality could not be identified exactly. Use [[obo | OBO]]:FMA_23953 ('Distal phalanx of left index finger') and [[obo | OBO]]:FMA_24460 ('Distal phalanx of right index finger') for bones of known laterality.
 ### Synonyms
 
 latin: Phalanx distalis

@@ -29,9 +29,9 @@ $List properties that have the element as their range.$
 
 ## Usage note
 
-The distal phalanx I is the first phalanx of the first toe. 
+The distal phalanx I is the last phalanx of the first toe. 
 
-Use [[obo | OBO]]:FMA_32627 ('Distal phalanx of big toe') for all bones that are known to be part of the parietal bones, but for which laterality could not be identified exactly. Use [[obo | OBO]]:FMA_32651 ('Distal phalanx of left big toe') and [[obo | OBO]]:FMA_32650 ('Distal phalanx of right big toe') for bones of known laterality.
+Use [[obo | OBO]]:FMA_32627 ('Distal phalanx of big toe') for all bones that are known to be part of the distal phalanges I, but for which laterality could not be identified exactly. Use [[obo | OBO]]:FMA_32651 ('Distal phalanx of left big toe') and [[obo | OBO]]:FMA_32650 ('Distal phalanx of right big toe') for bones of known laterality.
 
 ### Synonyms
 

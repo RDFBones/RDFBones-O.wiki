@@ -29,7 +29,7 @@ $List properties that have the element as their range.$
 
 ## Usage note
 
-The thoracic cage consists of the thoracic vertebrae dorsally, the ribs laterally and the sternum . Use this class for all bones that are known to be part of the thoracic cage, but which could not be identified exactly. 
+The thoracic cage consists of the thoracic vertebrae dorsally, the ribs laterally and the sternum. Use this class for all bones that are known to be part of the thoracic cage, but which could not be identified exactly. 
 
 ### Synonyms
 
@@ -37,9 +37,9 @@ latin: ossa thoracis
 
 ### Examples
 
-Bone fragment from the shoulder girdles.
+Bone fragment from the thoracic cage.
  
-The scapula bone and the clavicle bone.
+All thoracic bones.
 
 ### Related pages
 

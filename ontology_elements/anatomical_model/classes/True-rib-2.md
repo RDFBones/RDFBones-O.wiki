@@ -29,9 +29,9 @@ $List properties that have the element as their range.$
 
 ## Usage note
 
-The true rib (2) is the second rib that are attached to the sternum by a costal cartilage. 
+The true ribs (2) are the second ribs that are attached to the sternum by a costal cartilage. 
 
-Use [[obo | OBO]]:FMA_7620 ('Second rib') for all bones that are known to be part of the temporal bones, but for which laterality could not be identified exactly. Use [[obo | OBO]]:FMA_8012 ('Left second rib') and [[obo | OBO]]:FMA_7882 ('Right second rib') for bones of known laterality.
+Use [[obo | OBO]]:FMA_7620 ('Second rib') for all bones that are known to be part of the true ribs (2), but for which laterality could not be identified exactly. Use [[obo | OBO]]:FMA_8012 ('Left second rib') and [[obo | OBO]]:FMA_7882 ('Right second rib') for bones of known laterality.
 
 ### Synonyms
 

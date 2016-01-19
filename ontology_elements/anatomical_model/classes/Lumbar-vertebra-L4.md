@@ -29,7 +29,7 @@ $List properties that have the element as their range.$
 
 ## Usage note
 
-The lumbar vertebra (L4) is the fourth lumbar vertebra of the spine. Use this class for all bones that are known to be part of the lumbar vertebra (L4), but which could not be identified exactly. 
+The lumbar vertebra (L4) is the fourth lumbar vertebra of the spine. Use this class for all bones that are known to be part of the lumbar vertebra (L4). 
 
  
 ### Synonyms

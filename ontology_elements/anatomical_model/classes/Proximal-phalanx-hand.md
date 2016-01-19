@@ -29,7 +29,7 @@ $List properties that have the element as their range.$
 
 ## Usage note
 
-The proximal phalanx are the first phalanx of the the fingers. Use this class for all bones that are known to be part of the proximal phalanx of finger, but which could not be identified exactly. 
+The proximal phalanx are the first phalanx of the fingers. Use this class for all bones that are known to be part of the proximal phalanges of finger, but which could not be identified exactly. 
 
 ### Synonyms
 

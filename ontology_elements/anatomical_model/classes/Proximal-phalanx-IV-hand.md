@@ -29,7 +29,9 @@ $List properties that have the element as their range.$
 
 ## Usage note
 
-The proximal phalanx IV is the first phalanx of the the ring finger. Use [[obo | OBO]]:FMA_7620 ('Proximal phalanx of ring finger') for all bones that are known to be part of the temporal bones, but for which laterality could not be identified exactly. Use [[obo | OBO]]:FMA_71916 ('Proximal phalanx of right ring finger') and [[obo | OBO]]:FMA_24453 ('Proximal phalanx of right ring finger') for bones of known laterality.
+The proximal phalanx IV is the first phalanx of the the ring finger. 
+
+Use [[obo | OBO]]:FMA_7620 ('Proximal phalanx of ring finger') for all bones that are known to be part of the proximal phalanges IV, but for which laterality could not be identified exactly. Use [[obo | OBO]]:FMA_71916 ('Proximal phalanx of left ring finger') and [[obo | OBO]]:FMA_24453 ('Proximal phalanx of right ring finger') for bones of known laterality.
 
 ### Synonyms
 

@@ -31,7 +31,7 @@ $List properties that have the element as their range.$
 
 The tibia is the larger and stronger of the two bones in the leg below the knee. 
 
-Use [[obo | OBO]]:FMA_24476 ('Tibia') for all bones that are known to be part of the parietal bones, but for which laterality could not be identified exactly. Use [[obo | OBO]]:FMA_24478 ('Left tibia') and [[obo | OBO]]:FMA_24477 ('Right tibia') for bones of known laterality.
+Use [[obo | OBO]]:FMA_24476 ('Tibia') for all bones that are known to be part of the tibia, but for which laterality could not be identified exactly. Use [[obo | OBO]]:FMA_24478 ('Left tibia') and [[obo | OBO]]:FMA_24477 ('Right tibia') for bones of known laterality.
 
 ### Synonyms
 

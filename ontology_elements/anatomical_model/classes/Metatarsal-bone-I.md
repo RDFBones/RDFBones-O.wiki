@@ -31,7 +31,7 @@ $List properties that have the element as their range.$
 
 The metatarsal bone I is the first long bone in the foot, located between the the tarsus and the toes. 
 
-Use [[obo | OBO]]:FMA_24502 ('First metatarsal bone') for all bones that are known to be part of the parietal bones, but for which laterality could not be identified exactly. Use [[obo | OBO]]:FMA_24508 ('Left first metatarsal bone') and [[obo | OBO]]:FMA_24507 ('Right first metatarsal bone') for bones of known laterality.
+Use [[obo | OBO]]:FMA_24502 ('First metatarsal bone') for all bones that are known to be part of the metatarsal bone I, but for which laterality could not be identified exactly. Use [[obo | OBO]]:FMA_24508 ('Left first metatarsal bone') and [[obo | OBO]]:FMA_24507 ('Right first metatarsal bone') for bones of known laterality.
 
 ### Synonyms
 

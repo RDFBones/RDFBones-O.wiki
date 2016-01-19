@@ -29,9 +29,9 @@ $List properties that have the element as their range.$
 
 ## Usage note
 
-The true rib (6) is the sixth rib that are attached to the sternum by a costal cartilage. 
+The true ribs (6) are the sixth ribs that are attached to the sternum by a costal cartilage. 
 
-Use [[obo | OBO]]:FMA_8147 ('Sixth rib') for all bones that are known to be part of the temporal bones, but for which laterality could not be identified exactly. Use [[obo | OBO]]:FMA_8202 ('Left sixth rib') and [[obo | OBO]]:FMA_8175 ('Right sixth rib') for bones of known laterality.
+Use [[obo | OBO]]:FMA_8147 ('Sixth rib') for all bones that are known to be part of the true ribs (6), but for which laterality could not be identified exactly. Use [[obo | OBO]]:FMA_8202 ('Left sixth rib') and [[obo | OBO]]:FMA_8175 ('Right sixth rib') for bones of known laterality.
 
 ### Synonyms
 

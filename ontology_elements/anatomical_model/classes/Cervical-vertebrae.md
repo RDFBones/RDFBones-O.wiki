@@ -29,7 +29,7 @@ $List properties that have the element as their range.$
 
 ## Usage note
 
-The cervical vertebrae are those vertebrae immediately below the skull. Use this class for all bones that are known to be part of the cervical vertebrae, but which could not be identified exactly. 
+The cervical vertebrae are those vertebrae immediately below the skull. Use this class for all bones that are known to be part of the cervical vertebrae. 
 
 ### Synonyms
 

@@ -29,7 +29,7 @@ $List properties that have the element as their range.$
 
 ## Usage note
 
-The lumbar vertebrae are the five vertebrae between the pelvis and the rib cage. Use this class for all bones that are known to be part of the lumbar vertebrae, but which could not be identified exactly. 
+The lumbar vertebrae are the five vertebrae between the pelvis and the rib cage. Use this class for all bones that are known to be part of the lumbar vertebrae. 
 
 ### Synonyms
 

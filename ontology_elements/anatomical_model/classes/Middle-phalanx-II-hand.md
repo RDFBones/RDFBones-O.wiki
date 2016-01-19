@@ -29,7 +29,9 @@ $List properties that have the element as their range.$
 
 ## Usage note
 
-The middle phalanx II is the middle segment of the index finger. Use [[obo | OBO]]:FMA_23933 ('Middle phalanx of index finger') for all bones that are known to be part of the temporal bones, but for which laterality could not be identified exactly. Use [[obo | OBO]]:FMA_23938 ('Middle phalanx of left index finger') and [[obo | OBO]]:FMA_24455 ('Middle phalanx of right index finger') for bones of known laterality.
+The middle phalanx II is the middle segment of the index finger. 
+
+Use [[obo | OBO]]:FMA_23933 ('Middle phalanx of index finger') for all bones that are known to be part of the middle phalanges II, but for which laterality could not be identified exactly. Use [[obo | OBO]]:FMA_23938 ('Middle phalanx of left index finger') and [[obo | OBO]]:FMA_24455 ('Middle phalanx of right index finger') for bones of known laterality.
 
 ### Synonyms
 

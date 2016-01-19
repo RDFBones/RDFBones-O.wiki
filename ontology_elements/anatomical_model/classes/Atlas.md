@@ -33,7 +33,7 @@ The atlas is the first cervical vertebra of the spine. Use this class for all bo
 
 ### Synonyms
 
-latin: 
+latin: Vertebra cervicalis I
 
 ### Examples
 

@@ -29,9 +29,9 @@ $List properties that have the element as their range.$
 
 ## Usage note
 
-The distal phalanx IV is the first phalanx of the fourth toe. 
+The distal phalanx IV is the last phalanx of the fourth toe. 
 
-Use [[obo | OBO]]:FMA_32630 ('Distal phalanx of fourth toe') for all bones that are known to be part of the parietal bones, but for which laterality could not be identified exactly. Use [[obo | OBO]]:FMA_32657 ('Distal phalanx of left fourth toe') and [[obo | OBO]]:FMA_32656 ('Distal phalanx of right fourth toe') for bones of known laterality.
+Use [[obo | OBO]]:FMA_32630 ('Distal phalanx of fourth toe') for all bones that are known to be part of the distal phalanges IV, but for which laterality could not be identified exactly. Use [[obo | OBO]]:FMA_32657 ('Distal phalanx of left fourth toe') and [[obo | OBO]]:FMA_32656 ('Distal phalanx of right fourth toe') for bones of known laterality.
 
 ### Synonyms
 

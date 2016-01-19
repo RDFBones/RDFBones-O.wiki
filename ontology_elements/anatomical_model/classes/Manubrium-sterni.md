@@ -29,7 +29,7 @@ $List properties that have the element as their range.$
 
 ## Usage note
 
-The manubrium sterni is a portion of the sternum and situated above the sternal angle. Use this class for all bones that are known to be part of the manubrium sterni, but which could not be identified exactly. 
+The manubrium sterni is a portion of the sternum and situated above the sternal angle. Use this class for all bones that are known to be part of the manubrium sterni. 
 
 ### Synonyms
 

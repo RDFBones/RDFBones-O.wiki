@@ -31,7 +31,7 @@ $List properties that have the element as their range.$
 
 The radial shaft is the long and straight midsection of the radius.
 
-Use [[obo | OBO]]:FMA_33782 ('Diaphysis of radius') for all bones that are known to be part of the parietal bones, but for which laterality could not be identified exactly. Use [[obo | OBO]]:FMA_33784 ('Diaphysis of left radius') and [[obo | OBO]]:FMA_33783 ('Diaphysis of right radius') for bones of known laterality.
+Use [[obo | OBO]]:FMA_33782 ('Diaphysis of radius') for all bones that are known to be part of the radial shaft, but for which laterality could not be identified exactly. Use [[obo | OBO]]:FMA_33784 ('Diaphysis of left radius') and [[obo | OBO]]:FMA_33783 ('Diaphysis of right radius') for bones of known laterality.
 
 ### Synonyms
 

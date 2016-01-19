@@ -29,7 +29,9 @@ $List properties that have the element as their range.$
 
 ## Usage note
 
-The distal phalanx IV is the first phalanx of the ring finger. Use [[obo | OBO]]:FMA_23948 ('Distal phalanx of ring finger') for all bones that are known to be part of the temporal bones, but for which laterality could not be identified exactly. Use [[obo | OBO]]:FMA_23957 ('Distal phalanx of left ring finger') and [[obo | OBO]]:FMA_24462 ('Distal phalanx of left ring finger') for bones of known laterality.
+The distal phalanx IV is the last phalanx of the ring finger. 
+
+Use [[obo | OBO]]:FMA_23948 ('Distal phalanx of ring finger') for all bones that are known to be part of the distal phalanges IV, but for which laterality could not be identified exactly. Use [[obo | OBO]]:FMA_23957 ('Distal phalanx of left ring finger') and [[obo | OBO]]:FMA_24462 ('Distal phalanx of right ring finger') for bones of known laterality.
 
 ### Synonyms
 

@@ -29,7 +29,7 @@ $List properties that have the element as their range.$
 
 ## Usage note
 
-The thoracic vertebra (T2) is the second thoracic vertebra of the spine. Use this class for all bones that are known to be part of the thoracic vertebra (T2), but which could not be identified exactly. 
+The thoracic vertebra (T2) is the second thoracic vertebra of the spine. Use this class for all bones that are known to be part of the thoracic vertebra (T2). 
 
  
 ### Synonyms

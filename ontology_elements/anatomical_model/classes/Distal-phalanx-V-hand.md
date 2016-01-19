@@ -29,7 +29,9 @@ $List properties that have the element as their range.$
 
 ## Usage note
 
-The distal phalanx V is the first phalanx of the little finger. Use [[obo | OBO]]:FMA_23949 ('Distal phalanx of little finger') for all bones that are known to be part of the temporal bones, but for which laterality could not be identified exactly. Use [[obo | OBO]]:FMA_23959 ('Distal phalanx of left little finger') and [[obo | OBO]]:FMA_24463 ('Distal phalanx of right little finger') for bones of known laterality.
+The distal phalanx V is the last phalanx of the little finger. 
+
+Use [[obo | OBO]]:FMA_23949 ('Distal phalanx of little finger') for all bones that are known to be part of the distal phalanges V, but for which laterality could not be identified exactly. Use [[obo | OBO]]:FMA_23959 ('Distal phalanx of left little finger') and [[obo | OBO]]:FMA_24463 ('Distal phalanx of right little finger') for bones of known laterality.
 
 ### Synonyms
 

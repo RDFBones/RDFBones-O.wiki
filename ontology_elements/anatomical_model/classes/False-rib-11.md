@@ -29,7 +29,9 @@ $List properties that have the element as their range.$
 
 ## Usage note
 
-The false rib (11) is the first floating rib which have no connection with the costal arch. Use [[obo | OBO]]:FMA_8499 ('Eleventh rib') for all bones that are known to be part of the temporal bones, but for which laterality could not be identified exactly. Use [[obo | OBO]]:FMA_8532 ('Left eleventh rib') and [[obo | OBO]]:FMA_8531 ('Right eleventh rib') for bones of known laterality.
+The false ribs (11) are the fourth floating ribs which have no connection with the costal arch. 
+
+Use [[obo | OBO]]:FMA_8499 ('Eleventh rib') for all bones that are known to be part of the false ribs (11), but for which laterality could not be identified exactly. Use [[obo | OBO]]:FMA_8532 ('Left eleventh rib') and [[obo | OBO]]:FMA_8531 ('Right eleventh rib') for bones of known laterality.
 
 
 ### Synonyms

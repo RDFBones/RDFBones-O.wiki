@@ -29,7 +29,7 @@ $List properties that have the element as their range.$
 
 ## Usage note
 
-The foot consists of 26 bones and is located at the end of an leg. Use this class for all bones that are known to be part of the foot, but which could not be identified exactly. 
+The foot consists of 26 bones and is located at the end of the leg. Use this class for all bones that are known to be part of the foot, but which could not be identified exactly. 
 
 ### Synonyms
 

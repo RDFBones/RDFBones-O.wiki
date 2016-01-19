@@ -29,7 +29,7 @@ $List properties that have the element as their range.$
 
 ## Usage note
 
-The coccygeal vertebra (Co2) is the second rudimentary vertebra of the spine. Use this class for all bones that are known to be part of the  coccygeal vertebra (Co2), but which could not be identified exactly. 
+The coccygeal vertebra (Co2) is the second rudimentary vertebra of the spine. Use this class for all bones that are known to be part of the  coccygeal vertebra (Co2). 
 
  
 ### Synonyms

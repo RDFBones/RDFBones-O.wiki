@@ -31,11 +31,11 @@ $List properties that have the element as their range.$
 
 The humerus is the bone of the upper arm. 
 
-Use [[obo | OBO]]:FMA_13303 ('Humerus') for all bones that are known to be part of the parietal bones, but for which laterality could not be identified exactly. Use [[obo | OBO]]:FMA_23131 ('Left humerus') and [[obo | OBO]]:FMA_23130 ('Right humerus') for bones of known laterality.
+Use [[obo | OBO]]:FMA_13303 ('Humerus') for all bones that are known to be part of the humerus, but for which laterality could not be identified exactly. Use [[obo | OBO]]:FMA_23131 ('Left humerus') and [[obo | OBO]]:FMA_23130 ('Right humerus') for bones of known laterality.
 
 ### Synonyms
 
-latin: Humerus
+latin: Os humeri 
 
 ### Examples
 

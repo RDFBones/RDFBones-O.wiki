@@ -31,7 +31,7 @@ $List properties that have the element as their range.$
 
 The ischium forms the posterior and inferior boundary of the obturator foramen. 
 
-Use [[obo | OBO]]:FMA_16592 ('Ischium') for all bones that are known to be part of the parietal bones, but for which laterality could not be identified exactly. Use [[obo | OBO]]:FMA_16594 ('Left ischium') and [[obo | OBO]]:FMA_16593 ('Right ischium') for bones of known laterality.
+Use [[obo | OBO]]:FMA_16592 ('Ischium') for all bones that are known to be part of the ischium, but for which laterality could not be identified exactly. Use [[obo | OBO]]:FMA_16594 ('Left ischium') and [[obo | OBO]]:FMA_16593 ('Right ischium') for bones of known laterality.
 
 ### Synonyms
 

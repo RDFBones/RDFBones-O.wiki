@@ -30,7 +30,7 @@ $List properties that have the element as their range.$
 
 The proximal phalanx I is the first phalanx of the toe. 
 
-Use [[obo | OBO]]:FMA_43252 ('Proximal phalanx of big bone') for all bones that are known to be part of the parietal bones, but for which laterality could not be identified exactly. Use [[obo | OBO]]:FMA_43254 ('Proximal phalanx of left big bone') and [[obo | OBO]]:FMA_43253 ('Proximal phalanx of right big bone') for bones of known laterality.
+Use [[obo | OBO]]:FMA_43252 ('Proximal phalanx of big toe') for all bones that are known to be part of the proximal phalanx I, but for which laterality could not be identified exactly. Use [[obo | OBO]]:FMA_43254 ('Proximal phalanx of left big toe') and [[obo | OBO]]:FMA_43253 ('Proximal phalanx of right big toe') for bones of known laterality.
 
 ### Synonyms
 

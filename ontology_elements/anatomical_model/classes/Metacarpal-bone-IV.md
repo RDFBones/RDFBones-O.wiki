@@ -29,7 +29,9 @@ $List properties that have the element as their range.$
 
 ## Usage note
 
-The metacarpal bone IV is the fourth long bone in the hand, located between the phalanges and the carpus. Use [[obo | OBO]]:FMA_23902  ('Fourth metacarpal bone') for all bones that are known to be part of the temporal bones, but for which laterality could not be identified exactly. Use [[obo | OBO]]:FMA_24471 ('Left fourth metacarpal bone') and [[obo | OBO]]:FMA_24470 ('Right fourth metacarpal bone') for bones of known laterality.
+The metacarpal bone IV is the fourth long bone in the hand, located between the phalanges and the carpus. 
+
+Use [[obo | OBO]]:FMA_23902  ('Fourth metacarpal bone') for all bones that are known to be part of the metacarpal bone IV, but for which laterality could not be identified exactly. Use [[obo | OBO]]:FMA_24471 ('Left fourth metacarpal bone') and [[obo | OBO]]:FMA_24470 ('Right fourth metacarpal bone') for bones of known laterality.
 
 ### Synonyms
 
