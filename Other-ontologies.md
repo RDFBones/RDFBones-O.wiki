@@ -5,6 +5,7 @@ This documentation contains references to the following external ontologies from
 * [[GALEN Common Reference Model (GALEN) | GALEN]]
 * [[Open Biological Ontologies Foundry (OBO) | OBO]]
   * [[Ontology for Biomedical Investigations (OBI) | OBI]]
+* [[Resource Description Framework Schema | RDFS]]
 * [[VIVO Ontology (VIVO) | VIVO]]
 
 The following ontologies provide elements to the VIVO ontology and are referenced in this documentation:
