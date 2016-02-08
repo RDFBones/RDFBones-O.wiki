@@ -7,3 +7,7 @@ This section contains documentation relating to external ontologies, on which ou
 ### Topics from the OBI
 
 [[How data are represented in the OBI | Data-in-OBI]]
+
+### Topics from the FMA ontology
+
+[[Components of bones addressed by the FMA | Skeletal-Elements-in-the-FMA]]
