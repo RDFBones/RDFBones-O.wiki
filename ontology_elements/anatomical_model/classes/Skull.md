@@ -1,6 +1,6 @@
 ## Skull
 
-[[obo | OBO]]:FMA_46565
+[[obo | OBO]]:FMA_71223
 
 [[galen | GALEN]]:Skull
 
@@ -33,7 +33,7 @@ All cranial bones, including the hyoid bone. Use this class for all bones that a
 
 ### Synonyms
 
-latin: cranium
+latin: Cranium
 
 ### Examples
 

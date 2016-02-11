@@ -1,6 +1,6 @@
 ## Shoulder girdles
 
-[[obo | OBO]]:FMA_25202
+[[obo | OBO]]:FMA_24141
 
 [[galen | GALEN]]:Shoulder
 
@@ -29,7 +29,9 @@ $List properties that have the element as their range.$
 
 ## Usage note
 
-The shoulder girdles consist of the left and right scapula bone and left and the right clavicle bone. Use this class for all bones that are known to be part of the shoulder girdles, but which could not be identified exactly. 
+The shoulder girdles consist of the left and right scapula bone and left and the right clavicle bone. 
+
+Use [[obo | OBO]]:FMA_24141 ('Skeleton of pectoral girdle') for all bones that are known to be part of the femur, but for which laterality could not be identified exactly. Use [[obo | OBO]]:FMA_24164 ('Skeleton of left pectoral girdle') and [[obo | OBO]]:FMA_24163 ('Skeleton of pectoral girdle') for bones of known laterality.
 
 ### Synonyms
 
