@@ -1,6 +1,6 @@
 ## Facial bones
 
-[[obo | OBO]]:
+[[obo | OBO]]:FMA_53673 
 
 [[galen | GALEN]]:FacialBone
 <!---
