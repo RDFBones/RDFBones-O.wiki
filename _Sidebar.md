@@ -1,14 +1,15 @@
 [[Home | Home]]
 
- [[Basic Concepts | Basic-concepts-of our-ontology]]
+ [[Basic concepts | Basic-concepts-of our-ontology]]
 
-* [[General Structure | General-structure]]
-* [[Core Ontology | Core-ontology]]
-  * [[Research Data Model | Research-data-model]]
-  * [[Anatomical Model | Anatomical-model]]
+* [[General structure | General-structure]]
+* [[Core ontology | Core-ontology]]
+  * [[Research data model | Research-data-model]]
+  * [[Anatomical model | Anatomical-model]]
+* [[Ontology extensions | Ontology-extensions]]
 
 [[Background information | Background-information]]
 
-[[Cited Ontologies | Other-ontologies]]
+[[Cited ontologies | Other-ontologies]]
 
-[[Ontology Elements | Elements-of-our-ontology]]
+[[Ontology elements | Elements-of-our-ontology]]
