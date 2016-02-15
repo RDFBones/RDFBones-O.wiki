@@ -1,4 +1,4 @@
-VITRO defines a set of annotation properties that ontologies should contain, if they are to be read into VITRO to extend the existing knowledge graph.
+In order to be properly imported into VITRO, filegraphs (i.e. ontologies designed to extend VITROs knowledge graph) need to use specific axioms. Some of these are defined in the VITRO ontology.
 
 ### Ontology specifications
 
