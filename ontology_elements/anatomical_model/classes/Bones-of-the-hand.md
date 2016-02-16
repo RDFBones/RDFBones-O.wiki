@@ -31,7 +31,7 @@ $List properties that have the element as their range.$
 
 The hand consists of 27 bones and is located at the end of an arm. 
 
-Use [[obo | OBO]]:FMA_24159 ('Skeleton of hand') for all bones that are known to be part of the femur, but for which laterality could not be identified exactly. Use [[obo | OBO]]:FMA_24168 ('Skeleton of left hand') and [[obo | OBO]]:FMA_24167 ('Skeleton of right hand') for bones of known laterality.
+Use [[obo | OBO]]:FMA_24159 ('Skeleton of hand') for all bones that are known to be part of the bones of the hand, but for which laterality could not be identified exactly. Use [[obo | OBO]]:FMA_24168 ('Skeleton of left hand') and [[obo | OBO]]:FMA_24167 ('Skeleton of right hand') for bones of known laterality.
 
 ### Synonyms
 
