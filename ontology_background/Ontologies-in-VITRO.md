@@ -1,6 +1,6 @@
 In order to be properly imported into VITRO, filegraphs (i.e. ontologies designed to extend VITROs knowledge graph) need to use specific axioms. Some of these are defined in the VITRO ontology.
 
-### Ontology specifications
+## Ontology specifications
 
 The information specified in these axioms will be displayed by VITRO in the list of loaded ontologies that can be accessed through *Site Admin > Ontology list*.
 
@@ -20,43 +20,11 @@ The list will only display a prefix using this VITRO axiom. Other axioms (e.g. o
 Example:  
 `<vitro:ontologyPrefixAnnot rdf:datatype="&rdfs;Literal">rdfbones</vitro:ontologyPrefixAnnot>`
 
-### Object property specifications
+## Property specifications
 
-#### Axioms defining how the property can be used
+### Annotations for both object and data properties
 
-**rdfs:domain**  
-**rdfs:range**  
-These standard rdf declarations are, of course, also essential to VITRO.  
-Examples:  
-`<rdfs:domain rdf:resource="&obo;BFO_0000040"/>`  
-`<rdfs:range rdf:resource="&obo;BFO_0000040"/>`
-
-**vitro:selectFromExistingAnnot**  
-This boolean value defines whether VITRO will offer a selection of existing instances from the property's range or not.  
-Example:  
-`<vitro:selectFromExistingAnnot rdf:datatype="&xsd;boolean">true</vitro:selectFromExistingAnnot>`
-
-**vitro:offerCreateNewOptionAnnot**  
-This boolean value defines whether VITRO will offer the option to create a new instance of a class from the property's range or not.  
-Example:  
-`<vitro:offerCreateNewOptionAnnot rdf:datatype="&xsd;boolean">true</vitro:offerCreateNewOptionAnnot>`
-
-**vitro:prohibitedFromUpdateBelowRoleLevelAnnot**  
-The value must be a level defined in VITRO's access rights management. Lower levels will not be allowed to make changes to property instances through the GUI.  
-Example:  
-`<vitro:prohibitedFromUpdateBelowRoleLevelAnnot rdf:resource="http://vitro.mannlib.cornell.edu/ns/vitro/role#public"/>`
-
-#### Axioms defining property display in the GUI
-
-**rdfs:label**  
-The label will be displayed in the VITRO GUI. So it should not be in camelCase or any other form that is undesirable for that purpose.  
-Example:  
-`<rdfs:label xml:lang="en-us">is physical representation of</rdfs:label>`
-
-**vitro:publicDescriptionAnnot**  
-The text will appear as a tooltip while the cursor hovers over the object properties label in the VITRO GUI. So it should be targeted at end users, be short and pointedly explain when to use the property.  
-Example:  
-`<vitro:publicDescriptionAnnot rdf:datatype="&xsd;string">An object that this artefact is made to resemble.</vitro:publicDescriptionAnnot>`
+#### Axioms addressing ontology editors
 
 **obo:IAO_0000112** ('example of usage')  
 The text is only displayed to logged-in administrators in the  . So it should be targeted at persons writing new ontologies or ontology extensions.
@@ -68,7 +36,76 @@ The value is only displayed to logged-in administrators in the . So it should be
 Example:  
 `<vitro:descriptionAnnot rdf:datatype="&xsd;string">An artefact that has been specifically manufactured in order to resemble a specific material object is a physical representation of this particular object.</vitro:descriptionAnnot>`
 
+#### Axioms configuring display on profile pages
+
+**vitro:inPropertyGroupAnnot**  
+References a previously defined property group. On VITRO profile pages, properties are grouped into tabs. A property's group affiliation configures in which tab it will be displayed. The VIVO property groups are defined in the file /VIVO/rdf/applicationMetadata/firsttime/propertygroups.rdf.  
+Example:  
+`<vitro:inPropertyGroupAnnot rdf:resource="http://vivoweb.org/ontology#vitroPropertyGroupresearch"/>`
+
+**rdfs:label**  
+The label will be displayed in the VITRO GUI. So it should not be in camelCase or any other form that is undesirable for that purpose.  
+Example:  
+`<rdfs:label xml:lang="en-us">is physical representation of</rdfs:label>`
+
+**vitro:publicDescriptionAnnot**  
+The text will appear as a tooltip while the cursor hovers over the object properties label in the VITRO GUI. So it should be targeted at end users, be short and pointedly explain when to use the property.  
+Example:  
+`<vitro:publicDescriptionAnnot rdf:datatype="&xsd;string">An object that this artefact is made to resemble.</vitro:publicDescriptionAnnot>`
+
 **vitro:hiddenFromDisplayBelowRoleLevelAnnot**  
 The value must be a level defined in VITRO's access rights management. Lower levels will not have the property displayed in the GUI.  
 Example:  
 `<vitro:hiddenFromDisplayBelowRoleLevelAnnot rdf:resource="http://vitro.mannlib.cornell.edu/ns/vitro/role#public"/>`
+
+**vitro:displayRankAnnot**  
+An integer value that configures the 'Display tier' as it is called in VITRO's 'Property editing form'. The properties listed within a tab on a profile page are sorted according to this value.  
+Example:  
+`<vitro:displayRankAnnot rdf:datatype="&xsd;int">11</vitro:displayRankAnnot>`
+
+**vitro:displayLimitAnnot**  
+An integer value that configures how many individuals addressed by this object property will be displayed directly on a profile page. Users will have to click a 'more...' link to display all individuals.  
+Example:  
+`<vitro:displayLimitAnnot rdf:datatype="&xsd;int">33</vitro:displayLimitAnnot>`
+
+#### Axioms configuring entry forms
+
+Entry forms appear after clicking on the '+' button displayed with each property.
+
+**vitro:customEntryFormAnnot**  
+A string value, defining the path of a Java file within the VITRO directory /vitro/webapp/src/. Directories are separated by periods. The specified file configures the entry form that can be called with the '+' button displayed with the property. In addition to selecting (object properties only) and/or creating individuals to be referenced, there might be input fields for properties relating to newly created individuals.  
+Example:  
+`<vitro:customEntryFormAnnot rdf:datatype="&xsd;string">edu.cornell.mannlib.vitro.webapp.edit.n3editing.configuration.generators.DateTimeIntervalFormGenerator</vitro:customEntryFormAnnot>`
+
+### Axioms configuring access rights
+
+**vitro:prohibitedFromUpdateBelowRoleLevelAnnot**  
+The value must be a level defined in VITRO's access rights management. Lower levels will not be allowed to make changes to property instances through the GUI.  
+Example:  
+`<vitro:prohibitedFromUpdateBelowRoleLevelAnnot rdf:resource="http://vitro.mannlib.cornell.edu/ns/vitro/role#public"/>`
+
+### Annotations exclusively for object properties
+
+#### Axioms configuring display on profile pages
+
+**vitro:individualSortDirectionAnnot** 
+The annotation property can only render the string 'desc' and configures the 'Sort order' mentioned in VITRO's 'Property Editing Form. If it is set, displayed individuals referenced by the object property value will be listed alphabetically according to their 'rdfs:label' statements in descending order. Not setting the property will result in ascending sort order.  
+Example:  
+`<vitro:individualSortDirectionAnnot rdf:datatype="&xsd;string">desc</vitro:individualSortDirectionAnnot>`
+
+**vitro:collateBySubclassAnnot**  
+A boolean value, configuring whether individuals referenced by the object property should be grouped according to their class affiliation or rendered in one list.  
+Example:  
+`<vitro:collateBySubclassAnnot rdf:datatype="&xsd;boolean">true</vitro:collateBySubclassAnnot>`
+
+#### Axioms configuring entry forms
+
+**vitro:selectFromExistingAnnot**  
+This boolean value defines whether VITRO will offer a selection of existing instances from the property's range or not.  
+Example:  
+`<vitro:selectFromExistingAnnot rdf:datatype="&xsd;boolean">true</vitro:selectFromExistingAnnot>`
+
+**vitro:offerCreateNewOptionAnnot**  
+This boolean value defines whether VITRO will offer the option to create a new instance of a class from the property's range or not.  
+Example:  
+`<vitro:offerCreateNewOptionAnnot rdf:datatype="&xsd;boolean">true</vitro:offerCreateNewOptionAnnot>`
