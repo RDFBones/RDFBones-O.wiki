@@ -27,12 +27,12 @@ Example:
 #### Axioms addressing ontology editors
 
 **obo:IAO_0000112** ('example of usage')  
-The text is only displayed to logged-in administrators in the  . So it should be targeted at persons writing new ontologies or ontology extensions.
+The text is only displayed to logged-in administrators in the  'Property control panel'. So it should be targeted at persons writing new ontologies or ontology extensions.
 Example:  
 `<obo:IAO_0000112 rdf:datatype="&xsd;string">A plaster cast from a Homo erectus mandible is a physical representation of the mandible itself.</obo:IAO_0000112>`
 
 **vitro:descriptionAnnot**  
-The value is only displayed to logged-in administrators in the . So it should be targeted at persons writing new ontologies or ontology extensions. If necessary, it can be rather long.  
+The value is only displayed to logged-in administrators in the 'Property control panel'. So it should be targeted at persons writing new ontologies or ontology extensions. If necessary, it can be rather long.  
 Example:  
 `<vitro:descriptionAnnot rdf:datatype="&xsd;string">An artefact that has been specifically manufactured in order to resemble a specific material object is a physical representation of this particular object.</vitro:descriptionAnnot>`
 
@@ -49,7 +49,7 @@ Example:
 `<rdfs:label xml:lang="en-us">is physical representation of</rdfs:label>`
 
 **vitro:publicDescriptionAnnot**  
-The text will appear as a tooltip while the cursor hovers over the object properties label in the VITRO GUI. So it should be targeted at end users, be short and pointedly explain when to use the property.  
+The text will appear as a tooltip while the cursor hovers over the object properties label in the VITRO GUI. So it should be targeted at end users, be short and pointedly explain when to use the property. Object properties and their inverse properties share the same public description."  
 Example:  
 `<vitro:publicDescriptionAnnot rdf:datatype="&xsd;string">An object that this artefact is made to resemble.</vitro:publicDescriptionAnnot>`
 
@@ -109,3 +109,36 @@ Example:
 This boolean value defines whether VITRO will offer the option to create a new instance of a class from the property's range or not.  
 Example:  
 `<vitro:offerCreateNewOptionAnnot rdf:datatype="&xsd;boolean">true</vitro:offerCreateNewOptionAnnot>`
+
+## Class specifications
+
+#### Axioms addressing ontology editors
+
+**obo:IAO_0000112** ('example of usage')  
+The text is only displayed to logged-in administrators in the  'Class control panel'. So it should be targeted at persons writing new ontologies or ontology extensions.
+
+**vitro:descriptionAnnot**  
+The value is only displayed to logged-in administrators in the 'Class control panel'. So it should be targeted at persons writing new ontologies or ontology extensions. If necessary, it can be rather long.  
+
+#### Axioms configuring display on profile pages
+
+**rdfs:label**  
+The value is displayed on the profile page, right next to the individual's title.  
+Example:  
+`<rdfs:label xml:lang="en-us">Test Class</rdfs:label>`
+
+**vitro:displayRankAnnot**  
+An integer value that configures the 'Display rank' as it is called in VITRO's 'Class editing form'. Individuals are sorted according to the display rank in lists that are collated by class, i.e. 'vitro:collateBySubclassAnnot' is set to 'true' for the referencing object property.  
+`<vitro:displayRankAnnot rdf:datatype="&xsd;int">11</vitro:displayRankAnnot>`
+
+#### Axioms configuring entry forms
+
+#### Axioms of uncertain use
+
+**vitro:displayLimitAnnot**  
+The annotation seems to be set automatically to the default value '-1'. It cannot be set from the VITRO GUI but would have to be edited with an external editor.  
+Example:  
+`<vitro:displayLimitAnnot rdf:datatype="&xsd;int">-1</vitro:displayLimitAnnot>`
+
+**vitro:customEntryFormAnnot**  
+There is a filed for setting custom entry forms in VITRO's 'Class editing form' from which this annotation can be set for classes. However, there does not seem to be a VIVO class for which this has actually been done. Also, it is not clear what effect this would have, as custom entry forms are commonly defined for the properties for which a reference is to be established.
