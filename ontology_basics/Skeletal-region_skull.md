@@ -38,12 +38,19 @@ All subject classes are subclasses of obo:FMA_54964 ('Subdivision of skull')
 
 ## Bone organs forming subdivisions of the skull
 
-All subject classes and obo:FMA_9613 ('Parietal bone') are subclasses of obo:FMA_5018 ('Bone organ').
+All subject classes which are not listed above are subclasses of obo:FMA_5018 ('Bone organ').
 
 | subject classes | predicates | object classes|
 | --- | --- | --- |
 | obo:FMA_52788 ('Right parietal bone')<br>obo:FMA_52789 ('Left parietal bone')<br>obo:FMA_52734 ('Frontal bone')<br>obo:FMA_52735 ('Occipital bone') | obo:systemic_part_of<br>obo:regional_part_of | obo:FMA_53672 ('Neurocranium') |
 | obo:FMA_52788 ('Right parietal bone')<br>obo:FMA_52789 ('Left parietal bone') | rdfs:subClassOf | obo:FMA_9613 ('Parietal bone') |
+| obo:FMA_52738 ('Right temporal bone')<br>obo:FMA_52739 ('Left temporal bone')<br>obo:FMA_52788 ('Right lacrimal bone')<br>obo:FMA_52789 ('Left lacrimal bone')<br>obo:FMA_53649 ('Right Maxilla')<br>obo:FMA_53650 ('Left Maxilla')<br>obo:FMA_53647 ('Right nasal bone')<br>obo:FMA_53648 ('Left nasal bone')<br>obo:FMA_53655 ('Right palatine bone')<br>obo:FMA_53656 ('Left palatine bone')<br>obo:FMA_52892 ('Right zygomatic bone')<br>obo:FMA_52893 ('Left zygomatic bone')<br>obo:FMA_52734 ('Hyoid bone')<br>obo:FMA_52748 ('Mandible')<br>obo:FMA_52736 ('Sphenoid bone')<br>obo:FMA_9710 ('Vomer')<br>obo:FMA_52734 ('Ethmoid bone') | obo:systemic_part_of<br>obo:regional_part_of | obo:FMA_53672 ('Viscerocranium') |
+| obo:FMA_52738 ('Right temporal bone')<br>obo:FMA_52739 ('Left temporal bone') | rdfs:subClassOf | obo:FMA_52737 ('Temporal bone') |
+| obo:FMA_52788 ('Right lacrimal bone')<br>obo:FMA_52789 ('Left lacrimal bone') | rdfs:subClassOf | obo:FMA_52741 ('Lacrimal bone') |
+| obo:FMA_53649 ('Right Maxilla')<br>obo:FMA_53650 ('Left Maxilla') | rdfs:subClassOf | obo:FMA_9711 ('Maxilla') |
+| obo:FMA_53647 ('Right nasal bone')<br>obo:FMA_53648 ('Left nasal bone') | rdfs:subClassOf | obo:FMA_52745 ('Nasal bone') |
+| obo:FMA_53655 ('Right palatine bone')<br>obo:FMA_53656 ('Left palatine bone') | rdfs:subClassOf | obo:FMA_52746 ('Palatine bone') |
+| obo:FMA_52892 ('Right zygomatic bone')<br>obo:FMA_52893 ('Left zygomatic bone') | rdfs:subClassOf | obo:FMA_52747 ('Zygomatic bone') |
 
 ## Bony parts of bone organs
 
