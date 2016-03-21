@@ -36,6 +36,8 @@ All subject classes are subclasses of obo:FMA_54964 ('Subdivision of skull')
 | obo:FMA_53672 ('Neurocranium')<br>obo:FMA_53672 ('Viscerocranium') | obo:systemic_part_of<br>obo:regional_part_of | obo:FMA_46565 ('Skull') |
 | obo:FMA_52800 ('Calvaria')<br>obo:FMA_52801 ('Basicranium') | obo:systemic_part_of<br>obo:regional_part_of | obo:FMA_53672 ('Neurocranium') |
 
+![Networkgraph of subdivisions of the skull](../ontology_basics/images/RDFBones-O_AnatomySkull.png)
+
 ## Bone organs forming subdivisions of the skull
 
 All subject classes which are not listed above are subclasses of obo:FMA_5018 ('Bone organ').
@@ -91,3 +93,13 @@ Note: there are no bony parts defined for the temporal bones. Most likely, this 
 | obo:FMA_259767 ('Bony part of sphenoid bone') | obo:constitutional_part_of | obo:FMA_52736 ('Sphenoid bone') |
 | obo:FMA_259733 ('Bony part of vomer') | obo:constitutional_part_of | obo:FMA_9710 ('Vomer') |
 | obo:FMA_259765 ('Bony part of ethmoid bone') | obo:constitutional_part_of | obo:FMA_52734 ('Ethmoid bone') |
+
+***
+
+The following network graph shows ontological relations between bone organs of the neurocranium and their bony parts:
+
+![Networkgraph of the neurocranium](../ontology_basics/images/RDFBones-O_AnatomyNeurocranium.png)
+
+The following network graph shows ontological relations between bone organs of the viscerocranium and their bony parts:
+
+![Networkgraph of the viscerocranium](../ontology_basics/images/RDFBones-O_AnatomyViscerocranium.png)
