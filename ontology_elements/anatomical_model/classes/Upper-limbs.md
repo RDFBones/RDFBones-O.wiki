@@ -31,7 +31,7 @@ $List properties that have the element as their range.$
 
 The upper limb is the region from the shoulder region to the hand. 
 
-Use [[obo | OBO]]:FMA_24142 ('Skeleton of free upper limb') for all bones that are known to be part of the femur, but for which laterality could not be identified exactly. Use [[obo | OBO]]:FMA_24166 ('Skeleton of left free upper limb') and [[obo | OBO]]:FMA_24165 ('Skeleton of right free upper limb') for bones of known laterality.
+Use [[obo | OBO]]:FMA_24142 ('Skeleton of free upper limb') for all bones that are known to be part of the upper limbs, but for which laterality could not be identified exactly. Use [[obo | OBO]]:FMA_24166 ('Skeleton of left free upper limb') and [[obo | OBO]]:FMA_24165 ('Skeleton of right free upper limb') for bones of known laterality.
 
 
 ### Synonyms

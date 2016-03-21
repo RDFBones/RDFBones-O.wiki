@@ -1,6 +1,6 @@
 ## Lower limbs
 
-[[obo | OBO]]:FMA_7184
+[[obo | OBO]]:FMA_24144
 
 [[galen | GALEN]]:Lower limb
 
@@ -29,7 +29,9 @@ $List properties that have the element as their range.$
 
 ## Usage note
 
-The lower limb is the region from the pelvic girdles to the foot. Use this class for all bones that are known to be part of the lower limb, but which could not be identified exactly. 
+The lower limb is the region from the pelvic girdles to the foot. 
+
+Use [[obo | OBO]]:FMA_24144 ('Skeleton of free lower limb') for all bones that are known to be part of the lower limbs, but for which laterality could not be identified exactly. Use [[obo | OBO]]:FMA_24175 ('Skeleton of left free lower limb') and [[obo | OBO]]:FMA_24174 ('Skeleton of right free lower limb') for bones of known laterality.
 
 ### Synonyms
 

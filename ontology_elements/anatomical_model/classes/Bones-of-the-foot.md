@@ -1,6 +1,6 @@
 ## Bones of the foot
 
-[[obo | OBO]]:FMA_9664
+[[obo | OBO]]:FMA_24222
 
 [[galen | GALEN]]:Foot
 
@@ -29,7 +29,9 @@ $List properties that have the element as their range.$
 
 ## Usage note
 
-The foot consists of 26 bones and is located at the end of the leg. Use this class for all bones that are known to be part of the foot, but which could not be identified exactly. 
+The foot consists of 26 bones and is located at the end of the leg. 
+
+Use [[obo | OBO]]:FMA_24222 ('Skeleton of hand') for all bones that are known to be part of the bones of the hand, but for which laterality could not be identified exactly. Use [[obo | OBO]]:FMA_24225 ('Skeleton of left foot') and [[obo | OBO]]:FMA_24224 ('Skeleton of right foot') for bones of known laterality.
 
 ### Synonyms
 
