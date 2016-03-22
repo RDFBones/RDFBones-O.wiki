@@ -40,7 +40,7 @@ All subject classes are subclasses of obo:FMA_54964 ('Subdivision of skull')
 
 ## Bone organs forming subdivisions of the skull
 
-All subject classes which are not listed above are subclasses of obo:FMA_5018 ('Bone organ').
+All classes which are not listed above are subclasses of obo:FMA_5018 ('Bone organ').
 
 | subject classes | predicates | object classes|
 | --- | --- | --- |
