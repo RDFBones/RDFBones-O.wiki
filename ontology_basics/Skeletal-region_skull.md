@@ -1,29 +1,47 @@
 # Elements of the skull region
 
-* [[Skull | Skull]]
-  * [[Cranial bones | Cranial-bones]]
-    * [[Frontal bone | Frontal-bone]]
-      * [[Frontal suture | Frontal-suture]]
-      * [[Frontal (metopic) suture | Frontal-metopic-suture]]
-    * [[Parietal bone | Parietal-bone]]
-    * [[Temporal bone | Temporal-bone]]
-    * [[Occipital Bone | Occipital-bone]]
-      * [[Pars squama | Pars-squama]]
-        * [[Pars interparietalis | Pars-interparietalis]]
-        * [[Pars supra-occipitalis | Pars-supra-occipitalis]]
-      * [[Pars lateralis | Pars-lateralis]]
-      * [[Pars basilaris | Pars-basilaris]]
-    * [[Sphenoid Bone | Sphenoid-bone]]
-    * [[Zygomatic Bone | Zygomatic-bone]]
-  * [[Facial bones | Facial-bones]]
-    * [[Nasal Bone | Nasal-bone]]
-    * [[Maxilla | Maxilla]]
-    * [[Mandible | Mandible]]
-  * [[Sutura mendosa | Sutura mendosa]]
-  * [[Anterior fontanelle | Anterior fontanelle]]
-  * [[Sphenoid fontanelle | Sphenoid fontanelle]]
-  * [[Mastoid fontanelle | Mastoid fontanelle]]
-  * [[Sagittal fontanelle | Sagittal fontanelle]]
+## Partonomy
+The following list reflects the partonomy of skull bones as expressed by the FMA through the property obo-fma:part_of and its subproperties. Note that with sided bones, the superclasses (which do not denote body side) are not associated with the skull regions that the sided classes are assigned to.
+
+* Skull
+   * Neurocranium
+      * Frontal bone
+      * Occipital bone
+      * Left parietal bone
+      * Right parietal bone
+   * Viscerocranium
+      * Ethmoid
+      * Hyoid bone
+      * Left inferior nasal concha
+      * Right inferior nasal concha
+      * Left lacrimal bone
+      * Right lacrimal bone
+      * Mandible
+      * Left maxilla
+      * Right maxilla
+      * Left nasal bone
+      * Right nasal bone
+      * Left palatine bone
+      * Right palatine bone
+      * Sphenoid bone
+      * Left temporal bone
+      * Right temporal bone
+      * Vomer
+      * Left zygomatic bone
+      * Right zygomatic bone
+
+* Parietal part of head
+   * Parietal bone
+
+* Cheek
+   * Zygomatic bone
+
+* Inferior nasal concha
+* Lacrimal bone
+* Maxilla
+* Nasal bone
+* Palatine bone
+* Temporal bone
 
 # Ontological relationships
 
