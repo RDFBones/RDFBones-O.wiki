@@ -1,3 +1,7 @@
+# Elements of the shoulder girdles
+
+## Partonomy
+
 * Skeleton of left pectoral girdle
   * Left clavicle
   * Left scapula
