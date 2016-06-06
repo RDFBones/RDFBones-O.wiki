@@ -6,7 +6,7 @@
   * Right clavicle
   * Right scapula
 
-* _[[Clavicle | Clavicle]]_
-* _[[Scapula | Scapula]]_
+  * _[[Clavicle | Clavicle]]_
+  * _[[Scapula | Scapula]]_
 
 
