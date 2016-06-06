@@ -1,5 +1,7 @@
 # Elements of the skeleton of the upper limbs
 
+Class 'Skeleton of upper limb'.
+
 ## Partonomy
 
 * [[Left humerus | Humerus]]
