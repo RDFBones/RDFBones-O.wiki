@@ -1,3 +1,7 @@
+# Elements of the thorax
+
+# Partonomy
+
 * **[[Rib cage | Thoracic-bones]]**
   * **[[Sternum | Sternum]]**
     * [[Manubrium | Manubrium sterni]]
