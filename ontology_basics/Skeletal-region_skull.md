@@ -30,6 +30,8 @@ The following list reflects the partonomy of skull bones as expressed by the FMA
       * Left zygomatic bone
       * Right zygomatic bone
 
+***
+
 * _Parietal bone_
 * _Zygomatic bone_
 * _Inferior nasal concha_
