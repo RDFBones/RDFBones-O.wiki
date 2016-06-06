@@ -1,7 +1,6 @@
 # Elements of the skull region
 
 ## Partonomy
-The following list reflects the partonomy of skull bones as expressed by the FMA through the property obo-fma:part_of and its subproperties. Note that with sided bones, the superclasses (which do not denote body side) are not associated with the skull regions that the sided classes are assigned to.
 
 * **Skull**
    * **Neurocranium**
