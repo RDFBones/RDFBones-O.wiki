@@ -1,5 +1,7 @@
 # Elements of the shoulder girdles
 
+Class 'Skeleton of pectoral girdle'.
+
 ## Partonomy
 
 * **Skeleton of left pectoral girdle**
