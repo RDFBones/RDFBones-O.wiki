@@ -1,9 +1,5 @@
 * **[[Vertebral column | Vertebral-column]]**
 
-  * _Vertebra_
-
-  * _[[Cervical vertebra | Cervical-vertebrae]]_
-
   * **Cervical vertebral column**
     * [[Atlas | Atlas]]
     * [[Axis | Axis]]
@@ -12,8 +8,6 @@
     * [[Fifth cervical vertebra | Cervical-vertebra-C5]]
     * [[Sixth cervical vertebra | Cervical-vertebra-C6]]
     * [[Seventh cervical vertebra | Cervical-vertebra-C7]]
-
-  * _[[Thoracic vertebra | Thoracic-vertebrae]]_
 
   * **Thoracic vertebral column**
     * [[First thoracic vertebra | Thoracic-vertebra-T1]]
@@ -29,16 +23,12 @@
     * [[Eleventh thoracic vertebra | Thoracic-vertebra-T11]]
     * [[Twelfth thoracic vertebra | Thoracic-vertebra-T12]]
 
-  * _[[Lumbar vertebra | Lumbar-vertebrae]]_
-
   * **Lumbar vertebral column**
     * [[First lumbar vertebra | Lumbar-vertebra-L1]]
     * [[Second lumbar vertebra | Lumbar-vertebra-L2]]
     * [[Third lumbar vertebra | Lumbar-vertebra-L3]]
     * [[Fourth lumbar vertebra | Lumbar-vertebra-L4]]
     * [[Fifth lumbar vertebra | Lumbar-vertebra-L5]]
-
-  * _[[Sacral vertebra | Sacral-vertebrae]]_
 
   * **Sacrum**
     * [[First sacral vertebra | Sacral-vertebra-S1]]
@@ -47,12 +37,20 @@
     * [[Fourth sacral vertebra | Sacral-vertebra-S4]]
     * [[Fifth sacral vertebra | Sacral-vertebra-S5]]
 
-  * _[[Coccygeal vertebra | Coccygeal-vertebrae]]_
-
   * **Coxxyx**
     * [[First coccygeal vertebra | Coccygeal-vertebra-Co1]]
     * [[Second coccygeal vertebra | Coccygeal-vertebra-Co2]]
     * [[Third coccygeal vertebra | Coccygeal-vertebra-Co3]]
     * [[Fourth coccygeal vertebra | Coccygeal-vertebra-Co4]]
+
+  ***
+
+  * _Vertebra_
+
+    * _[[Cervical vertebra | Cervical-vertebrae]]_
+    * _[[Thoracic vertebra | Thoracic-vertebrae]]_
+    * _[[Lumbar vertebra | Lumbar-vertebrae]]_
+    * _[[Sacral vertebra | Sacral-vertebrae]]_
+    * _[[Coccygeal vertebra | Coccygeal-vertebrae]]_
 
 **NOTE:** Sacrum and Coxxyx are both part of the vertebral column and the [[bony pelvis | Skeletal-region_pelvic-girdle]].
