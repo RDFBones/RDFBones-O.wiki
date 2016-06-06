@@ -1,5 +1,7 @@
 # Elements of the pelvic girdle
 
+Class 'Bony pelvis'.
+
 # Partonomy
 
 * **Bony pelvis**
