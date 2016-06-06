@@ -2,11 +2,11 @@
 
 ## Partonomy
 
-* Skeleton of left pectoral girdle
+* **Skeleton of left pectoral girdle**
   * Left clavicle
   * Left scapula
 
-* Skeleton of right pectoral girdle
+* **Skeleton of right pectoral girdle**
   * Right clavicle
   * Right scapula
 
