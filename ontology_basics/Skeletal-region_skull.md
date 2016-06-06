@@ -3,13 +3,13 @@
 ## Partonomy
 The following list reflects the partonomy of skull bones as expressed by the FMA through the property obo-fma:part_of and its subproperties. Note that with sided bones, the superclasses (which do not denote body side) are not associated with the skull regions that the sided classes are assigned to.
 
-* Skull
-   * Neurocranium
+* **Skull**
+   * **Neurocranium**
       * Frontal bone
       * Occipital bone
       * Left parietal bone
       * Right parietal bone
-   * Viscerocranium
+   * **Viscerocranium**
       * Ethmoid
       * Hyoid bone
       * Left inferior nasal concha
@@ -30,11 +30,9 @@ The following list reflects the partonomy of skull bones as expressed by the FMA
       * Left zygomatic bone
       * Right zygomatic bone
 
-* Parietal part of head
-   * Parietal bone
+* Parietal bone
 
-* Cheek
-   * Zygomatic bone
+* Zygomatic bone
 
 
 * Inferior nasal concha
