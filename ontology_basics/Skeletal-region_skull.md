@@ -30,17 +30,14 @@ The following list reflects the partonomy of skull bones as expressed by the FMA
       * Left zygomatic bone
       * Right zygomatic bone
 
-* Parietal bone
-
-* Zygomatic bone
-
-
-* Inferior nasal concha
-* Lacrimal bone
-* Maxilla
-* Nasal bone
-* Palatine bone
-* Temporal bone
+* _Parietal bone_
+* _Zygomatic bone_
+* _Inferior nasal concha_
+* _Lacrimal bone_
+* _Maxilla_
+* _Nasal bone_
+* _Palatine bone_
+* _Temporal bone_
 
 # Ontological relationships
 
