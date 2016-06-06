@@ -1,5 +1,7 @@
 # Elements of the vertebral column
 
+Class 'Vertebral column'.
+
 ## Partonomy
 
 * **[[Vertebral column | Vertebral-column]]**
