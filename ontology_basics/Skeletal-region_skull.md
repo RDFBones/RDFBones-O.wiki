@@ -1,5 +1,7 @@
 # Elements of the skull region
 
+Class 'Skull'.
+
 ## Partonomy
 
 * **Skull**
