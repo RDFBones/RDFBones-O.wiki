@@ -1,42 +1,56 @@
-* [[Vertebral column | Vertebral-column]]
-  * [[Cervical vertebrae | Cervical-vertebrae]]
+* **[[Vertebral column | Vertebral-column]]**
+
+  * _Vertebra_
+
+  * _[[Cervical vertebra | Cervical-vertebrae]]_
+
+  * **Cervical vertebral column**
     * [[Atlas | Atlas]]
     * [[Axis | Axis]]
-    * [[Cervical vertebra (C3) | Cervical-vertebra-C3]]
-    * [[Cervical vertebra (C4) | Cervical-vertebra-C4]]
-    * [[Cervical vertebra (C5) | Cervical-vertebra-C5]]
-    * [[Cervical vertebra (C6) | Cervical-vertebra-C6]]
-    * [[Cervical vertebra (C7) | Cervical-vertebra-C7]]
-  * [[Thoracic vertebrae | Thoracic-vertebrae]]
-    * [[Thoracic vertebra (T1) | Thoracic-vertebra-T1]]
-    * [[Thoracic vertebra (T2) | Thoracic-vertebra-T2]]
-    * [[Thoracic vertebra (T3) | Thoracic-vertebra-T3]]
-    * [[Thoracic vertebra (T4) | Thoracic-vertebra-T4]]
-    * [[Thoracic vertebra (T5) | Thoracic-vertebra-T5]]
-    * [[Thoracic vertebra (T6) | Thoracic-vertebra-T6]]
-    * [[Thoracic vertebra (T7) | Thoracic-vertebra-T7]]
-    * [[Thoracic vertebra (T8) | Thoracic-vertebra-T8]]
-    * [[Thoracic vertebra (T9) | Thoracic-vertebra-T9]]
-    * [[Thoracic vertebra (T10) | Thoracic-vertebra-T10]]
-    * [[Thoracic vertebra (T11) | Thoracic-vertebra-T11]]
-    * [[Thoracic vertebra (T12) | Thoracic-vertebra-T12]]
-  * [[Lumbar vertebrae | Lumbar-vertebrae]]
-    * [[Lumbar vertebra (L1) | Lumbar-vertebra-L1]]
-    * [[Lumbar vertebra (L2) | Lumbar-vertebra-L2]]
-    * [[Lumbar vertebra (L3) | Lumbar-vertebra-L3]]
-    * [[Lumbar vertebra (L4) | Lumbar-vertebra-L4]]
-    * [[Lumbar vertebra (L5) | Lumbar-vertebra-L5]]
-  * [[Sacral vertebrae | Sacral-vertebrae]]
-    * [[Sacral vertebra (S1) | Sacral-vertebra-S1]]
-    * [[Sacral vertebra (S2) | Sacral-vertebra-S2]]
-    * [[Sacral vertebra (S3) | Sacral-vertebra-S3]]
-    * [[Sacral vertebra (S4) | Sacral-vertebra-S4]]
-    * [[Sacral vertebra (S5) | Sacral-vertebra-S5]]
-  * [[Coccygeal vertebrae | Coccygeal-vertebrae]]
-    * [[Coccygeal vertebra (Co1) | Coccygeal-vertebra-Co1]]
-    * [[Coccygeal vertebra (Co2) | Coccygeal-vertebra-Co2]]
-    * [[Coccygeal vertebra (Co3) | Coccygeal-vertebra-Co3]]
-    * [[Coccygeal vertebra (Co4) | Coccygeal-vertebra-Co4]]
+    * [[Third cervical vertebra | Cervical-vertebra-C3]]
+    * [[Fourth cervical vertebra | Cervical-vertebra-C4]]
+    * [[Fifth cervical vertebra | Cervical-vertebra-C5]]
+    * [[Sixth cervical vertebra | Cervical-vertebra-C6]]
+    * [[Seventh cervical vertebra | Cervical-vertebra-C7]]
 
+  * _[[Thoracic vertebra | Thoracic-vertebrae]]_
 
+  * **Thoracic vertebral column**
+    * [[First thoracic vertebra | Thoracic-vertebra-T1]]
+    * [[Second thoracic vertebra | Thoracic-vertebra-T2]]
+    * [[Third thoracic vertebra | Thoracic-vertebra-T3]]
+    * [[Fourth thoracic vertebra | Thoracic-vertebra-T4]]
+    * [[Fifth thoracic vertebra | Thoracic-vertebra-T5]]
+    * [[Sixth thoracic vertebra | Thoracic-vertebra-T6]]
+    * [[Seventh thoracic vertebra | Thoracic-vertebra-T7]]
+    * [[Eighth thoracic vertebra | Thoracic-vertebra-T8]]
+    * [[Ninth thoracic vertebra | Thoracic-vertebra-T9]]
+    * [[Tenth thoracic vertebra | Thoracic-vertebra-T10]]
+    * [[Eleventh thoracic vertebra | Thoracic-vertebra-T11]]
+    * [[Twelfth thoracic vertebra | Thoracic-vertebra-T12]]
 
+  * _[[Lumbar vertebra | Lumbar-vertebrae]]_
+
+  * **Lumbar vertebral column**
+    * [[First lumbar vertebra | Lumbar-vertebra-L1]]
+    * [[Second lumbar vertebra | Lumbar-vertebra-L2]]
+    * [[Third lumbar vertebra | Lumbar-vertebra-L3]]
+    * [[Fourth lumbar vertebra | Lumbar-vertebra-L4]]
+    * [[Fifth lumbar vertebra | Lumbar-vertebra-L5]]
+
+  * _[[Sacral vertebra | Sacral-vertebrae]]_
+
+  * **Sacrum**
+    * [[First sacral vertebra | Sacral-vertebra-S1]]
+    * [[Second sacral vertebra | Sacral-vertebra-S2]]
+    * [[Third sacral vertebra | Sacral-vertebra-S3]]
+    * [[Fourth sacral vertebra | Sacral-vertebra-S4]]
+    * [[Fifth sacral vertebra | Sacral-vertebra-S5]]
+
+  * _[[Coccygeal vertebra | Coccygeal-vertebrae]]_
+
+  * **Coxxyx**
+    * [[First coccygeal vertebra | Coccygeal-vertebra-Co1]]
+    * [[Second coccygeal vertebra | Coccygeal-vertebra-Co2]]
+    * [[Third coccygeal vertebra | Coccygeal-vertebra-Co3]]
+    * [[Fourth coccygeal vertebra | Coccygeal-vertebra-Co4]]
