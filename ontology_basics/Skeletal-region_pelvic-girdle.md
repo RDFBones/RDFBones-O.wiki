@@ -1,8 +1,13 @@
-* [[Pelvic girdle | Pelvic-girdle]]
-  * [[Hip bone | Hip-bone]]
-    * [[Ilium | Ilium]]
-    * [[Ischium | Ischium]]
-    * [[Pubis | Pubis]]
+* **Bony pelvis**
+  * **Sacrum**
+  * **Coxxyx**
+  * **Left side of bony pelvis**
+    * Left hip bone
+  * **Right side of bony pelvis**
+    * Right hip bone
+
+* **Bony pelvic girdle**
+  * _[[Hip bone | Hip-bone]]_
 
 
 
