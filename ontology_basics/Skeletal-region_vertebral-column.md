@@ -54,3 +54,5 @@
     * [[Second coccygeal vertebra | Coccygeal-vertebra-Co2]]
     * [[Third coccygeal vertebra | Coccygeal-vertebra-Co3]]
     * [[Fourth coccygeal vertebra | Coccygeal-vertebra-Co4]]
+
+**NOTE:** Sacrum and Coxxyx are both part of the vertebral column and the [[bony pelvis | Skeletal-region_pelvic-girdle]].
