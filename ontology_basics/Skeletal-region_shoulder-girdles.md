@@ -1,11 +1,12 @@
-* __Skeleton of pectoral girdle__
-  * [[Clavicle | Clavicle]]
-  * [[Scapula | Scapula]]
-    * __Skeleton of left pectoral girdle__
-      * Left clavicle
-      * Left scapula
-    * __Skeleton of right pectoral girdle__
-      * Right clavicle
-      * Right scapula
+* Skeleton of left pectoral girdle
+  * Left clavicle
+  * Left scapula
+
+* Skeleton of right pectoral girdle
+  * Right clavicle
+  * Right scapula
+
+* _[[Clavicle | Clavicle]]_
+* _[[Scapula | Scapula]]_
 
 
