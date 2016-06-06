@@ -1,35 +1,20 @@
-* _[[Femur | Femur]]_
-
 * [[Left femur | Femur]]
-
 * [[Right femur | Femur]]
-
-***
-
-* _[[Patella | Patella]]_
 * [[Left patella | Patella]]
 * [[Right patella | Patella]]
-
-* _[[Tibia | Tibia]]_
 * [[Left tibia | Tibia]]
 * [[Right tibia | Tibia]]
-
-* _[[Fibula | Fibula]]_
 * [[Left fibula | Fibula]]
 * [[Right fibula | Fibula]]
 
 ***
 
-* _[[Tarsal bone | Tarsus]]_
-    
-* _[[Calcaneus | Calcaneus]]_
-* _[[Cuboid | Cuboid]]_
-* _Cuneiform bone_
-* _[[Lateral cuneiform | Lateral-cuneiform]]_
-* _[[Intermediate cuneiform | Intermediate-cuneiform]]_
-* _[[Medial cuneiform | Medial-cuneiform]]_
-* _[[Navicular | Navicular]]_
-* _[[Talus | Talus]]_
+* _[[Femur | Femur]]_
+* _[[Patella | Patella]]_
+* _[[Tibia | Tibia]]_
+* _[[Fibula | Fibula]]_
+
+***
 
 * **Set of left tarsal bones**
   * [[Left calcaneus | Calcaneus]]
@@ -51,14 +36,17 @@
 
 ***
 
-* _[[Metatarsal bone | Metatarsal-bones]]_
+* _[[Tarsal bone | Tarsus]]_    
+* _[[Calcaneus | Calcaneus]]_
+* _[[Cuboid | Cuboid]]_
+* _Cuneiform bone_
+* _[[Lateral cuneiform | Lateral-cuneiform]]_
+* _[[Intermediate cuneiform | Intermediate-cuneiform]]_
+* _[[Medial cuneiform | Medial-cuneiform]]_
+* _[[Navicular | Navicular]]_
+* _[[Talus | Talus]]_
 
-* **_Set of metatarsal bones_**
-  * _[[First metatarsal bone | Metatarsal-bone-I]]_
-  * _[[Second metatarsal bone | Metatarsal-bone-II]]_
-  * _[[Third metatarsal bone | Metatarsal-bone-III]]_
-  * _[[Fourth metatarsal bone | Metatarsal-bone-IV]]_
-  * _[[Fifth metatarsal bone | Metatarsal-bone-V]]_
+***
 
 * **Set of left metatarsal bones**
   * [[Left first metatarsal bone | Metatarsal-bone-I]]
@@ -76,33 +64,15 @@
 
 ***
 
-* _Phalanx of toe_
+* _[[Metatarsal bone | Metatarsal-bones]]_
 
-* _[[Proximal phalanx of toe | Proximal-phalanx-foot]]_
-* _[[Middle phalanx of toe | Middle-phalanx-foot]]_
-* _[[Distal phalanx of toe | Distal-phalanx-foot]]_
+  * _[[First metatarsal bone | Metatarsal-bone-I]]_
+  * _[[Second metatarsal bone | Metatarsal-bone-II]]_
+  * _[[Third metatarsal bone | Metatarsal-bone-III]]_
+  * _[[Fourth metatarsal bone | Metatarsal-bone-IV]]_
+  * _[[Fifth metatarsal bone | Metatarsal-bone-V]]_
 
-* _Phalanx of big toe_
-* _Phalanx of second toe_
-* _Phalanx of third toe_
-* _Phalanx of fourth toe_
-* _Phalanx of little toe_
-
-* **_Set of phalanges of foot_**
-  * _[[Proximal phalanx of big toe | Proximal-phalanx-I-foot]]_
-  * _[[Proximal phalanx of second toe | Proximal-phalanx-II-foot]]_
-  * _[[Proximal phalanx of third toe | Proximal-phalanx-III-foot]]_
-  * _[[Proximal phalanx of fourth toe | Proximal-phalanx-IV-foot]]_
-  * _[[Proximal phalanx of little toe | Proximal-phalanx-V-foot]]_
-  * _[[Middle phalanx of second toe | Middle-phalanx-II-foot]]_
-  * _[[Middle phalanx of third toe | Middle-phalanx-III-foot]]_
-  * _[[Middle phalanx of fourth toe | Middle-phalanx-IV-foot]]_
-  * _[[Middle phalanx of little toe | Middle-phalanx-V-foot]]_
-  * _[[Distal phalanx of big toe | Distal-phalanx-I-foot]]_
-  * _[[Distal phalanx of second toe | Distal-phalanx-II-foot]]_
-  * _[[Distal phalanx of third toe | Distal-phalanx-III-foot]]_
-  * _[[Distal phalanx of fourth toe | Distal-phalanx-IV-foot]]_
-  * _[[Distal phalanx of little toe | Distal-phalanx-V-foot]]_
+***
 
 * **Set of phalanges of left foot**
   * [[Proximal phalanx of left big toe | Proximal-phalanx-I-foot]]
@@ -135,3 +105,29 @@
   * [[Distal phalanx of right third toe | Distal-phalanx-III-foot]]
   * [[Distal phalanx of right fourth toe | Distal-phalanx-IV-foot]]
   * [[Distal phalanx of right little toe | Distal-phalanx-V-foot]]
+
+***
+
+* _Phalanx of toe_
+* _[[Proximal phalanx of toe | Proximal-phalanx-foot]]_
+* _[[Middle phalanx of toe | Middle-phalanx-foot]]_
+* _[[Distal phalanx of toe | Distal-phalanx-foot]]_
+* _Phalanx of big toe_
+* _Phalanx of second toe_
+* _Phalanx of third toe_
+* _Phalanx of fourth toe_
+* _Phalanx of little toe_
+  * _[[Proximal phalanx of big toe | Proximal-phalanx-I-foot]]_
+  * _[[Proximal phalanx of second toe | Proximal-phalanx-II-foot]]_
+  * _[[Proximal phalanx of third toe | Proximal-phalanx-III-foot]]_
+  * _[[Proximal phalanx of fourth toe | Proximal-phalanx-IV-foot]]_
+  * _[[Proximal phalanx of little toe | Proximal-phalanx-V-foot]]_
+  * _[[Middle phalanx of second toe | Middle-phalanx-II-foot]]_
+  * _[[Middle phalanx of third toe | Middle-phalanx-III-foot]]_
+  * _[[Middle phalanx of fourth toe | Middle-phalanx-IV-foot]]_
+  * _[[Middle phalanx of little toe | Middle-phalanx-V-foot]]_
+  * _[[Distal phalanx of big toe | Distal-phalanx-I-foot]]_
+  * _[[Distal phalanx of second toe | Distal-phalanx-II-foot]]_
+  * _[[Distal phalanx of third toe | Distal-phalanx-III-foot]]_
+  * _[[Distal phalanx of fourth toe | Distal-phalanx-IV-foot]]_
+  * _[[Distal phalanx of little toe | Distal-phalanx-V-foot]]_
