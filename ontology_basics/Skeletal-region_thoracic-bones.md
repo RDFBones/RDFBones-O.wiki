@@ -1,5 +1,7 @@
 # Elements of the thorax
 
+Class 'Skeletal system of thorax'.
+
 # Partonomy
 
 * **[[Rib cage | Thoracic-bones]]**
