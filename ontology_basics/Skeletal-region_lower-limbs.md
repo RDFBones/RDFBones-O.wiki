@@ -1,5 +1,7 @@
 # Elements of the skeleton of the lower limbs
 
+Class 'Skeleton of lower limb'.
+
 # Partonomy
 
 * [[Left femur | Femur]]
