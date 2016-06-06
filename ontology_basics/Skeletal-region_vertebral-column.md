@@ -1,3 +1,7 @@
+# Elements of the vertebral column
+
+## Partonomy
+
 * **[[Vertebral column | Vertebral-column]]**
 
   * **Cervical vertebral column**
