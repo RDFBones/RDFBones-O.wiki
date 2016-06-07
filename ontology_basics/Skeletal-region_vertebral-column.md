@@ -43,7 +43,7 @@ Class 'Vertebral column'.
     * [[Fourth sacral vertebra | Sacral-vertebra-S4]]
     * [[Fifth sacral vertebra | Sacral-vertebra-S5]]
 
-  * **Coxxyx**
+  * **Coccyx**
     * [[First coccygeal vertebra | Coccygeal-vertebra-Co1]]
     * [[Second coccygeal vertebra | Coccygeal-vertebra-Co2]]
     * [[Third coccygeal vertebra | Coccygeal-vertebra-Co3]]
