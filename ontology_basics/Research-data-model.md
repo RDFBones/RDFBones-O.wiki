@@ -34,6 +34,8 @@ The following sections provide specific information on how to model certain kind
 
 [[Identification and Reference Systems | CRIDs]]
 
+[[Investigations | Investigations]]
+
 [[Describing organisational structures | Organisational-structures]]
 
 [[Describing organisation, funding and personnel related to research | Research-Projects]]
