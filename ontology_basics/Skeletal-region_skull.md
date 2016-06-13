@@ -6,41 +6,41 @@ Class 'Skull'.
 
 * **Skull**
    * **Neurocranium**
-      * Frontal bone (Bony part of frontal bone)
-      * Occipital bone (Bony part of occipital bone)
-      * Left parietal bone (Bony part of left parietal bone)
-      * Right parietal bone (Bony part of right parietal bone)
+      * Frontal bone
+      * Occipital bone
+      * Left parietal bone
+      * Right parietal bone
    * **Viscerocranium**
-      * Ethmoid (Bony part of ethmoid)
-      * Hyoid bone (Bony part of hyoid bone)
-      * Left inferior nasal concha (Bony part of left inferior nasal concha)
-      * Right inferior nasal concha (Bony part of right inferior nasal concha)
-      * Left lacrimal bone (Bony part of left lacrimal bone)
-      * Right lacrimal bone (Bony part of right lacrimal bone)
-      * Mandible (Bony part of mandible)
-      * Left maxilla (Bony part of left maxilla)
-      * Right maxilla (Bony part of right maxilla)
-      * Left nasal bone (Bony part of left nasal bone)
-      * Right nasal bone (Bony part of right nasal bone)
-      * Left palatine bone (Bony part of left palatine bone)
-      * Right palatine bone (Bony part of right palatine bone)
-      * Sphenoid bone (Bony part of sphenoid bone)
-      * Left temporal bone (Bony part of left temporal bone)
-      * Right temporal bone (Bony part of right temporal bone)
-      * Vomer (Bony part of vomer)
-      * Left zygomatic bone (Bony part of left zygomatic bone)
-      * Right zygomatic bone (Bony part of right zygomatic bone)
+      * Ethmoid
+      * Hyoid bone
+      * Left inferior nasal concha
+      * Right inferior nasal concha
+      * Left lacrimal bone
+      * Right lacrimal bone
+      * Mandible
+      * Left maxilla
+      * Right maxilla
+      * Left nasal bone
+      * Right nasal bone
+      * Left palatine bone
+      * Right palatine bone
+      * Sphenoid bone
+      * Left temporal bone
+      * Right temporal bone
+      * Vomer
+      * Left zygomatic bone
+      * Right zygomatic bone
 
 ***
 
-* _Parietal bone_ _(Bony part of parietal bone)_
-* _Zygomatic bone_ _(Bony part of zygomatic bone)_
-* _Inferior nasal concha_ _(Bony part of inferior nasal concha)_
-* _Lacrimal bone_ _(Bony part of lacrimal bone)_
-* _Maxilla_ _(Bony part of maxilla)_
-* _Nasal bone_ _(Bony part of nasal bone)_
-* _Palatine bone_ _(Bony part of palatine bone)_
-* _Temporal bone_ _(Bony part of temporal bone)_
+* _Parietal bone_
+* _Zygomatic bone_
+* _Inferior nasal concha_
+* _Lacrimal bone_
+* _Maxilla_
+* _Nasal bone_
+* _Palatine bone_
+* _Temporal bone_
 
 # Ontological relationships
 
