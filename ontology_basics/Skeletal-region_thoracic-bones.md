@@ -5,10 +5,7 @@ Class 'Skeletal system of thorax'.
 # Partonomy
 
 * **[[Rib cage | Thoracic-bones]]**
-  * **[[Sternum | Sternum]]**
-    * [[Manubrium | Manubrium sterni]]
-    * [[Body of sternum | Body of sternum]]
-    * [[Xiphoid process | Xiphoid process]]
+  * [[Sternum | Sternum]]
   * [[Left first rib | True-rib-1]]
   * [[Right first rib | True-rib-1]]
   * [[Left second rib | True-rib-2]]
