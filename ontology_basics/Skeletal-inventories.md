@@ -9,7 +9,7 @@ An initial step in any osteological study is the creation of skeletal inventorie
 
 [[/ontology_basics/images/RDFBones-O_SkeletalInventory.png]]
 
-**Figure**: General structure of skeletal inventories.
+**Figure**: General structure of skeletal inventories (cf. [[key to symbols in network graphs | Network graph legend]]).
 
 Skeletal inventories (:SkeletalInventory) are instances of the class obo:IAO\_0000100 ('data set') and contain data of two types: about completeness (:CompletenessDatum) and about taphonomic preservation (:TaphonomicStateDatum). Both are subclasses of obo:OBI_0000305 ('Measurement datum') and can be realised both as categorical or as scalar measurement data (cf. [[How data are represented in OBI | Data-in-OBI]]).
 
@@ -37,7 +37,7 @@ Analogous to the concept of primary registries (cf. [[Identification and referen
 
 [[/ontology_basics/images/RDFBones-O_PrimarySkeletalInventory.png]]
 
-**Figure**: General structure of primary skeletal inventories.
+**Figure**: General structure of primary skeletal inventories (cf. [[key to symbols in network graphs | Network graph legend]]).
 
 Primary skeletal inventories (:PrimarySkeletalInventory) are referenced by a centrally registered identifier (obo:IAO_0000577 'Centrally registered identifier') that denotes a registry (obo:IAO_0000579 'centrally registered identifier registry') which acts as primary registry (:PrimaryRegistry) for a collection (cf. [[Identification and referencing systems | CRIDs]]). They are composed of categorical data items (:Completeness2State) that can have either of the two categorical labels 'complete' and 'partly present' (cf. [[How data are represented in OBI | Data-in-OBI]]). All data refer to subclasses of either :EntireBoneOrgan or :EntireBonyPartOfBoneOrgan or their subclasses, implying the values for :bonePortion and :bonyPartOfBonePortion, respectively, to be 1.0.
 
