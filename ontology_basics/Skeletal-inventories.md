@@ -19,7 +19,11 @@ Ontology extensions can define new types of skeletal inventories by defining add
 
 ### Fresh vs. Dry Bone
 
-If a skeletal inventory is compiled, it is important to consider the qualities of the material to be catalogued. The [[Foundational Model of Anatomy | FMA]] distinguishes between various [[skeletal elements | Skeletal elements in the FMA]]. With fresh bones, these include perishable materials like bone marrow. Such might be the subject of forensic investigations, anatomical preparations and other use cases involving bone from recently died carcasses. With material from historical and archaeological contexts, only the bony part of bone organs (consisting of cortical, compact and spongy bone) is preserved.
+If a skeletal inventory is compiled, it is important to consider the qualities of the material to be catalogued. The [[Foundational Model of Anatomy | FMA]] distinguishes between various [[bone components | Skeletal elements in the FMA]]. With fresh bones, these include perishable materials like bone marrow. Such might be the subject of forensic investigations, anatomical preparations and other use cases involving bone from recently died carcasses. With material from historical and archaeological contexts, only the bony part of bone organs (consisting of cortical, compact and spongy bone) is preserved.
+
+Skeletal inventories for fresh bone are composed of measurement data that are about instances of class :BoneSegment or of one of its subclasses. These are constitutional parts of instances of class obo:FMA_5018 ('Bone organ') or one of its subclasses. These instances represent complete bones, including all substances of a bone organ in a living body. The measurement data in skeletal inventories for dry bone, on the other hand, are about instances of class :SegmentOfBonyPartOfBone or one of its subclasses. These are constitutional parts of instances of class obo:FMA_83129 ('Bony part of bone organ') or one of its subclasses, all representing just those parts of a bone organ that is made of bone tissue.
+
+Before compiling a skeletal inventory, users should verify that they use a subclass of class :SkeletalInventory that is appropriate for the material that is under investigation.
 
 ### Skeletal inventories as parts of CRIDs
 
@@ -31,7 +35,7 @@ Analogous to the concept of primary registries (cf. [[Identification and referen
 
 [[/ontology_basics/images/RDFBones-O_PrimarySkeletalInventory.png]]
 
-Primary skeletal inventories (:PrimarySkeletalInventory) are referenced by a centrally registered identifier (obo:IAO_0000577 'Centrally registered identifier') that denotes a registry (obo:IAO_0000579 'centrally registered identifier registry') which acts as primary registry (:PrimaryRegistry) for a collection (cf. [[Identification and referencing systems | CRIDs]]). They are composed of categorical data items (:Completeness2State) that can have either of the two categorical labels 'complete' and 'partly present' (cf. [[How data are represented in OBI | Data-in-OBI]]). All data refers to subclasses of :EntireBone, implying a :bonePortion of 1.0.
+Primary skeletal inventories (:PrimarySkeletalInventory) are referenced by a centrally registered identifier (obo:IAO_0000577 'Centrally registered identifier') that denotes a registry (obo:IAO_0000579 'centrally registered identifier registry') which acts as primary registry (:PrimaryRegistry) for a collection (cf. [[Identification and referencing systems | CRIDs]]). They are composed of categorical data items (:Completeness2State) that can have either of the two categorical labels 'complete' and 'partly present' (cf. [[How data are represented in OBI | Data-in-OBI]]). All data refer to subclasses of either :EntireBoneOrgan or :EntireBonyPartOfBoneOrgan or their subclasses, implying the values for :bonePortion and :bonyPartOfBonePortion, respectively, to be 1.0.
 
 #### Worked Example
 
