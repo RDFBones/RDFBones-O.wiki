@@ -9,6 +9,8 @@ An initial step in any osteological study is the creation of skeletal inventorie
 
 [[/ontology_basics/images/RDFBones-O_SkeletalInventory.png]]
 
+**Figure**: General structure of skeletal inventories.
+
 Skeletal inventories (:SkeletalInventory) are instances of the class obo:IAO\_0000100 ('data set') and contain data of two types: about completeness (:CompletenessDatum) and about taphonomic preservation (:TaphonomicStateDatum). Both are subclasses of obo:OBI_0000305 ('Measurement datum') and can be realised both as categorical or as scalar measurement data (cf. [[How data are represented in OBI | Data-in-OBI]]).
 
 Depending on the type of research that is to be carried out, it might be necessary to record completeness and taphonomic damage for parts of bones or for specific bone features that bear a certain diagnostic value. To implement this, data items about material completeness and preservation refer not to bones as such (obo:FMA_5018 'Bone organ') but to instances of the class :SegmentOfSkeletalElement or one of its subclasses. These are declared as constitutional elements of some skeletal element through the property fma:regional_part_of. For each Subclass of :SegmentOfSkeletalElement, there is a particular specification of how much of the bone it represents. By combining this information with the information from the instance of :CompletenessDatum, it can be calculated how much of a bone is preserved. Accordingly, instances of :TaphonomicStateDatum can also be aggregated on bone level.
@@ -34,6 +36,8 @@ In most cases, skeletal inventories are organised according to some reference sy
 Analogous to the concept of primary registries (cf. [[Identification and referencing systems | CRIDs]]), there is a special type of skeletal inventory: primary skeletal inventories. Their purpose is to create data instances for the skeletal elements in a collection which then can be referenced in various studies. To make sure that all primary data is directly compatible, primary skeletal inventories record material on bone level, i.e. no bone segments can be addressed. It is necessary to discern if a bone is present in its entirety or just in parts. With incomplete bones, there is a danger of registering various fragments of the same bone as separate bone instances. This is particularly relevant for commingled bone assemblages. Primary skeletal inventories do not record information on material preservation.
 
 [[/ontology_basics/images/RDFBones-O_PrimarySkeletalInventory.png]]
+
+**Figure**: General structure of primary skeletal inventories.
 
 Primary skeletal inventories (:PrimarySkeletalInventory) are referenced by a centrally registered identifier (obo:IAO_0000577 'Centrally registered identifier') that denotes a registry (obo:IAO_0000579 'centrally registered identifier registry') which acts as primary registry (:PrimaryRegistry) for a collection (cf. [[Identification and referencing systems | CRIDs]]). They are composed of categorical data items (:Completeness2State) that can have either of the two categorical labels 'complete' and 'partly present' (cf. [[How data are represented in OBI | Data-in-OBI]]). All data refer to subclasses of either :EntireBoneOrgan or :EntireBonyPartOfBoneOrgan or their subclasses, implying the values for :bonePortion and :bonyPartOfBonePortion, respectively, to be 1.0.
 
