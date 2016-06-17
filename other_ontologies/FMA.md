@@ -4,7 +4,8 @@
 
 We use a subset of the FMA that was translated into the OWL and is provided through the OBO Foundry:
 
-[FMA subset at the OBO Foundry](http://obofoundry.org/cgi-bin/detail.cgi?id=fma_lite)
+[FMA subset at the OBO Foundry](http://obofoundry.org/ontology/fma.html)
+
 
 ## Namespace
 
