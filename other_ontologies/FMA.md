@@ -1,6 +1,6 @@
 ## Foundational Model of Anatomy
 
-[Official FMA website](http://sig.biostr.washington.edu/projects/fm/index.html)
+[Official FMA website](http://si.washington.edu/projects/fma)
 
 We use a subset of the FMA that was translated into the OWL and is provided through the OBO Foundry:
 
