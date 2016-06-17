@@ -27,11 +27,9 @@ Note that the OBO subset uses different naming conventions for classes and prope
 
 ### Online Browser
 
-[Foundational Model Explorer (FME)](http://fme.biostr.washington.edu/FME/index.html)
-
 [FMA at the Ontology Lookup Service](http://www.ebi.ac.uk/ontology-lookup/browse.do?ontName=FMA)
 
-These browsers are based on the original data base version of the FMA, not on the OWL translation provided by the OBO Foundry (cf. above).
+This browser is based on the original data base version of the FMA, not on the OWL translation provided by the OBO Foundry (cf. above).
 
 ### Online documentation
 
