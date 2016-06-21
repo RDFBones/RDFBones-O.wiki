@@ -8,7 +8,8 @@ The basis for modelling investigations in the RDFBones ontology is the [[Ontolog
 
 The [[OBI | OBI]] understands investigations as processes and the class representing investigations (obo:OBI_0000066 'Investigation') is a subclass of obo:OBI_0000011 ('Planned process'). This process is divided into four sub-processes, describing subsequent stages in conducting an investigation:
 
-[[/ontology_basics/images/RDFBones-O_Investigations_GeneralStructure.png]]
+[[/ontology_basics/images/RDFBones-O_Investigations_GeneralStructure.png]]  
+**Figure**: Top-level processes in the representation of investigations (cf. [[key to symbols in network graphs | Network graph legend]]).
 
 ## Planning
 This process describes preparations that have to be carried out before actual analyses on the material can begin. These include the definition of hypotheses, the compilation of a study design and the formulation of a plan how the study design can be appropriated to the material and circumstances of a specific investigation.
@@ -31,3 +32,7 @@ The classes obo:OBI_0000039 ('Planning') and obo:OBI_0000471 ('Study design exec
 Quite different from this purpose is the role that instances of the classes representing the other two principal sub-processes, obo:OBI_0000338 ('Drawing a conclusion based on data') and obo:IAO_0000572 ('Documenting'), play. Multiple conclusions can be drawn from a body of data. Consequently, class obo:OBI_0000338 ('Drawing a conclusion based on data') can have various subclasses, specifying their criteria. The [[OBI | OBI]] itself contains three such subclasses: obo:OBI_0001575 ('Assigning gene property based on phenotypic assessment'), obo:OBI_0001546 ('Comparative phenotypic assessment') and obo:OBI_0000343 ('Inductive reasoning'). Other and more specific subclasses can be defined to serve specific study designs. The instances of these classes combine a specific selection of data from study design execution with a specific conclusion, i.e. there must be one instance for each conclusion.
 
 Accordingly, obo:IAO_0000572 ('Documenting') combine a specific set of data and/or conclusions with one specific document. Each documentation process requires its own instance of obo:IAO_0000572 ('Documenting'). These processes can be classified by subclasses, the [[OBI | OBI]] providing the following: obo:OBI_0000227 ('Data encoding') and obo:OBI_0302914 ('Digital curation').
+
+# Implementing investigations through RDFBones extensions
+
+The [[core ontology | Core ontology]] itself does not contain any elements describing a specific type of investigation. They are exclusively implemented as [[ontology extensions | Ontology extensions]]. These extensions introduce a new subclass of obo:OBI_0000066 ('Investigation') and, most likely, of the classes obo:OBI_0000039 ('Planning') and obo:OBI_0000471 ('Study design execution'). Planning will involve a set of specifications applying to the specific type of investigation that is to be implemented, while study design execution will define and/or reference data items relating to specimen selection and analysis. Extensions are also likely to define a set of subclasses of obo:OBI_0000338 ('Drawing a conclusion based on data') to define a set of conclusions that are to be drawn from the collected data. In terms of obo:IAO_0000572 ('Documenting'), extensions might well do with the standard options provided by the core ontology and not necessarily define specific subclasses.

@@ -1,10 +1,11 @@
 ## Foundational Model of Anatomy
 
-[Official FMA website](http://sig.biostr.washington.edu/projects/fm/index.html)
+[Official FMA website](http://si.washington.edu/projects/fma)
 
 We use a subset of the FMA that was translated into the OWL and is provided through the OBO Foundry:
 
-[FMA subset at the OBO Foundry](http://obofoundry.org/cgi-bin/detail.cgi?id=fma_lite)
+[FMA subset at the OBO Foundry](http://obofoundry.org/ontology/fma.html)
+
 
 ## Namespace
 
@@ -26,7 +27,7 @@ Note that the OBO subset uses different naming conventions for classes and prope
 
 ### Online Browser
 
-[Foundational Model Explorer (FME)](http://fme.biostr.washington.edu/FME/index.html)
+[Foundational Model of Anatomy Browser](http://xiphoid.biostr.washington.edu/fma/index.html)
 
 [FMA at the Ontology Lookup Service](http://www.ebi.ac.uk/ontology-lookup/browse.do?ontName=FMA)
 
