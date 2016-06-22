@@ -35,6 +35,9 @@ Accordingly, instances of obo:IAO_0000572 ('Documenting') combine a specific set
 
 # Implementing investigations through RDFBones extensions
 
+[[/ontology_basics/images/RDFBones-O_Investigations_ExtensionsInstances.png]]  
+**Figure**: Definition of investigation types through software extensions and creation of instance data (cf. [[key to symbols in network graphs | Network graph legend]]).
+
 The [[core ontology | Core ontology]] itself does not contain any elements describing a specific type of investigation. They are exclusively implemented as [[ontology extensions | Ontology extensions]]. These extensions introduce a new subclass of obo:OBI_0000066 ('Investigation') and corresponding subclasses of the classes obo:OBI_0000039 ('Planning') and obo:OBI_0000471 ('Study design execution'). The specific subclasses for planning and study design execution are needed to link the newly defined type of investigation to a set of specifications relevant to its planning and to a set of data items relating to specimen selection and analysis.
 
 Extensions are also likely to introduce a whole set of subclasses of obo:OBI_0000338 ('Drawing a conclusion based on data') to define a number of conclusions that are to be drawn from the collected data. In terms of obo:IAO_0000572 ('Documenting'), extensions might well do with the standard options provided by the core ontology and not necessarily define specific subclasses, though this is possible.
