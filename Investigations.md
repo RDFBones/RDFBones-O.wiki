@@ -14,6 +14,8 @@ The [[OBI | OBI]] understands investigations as processes and the class represen
 ## Planning
 This process describes preparations that have to be carried out before actual analyses on the material can begin. These include the definition of hypotheses, the compilation of a study design and the formulation of a plan how the study design can be appropriated to the material and circumstances of a specific investigation.
 
+[[-> read more about investigation planning | Investigation planning]]
+
 ## Study design execution
 This process comprises all interactions with the material and the generation of research data. The material is assessed for its usability in a specific investigation and specimen are selected. Observations are made, described and coded, measurements are conducted. The resulting data may be transformed or synthesised according to predefined algorithms.
 
