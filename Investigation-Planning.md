@@ -16,4 +16,4 @@ In biological anthropology, it is not always common practice to formulate a hypo
 # Implementation in RDFBones extensions
 
 [[/ontology_basics/images/RDFBones-O_InvestigationPlanning_ExtensionsInstances.png]]  
-Figure: Definition of classes and instances in extensions and creation of instance data (cf. [[key to symbols in network graphs | Network graph legend]]).
+**Figure**: Definition of classes and instances in extensions and creation of instance data (cf. [[key to symbols in network graphs | Network graph legend]]).
