@@ -29,8 +29,6 @@ In biological anthropology, it is not always common practice to formulate a hypo
 
 Only hypotheses that can be tested by a specific investigation should be identified as input of this investigation. On the other hand, it is possible that several hypotheses might be tested in one investigation.
 
-# Appropriation of general structure to specific types of investigations
-
 [[/ontology_basics/images/RDFBones-O_TestableHypothesis.png]]
 
 # Implementation in RDFBones extensions
