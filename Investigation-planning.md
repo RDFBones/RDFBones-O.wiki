@@ -5,27 +5,58 @@
 [[/ontology_basics/images/RDFBones-O_InvestigationPlanning_GeneralStructure.png]]  
 **Figure**: General structure of investigation planning (cf. [[key to symbols in network graphs | Network graph legend]]).
 
-It has one or more hypotheses (class obo:OBI_0001908 'Testable hypothesis') as input and a study design specification (obo:OBI_0500000 'Study design') as output. The study design, in turn, is appropriated to a specific investigation by means of a study plan (obo:OBI_0000260 'Plan'). This plan is the basis for the execution of the investigation (obo:OBI_0000471 'Study design execution').
+Planning has one or more hypotheses (class obo:OBI_0001908 'Testable hypothesis') as input and a study design specification (obo:OBI_0500000 'Study design') as output. The study design, in turn, is appropriated to a specific investigation by means of a study plan (obo:OBI_0000260 'Plan'). This plan is the basis for the execution of the investigation (obo:OBI_0000471 'Study design execution').
+
+Though not formally a part of planning (in terms of the ontology), the investigation plan (class obo:OBI_0000260) is still part of preparations for a study. This structure shows that planning in the sense of class obo:OBI_0000066 is concerned with the abstract preparation of an investigation type (study design), while the plan represents the concrete preparation of a specific investigation.
+
+This structure is outlined by the [documentation of the OBI core](http://obi-ontology.org/page/Core). It concurs with, but is not directly reflected by axioms in the [[OBI | OBI]] itself. Here, class obo:OBI_0000260 ('Plan') is just a generic subclass of class obo:BFO_0000017 ('Realizable entity'), without any restrictions.  The class obo:OBI_0000471 ('Study design execution') has a restriction on property obo:BFO_0000055 ('realizes') with instances as range that are in the domain of obo:RO_0000059 ('concretizes') and where class obo:OBI_0500000 ('Study design') is in the range. This restriction can be satisfied by instances of class obo:OBI_0000260 ('Plan'), but the class is not explicitly named.
+
+Against the understanding conveyed by the documentation of the [[OBI | OBI]] core might stand the fact that class obo:OBI_0001636 ('Grant') has a restriction on property obo:BFO_0000050 ('part of') with class obo:OBI_0500000 ('Study design') as range. The definition of 'grant' in this context clarifies that it refers to a specific grant given by a specific institution for a specific purpose. This could be interpreted to make the related study design specific to a particular investigation. With this understanding, however, there would be no need for an additional plan (class obo:OBI_0000260). An alternative interpretation would see the grant specification referring to a specific grant that either funded the development of the research design itself or a series of investigations, all realising the design.
+
+In the context of RDFBones, we go with the understanding of the documentation of the [[OBI | OBI]] core, where a study design is a general specification, while a plan is understood to be specific to a particular investigation.
 
 ## Input: testable hypotheses
 
-In biological anthropology, it is not always common practice to formulate a hypothesis that is to be verified or falsified by an investigation. Also, in the rather narrow understanding of 'investigation' in the context of RDFBones (cf. [[investigations | Investigations]]), hypotheses might not always be testable or hypothesis testing might not be the intent of an investigation. For example, age estimation from skeletal remains is based on a number of hypotheses that are generally testable. However, carrying out an osteological age estimation does not test these hypotheses, but is solely carried out to obtain age estimation ranges for the skeletal individuals under investigation.
+The OBI defines class obo:OBI_0001908 ('Testable hypothesis') as follows:
 
-Only hypotheses that can be tested by a specific investigation should be identified as input of this investigation. On the other hand, it is possible that several hypotheses might be tested in one investigation.
+> An information content entity that expresses an assertion that is intended to be tested.
+
+This makes clear that all hypotheses that go into the planning process need to be tested by the investigation. If a research design is based on a number of hypotheses that are generally testable but the objective of the investigation is not to test them, these hypotheses cannot be specified as input to the class obo:OBI_0000066 ('Planning').
 
 ## Output: study design
 
-As specified in the [[OBI | OBI]], study designs are defined by a number of classes that are declared to be part of (obo:BFO_0000050) the design: obo:IAO_0000005 ('Objective specification'), obo:IAO_0000007 ('Action specification'), obo:OBI_0000272 ('Protocol'), obo:OBI_0000750 ('Study design independent variable'), obo:OBI_0000751 ('Study design dependent variable') and obo:OBI_0000785 ('Study design controlled variable').
+The study design contains all information on what a certain type of investigation comprises, the materials and instruments used therein and the actions that are to be performed while conducting it. These specifications are encoded in instances of specific classes. Study designs are related to a type of investigations, not to individual investigations (see discussion above).
 
-It should be possible to reuse instances of all these classes with multiple research designs. This should be taken in consideration when defining new instances. Specifications for objectives or actions should be formulated as specific and narrowly as possible. Several specifications of the same type might go into one research design, so there is no need to put all objectives or actions an investigation has or requires into one instance. 'Protocols' are defined in the [[OBI | OBI]] as follows:
+## Concretisation: plan
 
-> A plan specification which has sufficient level of detail and quantitative information to communicate it between investigation agents, so that different investigation agents will reliably be able to independently reproduce the process.
+As the study design relates to a type of investigation (see above), individual investigations require additional information on how the study design is to be applied to a specific body of material under the given conditions. This information is represented by an individual of class obo:OBI_0000260 ('Plan'). This class implies no restrictions and researchers can relate [[documents | Documents]] and other types of documentation to it, according to their own preferences.
 
-Protocols can cover a wide range of issues from the composition of laboratory chemicals to instructions how to carry out a series of related observations on a skeleton. As with specifications, protocols should be as concise and specific as possible and several protocols can go into one research design.
+# Appropriation of the general structure to specific types of investigations
 
-The declaration of variables is not just about defining the variables that are used in the investigation. This information is included in the documentation of data items used in study design execution. Most important is the information which are the independent and dependent variables in a specific research design and which variables are to be kept constant (controlled) during research design execution.
+In biological anthropology, it is not always common practice to formulate a hypothesis that is to be verified or falsified by an investigation. In many cases, this might be seen as negligence. On the other hand, in the rather narrow understanding of 'investigation' in the context of RDFBones (cf. [[investigations | Investigations]]), hypotheses might not always be testable or hypothesis testing might not be the intent of an investigation. For example, age estimation from skeletal remains is based on a number of hypotheses that are generally testable. However, carrying out an osteological age estimation does not test these hypotheses, but is solely carried out to obtain age estimation ranges for the skeletal individuals under investigation. It would be possible to formulate a null hypothesis (e.g. 'Age at death cannot be estimated from skeletal remains') which then could be falsified by an investigation or not. It is questionable if this would be helpful and it is not what the [[OBI | OBI]] construct of hypothesis input is intended for.
 
-# Appropriation of the general structure to specific investigations
+So with any new investigation type, it has to be decided if there is a hypothesis that is to be tested by the investigations of this type. If hypothesis testing is a component of the investigation type, a testable hypothesis must be specified by any means. Only if the formulation of a hypothesis does not help in clarifying its objectives (cf. the example above), it can be omitted. Only hypotheses that can be tested by a specific investigation should should be identified as input. On the other hand, it is possible that several hypotheses might be tested by one investigation type.
+
+[[/ontology_basics/images/RDFBones-O_TestableHypothesis.png]]  
+**Figure**: Relation of instances of class obo:OBI_0001908 ('Testable hypothesis') to subclasses of obo:BFO_0000001 ('Entity').
+
+Class obo:OBI_0001908 ('Testable hypothesis') has a restriction on the object property obo:IAO_0000136 ('is about') with class obo:BFO_0000001 ('Entity') as range. This is intended to specify elements that are relevant to a certain hypothesis. As hypotheses are formulated in general terms (e.g. referring to a certain type of skeletal element rather than to a specific skeletal element), instances of class obo:OBI_0001908 ('Testable hypothesis') will be about subclasses of class obo:BFO_0000001 ('Entity'), not about their instances. Similarly, the instances describing individual hypotheses need to be specified as classified input of all planning processes being part of a certain type of investigation, i.e. this specification also has to relate to a class.
+
+In RDF (OWL) such instance-class relations can be expressed with axioms similar to the following:
+
+```rdf
+    <owl:NamedIndividual rdf:about="http://untitled-ontology#Hypothesis1">
+        <rdf:type rdf:resource="http://purl.obolibrary.org/obo/OBI_0001908"/>
+        <rdf:type>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://purl.obolibrary.org/obo/IAO_0000136"/>
+                <owl:allValuesFrom rdf:resource="http://purl.obolibrary.org/obo/BFO_0000001"/>
+            </owl:Restriction>
+        </rdf:type>
+    </owl:NamedIndividual>
+```
+
+The main appropriation to a specific type of investigation is the specification of a study design. Class obo:OBI_0500000 ('Study design') has a number of subclasses, primarily to sort study designs by type. When formulating a new study design, heed should be taken to place the new instance in the correct subclass.
 
 # Implementation in RDFBones extensions
 
