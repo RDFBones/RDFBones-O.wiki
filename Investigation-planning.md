@@ -23,13 +23,40 @@ The OBI defines class obo:OBI_0001908 ('Testable hypothesis') as follows:
 
 This makes clear that all hypotheses that go into the planning process need to be tested by the investigation. If a research design is based on a number of hypotheses that are generally testable but the objective of the investigation is not to test them, these hypotheses cannot be specified as input to the class obo:OBI_0000066 ('Planning').
 
+## Output: study design
+
+The study design contains all information on what a certain type of investigation comprises, the materials and instruments used therein and the actions that are to be performed while conducting it. These specifications are encoded in instances of specific classes. Study designs are related to a type of investigations, not to individual investigations (see discussion above).
+
+## Concretisation: plan
+
+As the study design relates to a type of investigation (see above), individual investigations require additional information on how the study design is to be applied to a specific body of material under the given conditions. This information is represented by an individual of class obo:OBI_0000260 ('Plan'). This class implies no restrictions and researchers can relate [[documents | Documents]] and other types of documentation to it, according to their own preferences.
+
 # Appropriation of the general structure to specific types of investigations
 
-In biological anthropology, it is not always common practice to formulate a hypothesis that is to be verified or falsified by an investigation. Also, in the rather narrow understanding of 'investigation' in the context of RDFBones (cf. [[investigations | Investigations]]), hypotheses might not always be testable or hypothesis testing might not be the intent of an investigation. For example, age estimation from skeletal remains is based on a number of hypotheses that are generally testable. However, carrying out an osteological age estimation does not test these hypotheses, but is solely carried out to obtain age estimation ranges for the skeletal individuals under investigation.
+In biological anthropology, it is not always common practice to formulate a hypothesis that is to be verified or falsified by an investigation. In many cases, this might be seen as negligence. On the other hand, in the rather narrow understanding of 'investigation' in the context of RDFBones (cf. [[investigations | Investigations]]), hypotheses might not always be testable or hypothesis testing might not be the intent of an investigation. For example, age estimation from skeletal remains is based on a number of hypotheses that are generally testable. However, carrying out an osteological age estimation does not test these hypotheses, but is solely carried out to obtain age estimation ranges for the skeletal individuals under investigation. It would be possible to formulate a null hypothesis (e.g. 'Age at death cannot be estimated from skeletal remains') which then could be falsified by an investigation or not. It is questionable if this would be helpful and it is not what the [[OBI | OBI]] construct of hypothesis input is intended for.
 
-Only hypotheses that can be tested by a specific investigation should be identified as input of this investigation. On the other hand, it is possible that several hypotheses might be tested in one investigation.
+So with any new investigation type, it has to be decided if there is a hypothesis that is to be tested by the investigations of this type. If hypothesis testing is a component of the investigation type, a testable hypothesis must be specified by any means. Only if the formulation of a hypothesis does not help in clarifying its objectives (cf. the example above), it can be omitted. Only hypotheses that can be tested by a specific investigation should should be identified as input. On the other hand, it is possible that several hypotheses might be tested by one investigation type.
 
-[[/ontology_basics/images/RDFBones-O_TestableHypothesis.png]]
+[[/ontology_basics/images/RDFBones-O_TestableHypothesis.png]]  
+**Figure**: Relation of instances of class obo:OBI_0001908 ('Testable hypothesis') to subclasses of obo:BFO_0000001 ('Entity').
+
+Class obo:OBI_0001908 ('Testable hypothesis') has a restriction on the object property obo:IAO_0000136 ('is about') with class obo:BFO_0000001 ('Entity') as range. This is intended to specify elements that are relevant to a certain hypothesis. As hypotheses are formulated in general terms (e.g. referring to a certain type of skeletal element rather than to a specific skeletal element), instances of class obo:OBI_0001908 ('Testable hypothesis') will be about subclasses of class obo:BFO_0000001 ('Entity'), not about their instances. Similarly, the instances describing individual hypotheses need to be specified as classified input of all planning processes being part of a certain type of investigation, i.e. this specification also has to relate to a class.
+
+In RDF (OWL) such instance-class relations can be expressed with axioms similar to the following:
+
+```rdf
+    <owl:NamedIndividual rdf:about="http://untitled-ontology#Hypothesis1">
+        <rdf:type rdf:resource="http://purl.obolibrary.org/obo/OBI_0001908"/>
+        <rdf:type>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://purl.obolibrary.org/obo/IAO_0000136"/>
+                <owl:allValuesFrom rdf:resource="http://purl.obolibrary.org/obo/BFO_0000001"/>
+            </owl:Restriction>
+        </rdf:type>
+    </owl:NamedIndividual>
+```
+
+The main appropriation to a specific type of investigation is the specification of a study design. Class obo:OBI_0500000 ('Study design') has a number of subclasses, primarily to sort study designs by type. When formulating a new study design, heed should be taken to place the new instance in the correct subclass.
 
 # Implementation in RDFBones extensions
 
