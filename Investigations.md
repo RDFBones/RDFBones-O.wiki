@@ -2,7 +2,7 @@
 
 In the context of this ontology, investigations are understood to be research processes that are carried out to obtain a clearly defined output. Examples for investigations would be assessments of sex, age at death, stature, the presence or absence of specific pathological conditions, facial asymmetry or summarising parameters like prevalences of certain conditions, demographic profiles or measures of morphological variability.  Research endeavours without specific expectations in terms of output would be understood as 'research projects'. Investigations follow a specific research strategy and methodology that is to be described with entities from the ontology. The purpose of these specifications is to reuse them in several investigations on different bodies of material. These investigations produce research data that are stored according to structures laid out by means of ontology elements and form a coherent body of data that can be explored with database queries. All these specifications are provided as [[ontology extensions | Ontology extensions]] that are formulated from elements from the [[core ontology | Core ontology]] (cf. the page on the [[general structure of the ontology | General structure]]).
 
-The basis for modelling investigations in the RDFBones ontology is the [[Ontology for Biomedical Investigations (OBI) | OBI]]. We adopt their general concepts and appropriate them to work with skeletal material from research collections.
+The basis for modelling investigations in the RDFBones ontology is the [[Ontology for Biomedical Investigations (OBI) | OBI]]. We adopt their general concepts and accommodate them to work with skeletal material from research collections.
 
 # General structure of investigations
 
@@ -12,7 +12,7 @@ The [[OBI | OBI]] understands investigations as processes and the class represen
 **Figure**: Top-level processes in the representation of investigations (cf. [[key to symbols in network graphs | Network graph legend]]).
 
 ## Planning
-This process describes preparations that have to be carried out before actual analyses on the material can begin. These include the definition of hypotheses, the compilation of a study design and the formulation of a plan how the study design can be appropriated to the material and circumstances of a specific investigation.
+This process describes preparations that have to be carried out before actual analyses on the material can begin. These include the definition of hypotheses, the compilation of a study design and the formulation of a plan how the study design can be applied to the material and circumstances of a specific investigation.
 
 [[-> read more about investigation planning | Investigation planning]]
 
@@ -25,7 +25,7 @@ While the execution of the study design produces research data according to set 
 ## Documenting
 This process describes how parts of the investigation output (data and conclusions) go into various publications and other documents emanating from the investigation.
 
-# Appropriation of the general structure to specific investigations
+# Accommodation of the general structure to specific investigation types
 
 The sub-processes described above represent chronological stages in conducting investigations. A study is usually planned while drafting a funding application. Once funding is secured, analyses are carried out, conclusions are drawn from the data and the results are published. It is important to note that the classes representing these subsequent processes are used rather differently when creating a record of procedures connected with a specific investigation.
 
