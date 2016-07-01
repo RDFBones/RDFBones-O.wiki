@@ -56,7 +56,7 @@ In RDF (OWL) such instance-class relations can be expressed with axioms similar 
     </owl:NamedIndividual>
 ```
 
-The main appropriation to a specific type of investigation is the specification of a study design. Class obo:OBI_0500000 ('Study design') has a number of subclasses, primarily to sort study designs by type. When formulating a new study design, heed should be taken to place the new instance in the correct subclass.
+The main accommodation to a specific type of investigation is the specification of a study design. Class obo:OBI_0500000 ('Study design') has a number of subclasses, primarily to sort study designs by type. When formulating a new study design, heed should be taken to place the new instance in the correct subclass.
 
 # Implementation in RDFBones extensions
 
@@ -69,4 +69,4 @@ Each RDFBones extension implementing a new type of investigation has to define a
 
 Likewise, a restriction on the class representing investigation planning (ext:PlanningInvestigationType1 in the graph above) defines which testable hypotheses (if any) go into the planning process. This relation can also be established automatically.
 
-Finally, each investigation needs an instance of class obo:OBI_0000260 ('Plan') to appropriate the study design to a specific study. As this is the case for all investigations, regardless of their type, the required relations can also be automatically created.
+Finally, each investigation needs an instance of class obo:OBI_0000260 ('Plan') to apply the study design to a specific study. As this is the case for all investigations, regardless of their type, the required relations can also be automatically created.
