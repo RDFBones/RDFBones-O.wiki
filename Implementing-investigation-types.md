@@ -47,7 +47,7 @@ Decide if the investigation type to be implemented tests a hypothesis or not (cf
 
 ##### Relate hypotheses to relevant entities
 
-If you created new instances, decide for each of them which subclasses of class obo:BFO_0000001 ('Entity') represent concepts that are relevant to the hypothesis. You can either choose existing classes from the [[core ontology | Core ontology]] and from other [[extensions | Ontology extensions]] or create new ones. For each hypothesis, relate the instance representing the hypothesis (here: 'Hypothesis 1') to the relevant classes, using the object property obo:IAO_0000136 ('is about'). Here, 'Hypothesis 1' is about exactly one frontal bone:
+If you created [new instances](#testable-hypotheses), decide for each of them which subclasses of class obo:BFO_0000001 ('Entity') represent concepts that are relevant to the hypothesis. You can either choose existing classes from the [[core ontology | Core ontology]] and from other [[extensions | Ontology extensions]] or create new ones. For each instance representing a hypothesis (here: 'Hypothesis 1'), create restrictions on the object property obo:IAO_0000136 ('is about') with the relevant subclasses of obo:BFO_0000001 ('Entity') in the ranges (cf [[Investigation planning | Investigation planning#accommodation-of-the-general-structure-to-specific-types-of-investigations]]). Here, 'Hypothesis 1' is about exactly one frontal bone:
 
 ```rdf
     <rdf:Description rdf:about="http://w3id.org/rdfbones/extensions/InvestigationType1#Hypothesis_1">
