@@ -42,20 +42,6 @@ So with any new investigation type, it has to be decided if there is a hypothesi
 
 Class obo:OBI_0001908 ('Testable hypothesis') has a restriction on the object property obo:IAO_0000136 ('is about') with class obo:BFO_0000001 ('Entity') as range. This is intended to specify elements that are relevant to a certain hypothesis. As hypotheses are formulated in general terms (e.g. referring to a certain type of skeletal element rather than to a specific skeletal element), instances of class obo:OBI_0001908 ('Testable hypothesis') will be about subclasses of class obo:BFO_0000001 ('Entity'), not about their instances. Similarly, the instances describing individual hypotheses need to be specified as classified input of all planning processes being part of a certain type of investigation, i.e. this specification also has to relate to a class.
 
-In RDF (OWL) such instance-class relations can be expressed with axioms similar to the following:
-
-```rdf
-    <owl:NamedIndividual rdf:about="http://untitled-ontology#Hypothesis1">
-        <rdf:type rdf:resource="http://purl.obolibrary.org/obo/OBI_0001908"/>
-        <rdf:type>
-            <owl:Restriction>
-                <owl:onProperty rdf:resource="http://purl.obolibrary.org/obo/IAO_0000136"/>
-                <owl:allValuesFrom rdf:resource="http://purl.obolibrary.org/obo/BFO_0000001"/>
-            </owl:Restriction>
-        </rdf:type>
-    </owl:NamedIndividual>
-```
-
 The main accommodation to a specific type of investigation is the specification of a study design. Class obo:OBI_0500000 ('Study design') has a number of subclasses, primarily to sort study designs by type. When formulating a new study design, heed should be taken to place the new instance in the correct subclass.
 
 # Implementation in RDFBones extensions
