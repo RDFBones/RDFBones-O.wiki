@@ -5,7 +5,7 @@
 [[/ontology_basics/images/RDFBones-O_InvestigationPlanning_GeneralStructure.png]]  
 **Figure**: General structure of investigation planning (cf. [[key to symbols in network graphs | Network graph legend]]).
 
-Planning has one or more hypotheses (class obo:OBI_0001908 'Testable hypothesis') as input and a study design specification (obo:OBI_0500000 'Study design') as output. The study design, in turn, is appropriated to a specific investigation by means of a study plan (obo:OBI_0000260 'Plan'). This plan is the basis for the execution of the investigation (obo:OBI_0000471 'Study design execution').
+Planning has one or more hypotheses (class obo:OBI_0001908 'Testable hypothesis') as input and a study design specification (obo:OBI_0500000 'Study design') as output. The study design, in turn, is applied to a specific investigation by means of a study plan (obo:OBI_0000260 'Plan'). This plan is the basis for the execution of the investigation (obo:OBI_0000471 'Study design execution').
 
 Though not formally a part of planning (in terms of the ontology), the investigation plan is still part of preparations for a study. This structure shows that planning in the sense of class obo:OBI_0000066 is concerned with the abstract preparation of an investigation type (study design), while the plan represents the concrete preparation of a specific investigation.
 
@@ -31,7 +31,7 @@ The study design contains all information on what a certain type of investigatio
 
 As the study design relates to a type of investigation (see above), individual investigations require additional information on how the study design is to be applied to a specific body of material under given conditions. This information is represented by an individual of class obo:OBI_0000260 ('Plan'). This class implies no restrictions and researchers can relate [[documents | Documents]] and other types of documentation to it, according to their own preferences.
 
-# Appropriation of the general structure to specific types of investigations
+# Accommodation of the general structure to specific types of investigations
 
 In biological anthropology, it is not always common practice to formulate a hypothesis that is to be verified or falsified by an investigation. In many cases, this might be seen as negligence. On the other hand, in the rather narrow understanding of 'investigation' in the context of RDFBones (cf. [[investigations | Investigations]]), hypotheses might not always be testable or hypothesis testing might not be the intent of an investigation. For example, age estimation from skeletal remains is based on a number of hypotheses that are generally testable. However, carrying out an osteological age estimation does not test these hypotheses, but is solely carried out to obtain age estimation ranges for the skeletal individuals under investigation. It would be possible to formulate a null hypothesis (e.g. 'Age at death cannot be estimated from skeletal remains') which then could be falsified by an investigation or not. It is questionable if this would be helpful and it is not what the [[OBI | OBI]] construct of hypothesis input is intended for.
 
