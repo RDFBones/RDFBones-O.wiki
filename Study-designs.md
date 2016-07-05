@@ -1,10 +1,21 @@
+Study designs contain all specifications relating to a specific type of [[investigation | Investigations]]: which materials it is to be performed on, which analyses are to be performed and how, what data is produced and what they mean. The output of an investigation's [[planning process | Investigation planning]] is a study design and the fact that it puts all essential specifications in a package makes it the core component of any [[extension | Ontology extensions]] implementing a new investigation type (cf. [[Implementing investigation types | Implementing investigation types]]).
+
 # General structure
 
 As defined in the [[OBI | OBI]], a study design (class obo:OBI_0500000) is
 
 > A plan specification comprised of protocols (which may specify how and what kinds of data will be gathered) that are executed as part of an investigation and is realized during a study design execution.
 
-In fact, it is not just defined by a number of protocols, but also by instances of a number of other classes that are declared to be part of (obo:BFO_0000050) the design: obo:IAO_0000005 ('Objective specification'), obo:IAO_0000007 ('Action specification'), obo:OBI_0000272 ('Protocol'), obo:OBI_0000750 ('Study design independent variable'), obo:OBI_0000751 ('Study design dependent variable') and obo:OBI_0000785 ('Study design controlled variable').
+In fact, it is not just defined by a number of protocols (obo:OBI_0000272), but also by instances of other classes that are declared to be part of (obo:BFO_0000050) the design: obo:OBI_0001896 ('Investigation assay specification'), obo:OBI_0001892 ('Specification of data to be generated in an investigation'), obo:OBI_0000684 ('Specimen collection objective'), obo:OBI_0200166 ('Data transformation objective'), obo:OBI_0000750 ('Study design independent variable'), obo:OBI_0000751 ('Study design dependent variable') and obo:OBI_0000785 ('Study design controlled variable'). Most of these elements are related by some object property with elements that are relevant to the execution of the study design. In this way, the study design defines which elements will be available during that stage of investigation.
+
+obo:OBI_0001896 ('Investigation assay specification'), obo:OBI_0001892 ('Specification of data to be generated in an investigation') and obo:OBI_0500000 ('Study design') itself are subclasses of obo:IAO_0000104 ('Plan specification'). This implies that their instances can have instances of obo:IAO_0000007 ('Action specification') as their parts (obo:BFO_0000050).
+
+NOTE:  
+obo:OBI_0500000 ('Study design') and all classes that define parts of it are subclasses of obo:IAO_0000033 ('Directive information entity'), which has a restriction on object property obo:IAO_0000136 ('is about') with obo:BFO_0000017 ('realizable entity') in the range. This narrows the restriction on the same property, inherited from superclass obo:IAO_0000030 ('Information content entity'), with obo:BFO_0000001 ('Entity') in the range. As a consequence, all of the classes listed above should adhere to the narrowest restriction and only be about realisable entities. This, however, is not the case. obo:OBI_0001896 ('Investigation assay specification') has a restriction on obo:IAO_0000136 ('is about') with obo:0000070 ('Assay') in the range - which is not a subclass of obo:BFO_0000017 ('realizable entity'). The same goes for obo:OBI_0001892 ('Specification of data to be generated in an investigation'), restricting obo:IAO_0000136 ('is about') with obo:IAO_0000027 ('Data item') in the range.
+
+## Investigation assay specifications
+
+Assays are understood to be the smallest units of scientific analysis; alternative terms provided by the [[OBI | OBI]] are 'measuring' or 'scientific observation'. They are represented by instances of the class obo:OBI_0000070 ('Assay') which are part of some study design execution. Instances of class obo:OBI_0001896 ('Investigation assay specification') provide an exact description of how the respective assays are to be carried out, possibly involving instances of class obo:IAO_0000007 ('Action specification', see above). They are related to the respective instances of class obo:OBI_0000070 ('Assay') by restrictions on the object property obo:IAO_0000136 ('is about').
 
 ## Protocols
 
