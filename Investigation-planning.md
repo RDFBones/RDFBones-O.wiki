@@ -17,6 +17,8 @@ In the context of RDFBones, we go with the understanding of the documentation of
 
 ## Input: testable hypotheses
 
+Testable hypotheses that go into the planning process are formulated on the same level as its output, the study design. They are statements applying to all kinds of circumstances and do not refer to specific investigations analysing specific materials.
+
 The OBI defines class obo:OBI_0001908 ('Testable hypothesis') as follows:
 
 > An information content entity that expresses an assertion that is intended to be tested.
