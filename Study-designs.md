@@ -2,6 +2,9 @@ Study designs contain all specifications relating to a specific type of [[invest
 
 # General structure
 
+[[/ontology_basics/images/RDFBones-O_StudyDesigns_GeneralStructure.png]]  
+**Figure**: General structure of study designs (cf. [[key to symbols in network graphs | Network graph legend]]).
+
 As defined in the [[OBI | OBI]], a study design (class obo:OBI_0500000) is
 
 > A plan specification comprised of protocols (which may specify how and what kinds of data will be gathered) that are executed as part of an investigation and is realized during a study design execution.
@@ -140,6 +143,9 @@ To cover objectives common in osteological research,  additional objectives abou
 
 # Implementation in RDFBones extensions
 
-RDFBones [[extensions | Ontology extensions]] implement one specific type of study design. This implies that both the study design and all elements that are part of the design need to appear as instances in the extension.
+[[/ontology_basics/images/RDFBones-O_StudyDesigns_ExtensionsInstances.png]]  
+**Figure**: Definition of instances in extensions (cf. [[key to symbols in network graphs | Network graph legend]]).
 
-It should be possible to reuse instances of all these classes with multiple research designs. This should be taken in consideration when defining new instances. Specifications for objectives or actions should be formulated as specific and narrowly as possible. Several specifications of the same type might go into one research design, so there is no need to put all objectives or actions an investigation has or requires into one instance. 
+RDFBones [[extensions | Ontology extensions]] implement one specific type of study design. This implies that both the study design and all elements that are part of the design need to appear as instances in the extension. While the instance representing the study design itself has to be defined by the extension, all the others can either be taken from other extensions or newly defined.
+
+The fact that all instances concerned with describing research designs are to be reused should be taken in consideration when defining new such instances. Specifications for objectives or actions need to be formulated as specific and narrowly as possible. Several specifications of the same type can go into one research design, so there is no need to put all objectives or actions an investigation has or requires into one instance.
