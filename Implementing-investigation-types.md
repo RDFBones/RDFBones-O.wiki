@@ -34,6 +34,8 @@ Create a subclass of obo:OBI_0000066 ('Investigation') or one of its subclasses 
 
 #Testable hypotheses
 
+## Define hypotheses
+
 Decide if the investigation type to be implemented tests a hypothesis or not (cf. [[Investigation planning | Investigation planning#accommodation-of-the-general-structure-to-specific-types-of-investigations]]). If so, define a number of instances of class obo:OBI_0001908 ('Testable hypothesis') as input for the planning process (cf. [[Investigation planning | Investigation planning#implementation-in-rdfbones-extensions]]). You can either choose existing instances from other extensions or create new ones if the hypotheses you are looking for are not represented anywhere. Here, an instance called 'Hypothesis 1' is created.
 
 ```rdf
@@ -67,6 +69,8 @@ If you created [new instances](#testable-hypotheses), decide for each of them wh
 ```
 
 # Study design
+
+## Created study design class
 
 Create an instance of obo:OBI_0500000 ('Study design') or one of its subclasses in order to define a study design that is unique to the [investigation type](#investigation-type-class) (cf. [[Investigation planning | Investigation planning#implementation-in-rdfbones-extensions]]). Here, the newly created instance is called 'Study design investigation type 1'.
 
@@ -212,7 +216,7 @@ This process is the same for all instances that are part of the study design, no
 
 ### Define variables
 
-Declare the variables occurring in the [[investigation type | Implementing-investigation-types#investigation-type-class]] by specifying instances of the classes obo:OBI_0000750 ('Study design independent variable'), obo:OBI_0000751 ('Study design dependent variable') and obo:OBI_0000785 ('Study design controlled variable'). These instances can either be pre-existing or newly created. Here, three new variables are created, 'Independent variable 1', 'Dependent variable 1' and 'Controlled variable 1':
+Declare the variables occurring in the [[investigation type | Implementing-investigation-types#investigation-type-class]] by specifying instances of the classes obo:OBI_0000750 ('Study design independent variable'), obo:OBI_0000751 ('Study design dependent variable') and obo:OBI_0000785 ('Study design controlled variable'). These instances can either be pre-existing or newly created (cf. [[Study designs | Study-designs#variables]]). Here, three new variables are created, 'Independent variable 1', 'Dependent variable 1' and 'Controlled variable 1':
 
 ```xml
     <owl:NamedIndividual rdf:about="http://w3id.org/rdfbones/extensions/InvestigationType1#IndependentVariable1">
@@ -249,6 +253,8 @@ Relate the [[variables | Implementing-investigation-types#define-variables]] to 
 This process is the same for all instances that are part of the study design, no matter if they are newly created or had existed before.
 
 # Planning class
+
+## Create a planning class
 
 Create a subclass of obo:OBI_0000339 ('Planning') in order to define specifications relating to the planning process of the [new investigation type](#investigation-type-class) (cf. [[Investigation planning | Investigation planning#implementation-in-rdfbones-extensions]]). Here, the newly created subclass is called ext:PlanningInvestigationType1.
 
