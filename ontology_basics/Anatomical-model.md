@@ -1,6 +1,6 @@
 Our ontology does not include its own model of skeletal anatomy, but instead incorporates the [[Foundational Model of Anatomy | FMA]]. In order to reference an anatomical element or feature, just refer to the relevant element in this ontology. For elements that are not included in the FMA, elements from  [[OpenGalen | GALEN]] can be used as substitutions.
 
-We do not document the entire FMA here, but just the elements contained in the subset created for the RDFBones core ontology. These are part of the following skeletal regions:
+We do not document the entire FMA here, but just the elements contained in the subset created for the RDFBones core ontology. These are part of the following skeletal subdivisions:
 
 * [[Skull | Skeletal-region_skull]]
 * [[Shoulder girdles | Skeletal-region_shoulder-girdles]]
