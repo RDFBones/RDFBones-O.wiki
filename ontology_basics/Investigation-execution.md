@@ -5,7 +5,7 @@
 [[/ontology_basics/images/RDFBones-O_InvestigationExecution_GeneralStructure.png]]  
 **Figure**: General structure of study design execution (cf. [[key to symbols in network graphs | Network graph legend]]).
 
-Study design execution is structured by three main sub-processes, representing subsequent analytic steps: Specimen collection (obo:OBI_0000679), assays (obo:OBI_0000070) and data transformation (obo:OBI_0200000). At the beginning of these processes stands the material to be analysed (obo:BFO_0000040 'Material entity'), its outcome are data of the type 'Information content entity' (obo:IAO_0000030 - more generic) or 'Data item' (obo:IAO_0000027 - numerical or categorical data).
+Study design execution is structured by three main sub-processes, representing subsequent analytic steps: Specimen collection (obo:OBI_0000659), assays (obo:OBI_0000070) and data transformation (obo:OBI_0200000). At the beginning of these processes stands the material to be analysed (obo:BFO_0000040 'Material entity'), its outcome are data of the type 'Information content entity' (obo:IAO_0000030 - more generic) or 'Data item' (obo:IAO_0000027 - numerical or categorical data).
 
 ## Specimen collection
 
@@ -13,7 +13,7 @@ The material to be studied in an investigation is initially screened to ascertai
 
 The criteria for the inclusion or exclusion of material in a specimen collection process are defined as specimen collection objectives (obo:OBI_0001896) which are part of the [[study design | Study-designs]].
 
-Input to a specimen collection process (obo:OBI_0000295) could be any material entity (obo:BFO_0000040), which includes all of human physical anatomy. Any element that is specified as an input to the process can potentially contribute to its output, i.e. be included in the investigation. For reasons discussed below, the output of a specimen collection process is not represented by the same instance that defined the input but is re-designated instead as a [[specimen | Investigation-execution#specimen]] (obo:OBI_0100051). Specimen that are excluded from an investigation are an input to a specimen collection process but do not contribute to its output.
+Input to a specimen collection process (obo:OBI_0000659) could be any material entity (obo:BFO_0000040), which includes all of human physical anatomy. Any element that is specified as an input to the process can potentially contribute to its output, i.e. be included in the investigation. For reasons discussed below, the output of a specimen collection process is not represented by the same instance that defined the input but is re-designated instead as a [[specimen | Investigation-execution#specimen]] (obo:OBI_0100051). Specimen that are excluded from an investigation are an input to a specimen collection process but do not contribute to its output.
 
 ## Specimen
 
