@@ -49,11 +49,7 @@ The type(s) of output data also determine which kinds of conclusions can be infe
 
 ## Data transformations
 
-Measurement data (in the sense of class obo:IAO\_0000109) from the output of [[assays | Investigation-execution#assays]] can be further processed by means of data transformations (obo:OBI_0200000). These are bluntly defined in the [[OBI | OBI]] as follows:
-
-> A planned process that produces output data from input data.
-
-Data transformations incorporate manipulations like changing individual data items by application of some algorithm or merging several data items into one calculation. The objectives of individual types of data transformation are specified with the respective instances of class obo:OBI_0200166 ('Data transformation objective'), which are part of the [[study design | Study-designs]].
+Measurement data (in the sense of class obo:IAO\_0000109) from the output of [[assays | Investigation-execution#assays]] can be further processed by means of [[data transformations | Data-transformations]] (obo:OBI\_0200000).  The objectives of individual types of data transformation are specified with the respective instances of class obo:OBI_0200166 ('Data transformation objective'), which are part of the [[study design | Study-designs]].
 
 Data transformations always have data items (in the sense of class obo:IAO\_0000027) as output. These can go into conclusion processes of type obo:OBI\_0000338 ('Drawing a conclusion based on data').
 
