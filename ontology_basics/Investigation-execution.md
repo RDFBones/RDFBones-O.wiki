@@ -39,9 +39,13 @@ For a lean application of the [[OBI | OBI]] in RDFBones the specification of a s
 
 ## Assays
 
-[[Assays | Assays]] represent all kinds of assessments that determine certain qualities of a [[specimen | Investigation-execution#specimen]]. They take a specimen as their input and produce data about this specimen.
+[[Assays | Assays]] represent all kinds of assessments that determine certain qualities of a [[specimen | Investigation-execution#specimen]]. They take a specimen as their input and produce data about (obo:IAO\_0000030) this specimen.
 
-The output of all assays is an instance of class obo:IAO\_0000030 ('Information content entity') or of one of its subclasses. It can go as input into a conclusion process of type obo:OBI\_0001834 ('Drawing a conclusion'). If the assay output is numeric or categorical (i.e. an instance of class obo:IAO\_0000027, 'Data item', or one of its subclasses), it can, more specifically, go into a process of type obo:OBI_0000338 ('Drawing a conclusion based on data'; see also [[How data are represented in the OBI | Data-in-OBI]]).
+The output of all assays is an instance of class obo:IAO\_0000030 ('Information content entity') or of one of its subclasses. For assays that conduct some kind of measurement or classified assessment, this will be som subclass of obo:IAO\_0000109 ('Measurement datum'), covering both numerical and categorical output (cf. [[How data are represented in the OBI | Data-in-OBI]]). For other assays, the output will be represented by a subclass of obo:IAO\_0000300 ('Textual entity') and contain a free-text account of observations. Assays can have multiple outputs, comprising both measurement data and accompanying descriptions. The output of an assay is defined with the class representing the assay by means of restrictions on the object property obo:OBI\_0000299 ('has\_specified\_output').
+
+Measurement data (in the sense of class obo:IAO\_0000109) can be an input of [[data transformations | Investigation-execution#data-transformations]]. For textual entities (in the sense of class obo:IAO\_0000300) this would not make sense.
+
+The type(s) of output data also determine which kinds of conclusions can be inferred from them.
 
 ## Data transformations
 
