@@ -34,6 +34,9 @@ Each specimen type has a specific evaluant role that determines a type of [[ ass
 
 The connection between specimen and assay via the specimen role just expresses the potential use of a certain type of specimen in a certain type of assay, not that such an assay has actually been carried out. This event is expressed by object property obo:OBI\_0000295 ('is\_specified\_input\_of'). Which specimen type can be an input to a certain type of assay is specified with class obo:OBI\_0000070 ('Assay') by a restriction on object property obo:OBI\_0000293 ('has\_specified\_input') - the inverse property of obo:OBI\_0000295.
 
+NOTE:  
+For a lean application of the [[OBI | OBI]] in RDFBones the specification of a specimen role might seem too complicated. However, the restriction with the class representing the assay type that determines the assay's input does not have a subclass of obo:OBI\_0100051 ('Specimen') in its range, but a subclass of obo:BFO\_0000040 ('Material entity') that is also bearer of (obo:RO\_0000053, the inverse property of obo:RO\_0000052 'inheres in') an evaluant role. Dropping the concept of the evaluant role would render the resulting data incompatible with the [[OBI | OBI]].
+
 ## Assays
 
 [[Assays | Assays]] represent all kinds of assessments that determine certain qualities of a [[specimen | Investigation-execution#specimen]]. They take a specimen as their input and produce data about this specimen.
