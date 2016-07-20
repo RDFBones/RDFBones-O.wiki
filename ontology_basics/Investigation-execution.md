@@ -49,13 +49,13 @@ The type(s) of output data also determine which kinds of conclusions can be infe
 
 ## Data transformations
 
-Data items (in the sense of class obo:IAO\_0000027) from the output of [[assays | Investigation-execution#assays]] can be further processed by means of data transformations (obo:OBI_0200000). These are bluntly defined in the [[OBI | OBI]] as follows:
+Measurement data (in the sense of class obo:IAO\_0000109) from the output of [[assays | Investigation-execution#assays]] can be further processed by means of data transformations (obo:OBI_0200000). These are bluntly defined in the [[OBI | OBI]] as follows:
 
 > A planned process that produces output data from input data.
 
-Data transformations incorporate manipulations like changing individual data items by application of some mathematical term or merging several data items into one calculation. The [[OBI | OBI]] defines a large number of subclasses for class obo:OBI\_0200000 ('Data transformation'), some of which might be relevant in the context of RDFBones. The objectives of individual types of data transformation are specified with the respective instances of class obo:OBI_0200166 ('Data transformation objective'), which are part of the [[study design | Study-designs]].
+Data transformations incorporate manipulations like changing individual data items by application of some algorithm or merging several data items into one calculation. The objectives of individual types of data transformation are specified with the respective instances of class obo:OBI_0200166 ('Data transformation objective'), which are part of the [[study design | Study-designs]].
 
-Data transformations always have data items (in the sense of class obo:IAO\_0000027) as output. These can go into conclusion processes of type obo:OBI\_0000338 ('Drawing a conclusion based on data') or of type obo:OBI_0001834 ('Drawing a conclusion'), if the conclusion also requires input that is neither numeric nor categorical.
+Data transformations always have data items (in the sense of class obo:IAO\_0000027) as output. These can go into conclusion processes of type obo:OBI\_0000338 ('Drawing a conclusion based on data').
 
 # Accommodation of the general structure to specific types of investigations
 
