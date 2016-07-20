@@ -1,0 +1,1 @@
+Extensions enrich the [[core ontology | Core-ontology]] with additional information on specific research topics, materials and methods (cf. section on [[general structure | General-structure]]. Here you find information on how to write ontology extensions to make the software appropriate for your needs.

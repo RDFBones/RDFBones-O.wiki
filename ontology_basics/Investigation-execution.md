@@ -13,14 +13,14 @@ The material to be studied in an investigation is initially screened to ascertai
 
 The criteria for the inclusion or exclusion of material in a specimen collection process are defined as specimen collection objectives (obo:OBI_0001896) which are part of the [[study design | Study-designs]].
 
-Input to a specimen collection process (obo:OBI_0000295) could be any material entity (obo:BFO_0000040), which includes all of human physical anatomy. Any element that is specified as an input to the process can potentially contribute to its output, i.e. be included in the investigation. For reasons discussed below, the output of a specimen collection process is not represented by the same instance that defined the input but is re-designated instead as a [[specimen | Investigation-execution#specimen]] (obo:OBI_0100051). Specimen that are excluded from an investigation are an input to a specimen collection process but do not contribute to its output.
+Input to a specimen collection process (obo:OBI_0000295) could be any material entity (obo:BFO_0000040), which includes all of human physical anatomy. Any element that is specified as an input to the process can potentially contribute to its output, i.e. be included in the investigation. For reasons discussed below, the output of a specimen collection process is not represented by the same instance that defined the input but is re-designated instead as a [[specimen | Investigation-execution#specimen]] (obo:OBI_0100051). Material that is excluded from an investigation is an input to a specimen collection process but do not contribute to its output.
 
 ## Specimen
 
 All elements that are output of a [[specimen collection process | Investigation-execution#specimen-collection]] are defined as specimen (obo:OBI_0100051). There are several reasons why the output should not be defined by the same instances as the input to the process:
 
-1. The specimen collection process might involve modifications of the material, to the effect that objects given out by the process are no longer identical to objects  entering it (e.g. extraction of specific tissues, preparation of thin sections).
-2. Specimen collection selects material for input into a range of specific assays. The specimen class is needed to carry the information which assays the selected material is going to participate in. This argument applies not just to specimen resulting from material modifications, but also to selected objects.
+1. The specimen collection process might involve modifications of the material, to the effect that objects given out by the process are no longer identical to objects  entering it (e.g. application of chemicals).
+2. The specimen collection process might produce a series of specimen from the same material entity, to the effect that the overall number of objects increases (e.g. preparation of a series of thin sections from the same skeletal element).
 3. In blinded studies, it might be convenient to assign a new identity to specimen so that researchers do not easily recognise them.
 
 The [[OBI | OBI]] defines several subclasses of obo:OBI_0100051 ('specimen'), some of which might be relevant in the context of RDFBones:
@@ -30,9 +30,7 @@ The [[OBI | OBI]] defines several subclasses of obo:OBI_0100051 ('specimen'), so
 * obo:OBI_0000953 ('Processed specimen')
 * obo:OBI_0001479 ('Specimen from organism')
 
-Specimen can be described further by a specimen role (obo:OBI_0000112) which they take on when becoming a specimen. The single such role defined by the [[OBI | OBI]] is 'material sample role' (obo:OBI_0000740). It stands to be clarified which information is conveyed by subclasses of obo:OBI_0100051 ('specimen') and which by subclasses of obo:OBI_0000112 ('Specimen role').
-
-Specimen also take on an evaluant role (obo:OBI_0000067) as soon as they become the input to an [[ assay | Investigation-execution#assays]].
+Specimen take on an evaluant role (obo:OBI_0000067) as soon as they become the input to an [[ assay | Investigation-execution#assays]].
 
 ## Assays
 

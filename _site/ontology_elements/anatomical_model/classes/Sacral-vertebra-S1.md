@@ -1,0 +1,55 @@
+## Sacral vertebra (S1) 
+
+[[obo | OBO]]:FMA_63522
+
+[[galen | GALEN]]:FirstSacralVertebra
+
+<!---
+This part is a comment and will not be visible until relations are researched.
+
+## Relations
+
+### Subclass of
+
+$[ontology prefix | page name]:uri$
+
+### Equivalent classes
+
+$[ontology prefix | page name]:uri$
+
+### Is domain of
+
+$List properties that have the element as their domain.$
+
+### Is range of
+
+$List properties that have the element as their range.$
+
+-->
+
+## Usage note
+
+The sacral vertebra (S1) is the first sacral vertebra of the spine. Use this class for all bones that are known to be part of the  sacral vertebra (S1). 
+
+ 
+### Synonyms
+
+latin: Vertebrae sacrales
+
+### Examples
+
+Bone fragment from the sacral vertebra (S1).
+
+The whole sacral vertebra (S1).
+ 
+
+### Related pages
+
+[[Anatomical model | Anatomical-model]]
+
+[[Skeletal regions: Vertebrae column | Skeletal-region_Vertebral-column]]
+
+[[Bone groups: Sacral vertebrae  | Sacral-vertebrae]]
+
+[[Bone: Sacral vertebra (S1)  | Sacral-vertebra-S1]]
+
