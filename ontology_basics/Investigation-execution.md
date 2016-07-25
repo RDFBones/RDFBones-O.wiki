@@ -9,11 +9,11 @@ Study design execution is structured by three main sub-processes, representing s
 
 ## Specimen collection
 
-The material to be studied in an investigation is initially screened to ascertain if all elements are appropriate for study. Reasons for exclusions might be insufficient material preservation or completeness. This process is referred to as specimen collection (obo:OBI_00000659). Which elements go into an investigation has a strong influence on its outcome, so it needs to be thoroughly documented.
+The material to be studied in an investigation is initially screened to ascertain if all elements are appropriate for study. Reasons for exclusions might be insufficient material preservation or completeness. This process is referred to as [[specimen collection | Specimen-collection]] (obo:OBI\_00000659).
 
-The criteria for the inclusion or exclusion of material in a specimen collection process are defined as specimen collection objectives (obo:OBI_0001896) which are part of the [[study design | Study-designs]].
+The criteria for the inclusion or exclusion of material in a specimen collection process are defined as specimen collection objectives (obo:OBI\_0001896) which are part of the [[study design | Study-designs]].
 
-Input to a specimen collection process (obo:OBI_0000659) could be any material entity (obo:BFO_0000040), which includes all of human physical anatomy. Any element that is specified as an input to the process can potentially contribute to its output, i.e. be included in the investigation. For reasons discussed below, the output of a specimen collection process is not represented by the same instance that defined the input but is re-designated instead as a [[specimen | Investigation-execution#specimen]] (obo:OBI_0100051). Specimen that are excluded from an investigation are an input to a specimen collection process but do not contribute to its output.
+For reasons discussed [[below | Investigation-execution#specimen]], the output of a specimen collection process is not represented by the same instance that defined the input but is re-designated instead as a [[specimen | Investigation-execution#specimen]] (obo:OBI_0100051). Material that is excluded from an investigation is an input to a specimen collection process but does not contribute to its output.
 
 ## Specimen
 
