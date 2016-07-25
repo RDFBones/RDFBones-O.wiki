@@ -11,7 +11,7 @@ As the first stage is an automated process, the specifications involved need to 
 
 # General structure
 
-[[ontology_basics/images/RDFBones-O_SpecimenCollection.png]]  
+[[/ontology_basics/images/RDFBones-O_SpecimenCollection.png]]  
 **Figure**: General structure of the specimen collection process (cf. [[key to symbols in network graphs | Network graph legend]]).
 
 ## Input
