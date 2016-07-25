@@ -1,1 +1,35 @@
- Specimen collection is a process undertaken to procure material to be analysed in an [[investigation | Investigations]].
+ Specimen collection (obo:OBI\_00000659) is a process undertaken to procure material to be analysed in an [[investigation | Investigations]]. With osteological projects, this usually involves screening of the available material to ascertain if all elements are appropriate for study. Reasons for exclusions might be insufficient material preservation (coded in data items of type [[:TaphonomicStateDatum | Skeletal-inventories]]) or completeness ([[:CompletenessDatum | Skeletal-inventories]]). Which elements go into an investigation has a strong influence on its outcome, so it needs to be thoroughly documented.
+
+The criteria for the inclusion or exclusion of material in a specimen collection process are defined as specimen collection objectives (class obo:OBI\_0001896) which are part of the [[study design | Study-designs#specimen-collection-objectives]]. Also part of the study design can be skeletal material requirements (class :SkeletalMaterialRequirements) that define skeletal elements that are needed to carry out a certain type of [[investigation | Investigations]]. Their counterparts are plan specifications of type :SkeletalMaterialSpecification, which are defined with the [[plan | Investigation-planning#concretisation-plan]] that concretises a study design for use with a specific investigation. A software like RDFBones can automatically match the two in order to identify skeletal inventories that satisfy the skeletal material requirements defined for a certain specimen collection process. If several skeletal elements are defined as input, requirements for all of these have to be met for the input to be put up for specimen collection.
+
+So the slection process works in two stages:
+
+1. automatic selection of skeletal inventories that formally comply with the material requirements
+2. the actual specimen collection process, based on the specified specimen collection objectives and typically carried out by and investigator
+
+As the first stage is an automated process, the specifications involved need to be formulated in a way that preempts the creation of false negatives. It is the objective of the stage two to identify and document false positives.
+
+# General structure
+
+[[ontology_basics/images/RDFBones-O_SpecimenCollection.png]]  
+**Figure**: General structure of the specimen collection process (cf. [[key to symbols in network graphs | Network graph legend]]).
+
+## Input
+
+Input to a specimen collection process (object property obo:OBI\_0000293 'has\_specified\_input') could be any continuant (obo:BFO\_0000002), which includes all of human physical anatomy. If the specimen collection process selects skeletal material, input is always defined on the basis of class [[:SegmentOfSkeletalElement | Skeletal-inventories]]. This is necessary to ensure correct matching of skeletal material requirements and specifications. As segments can be defined in [[software extensions | Ontology-extensions]], they are useful to generate extremely specific information on the qualities of skeletal elements.
+
+***
+
+NOTE:  
+Class obo:OBI\_0000659 ('Specimen collection process') has the following restriction:
+
+> 'has\_specified\_input' **some** 'material entity'
+
+For use in RDFBones, this restriciton has to be extended to class obo:BFO\_0000002 ('Continuant') in order to include the class :SegmentOfSkeletal Element, which is not a subclass of class obo:BFO\_0000040 ('Material entity').
+
+***
+
+## Output
+
+Any element that is specified as an input to the process can potentially contribute to its output, i.e. be included in the investigation. All output of a specimen collection process are referred to as specimen (class obo:OBI\_0100051, cf. page [[Investigation execution | Investigation-execution#specimen]]). Material that is excluded from an investigation is input to a specimen collection process but does not contribute to its output. Still, an instance of class obo:OBI_0000659 ('Specimen collection process') is created for any input and information on reasons for exclusion are stored with this instance.
+
