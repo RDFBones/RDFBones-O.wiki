@@ -39,3 +39,10 @@ For use in RDFBones, this restriciton has to be extended to class obo:BFO\_00000
 
 Any element that is specified as an input to the process can potentially contribute to its output, i.e. be included in the investigation. All output of a specimen collection process are referred to as specimen (class obo:OBI\_0100051, cf. page [[Investigation execution | Investigation-execution#specimen]]). Material that is excluded from an investigation is input to a specimen collection process but does not contribute to its output. Still, an instance of class obo:OBI_0000659 ('Specimen collection process') is created for any input and information on reasons for exclusion are stored with this instance.
 
+# Implementation in RDFBones extensions
+
+[[/ontology_basics/images/RDFBones-O_SpecimenCollection_Mismatch.png]]  
+*Figure*: Example of a skeletal material specification not matching the specifications of the skeletal material requirement. No input for specimen collection is defined.
+
+[[/ontology_basics/images/RDFBones-O_SpecimenCollection_Match.png]]  
+*Figure*: Example of a skeletal material specification matching the specifications of the skeletal material requirement. An instance representing a specimen collection process is automatically created and linked to the input material.
