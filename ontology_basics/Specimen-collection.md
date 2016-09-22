@@ -42,7 +42,7 @@ Any element that is specified as an input to the process can potentially contrib
 # Implementation in RDFBones extensions
 
 [[/ontology_basics/images/RDFBones-O_SpecimenCollection_Mismatch.png]]  
-*Figure*: Example of a skeletal material specification not matching the specifications of the skeletal material requirement. No input for specimen collection is defined.
+**Figure**: Example of a skeletal material specification not matching the specifications of the skeletal material requirement. No input for specimen collection is defined.
 
 [[/ontology_basics/images/RDFBones-O_SpecimenCollection_Match.png]]  
-*Figure*: Example of a skeletal material specification matching the specifications of the skeletal material requirement. An instance representing a specimen collection process is automatically created and linked to the input material.
+**Figure**: Example of a skeletal material specification matching the specifications of the skeletal material requirement. An instance representing a specimen collection process is automatically created and linked to the input material.
