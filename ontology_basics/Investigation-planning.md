@@ -1,4 +1,4 @@
-'Planning' (class obo:OBI_0000066) is a sub-process of [[investigations | Investigations]]. It comprises all preparations of an investigation that are undertaken before work on the material to be studied begins.
+'Planning' (class obo:OBI_0000339) is a sub-process of [[investigations | Investigations]]. It comprises all preparations of an investigation that are undertaken before work on the material to be studied begins.
 
 # General structure
 
@@ -7,7 +7,7 @@
 
 Planning has one or more hypotheses (class obo:OBI\_0001908 'Testable hypothesis') as input and a [[study design | Study designs]] specification (obo:OBI\_0500000 'Study design') as output. The study design, in turn, is applied to a specific investigation by means of a study [[plan | Investigation-planning#concretisation-plan]] (obo:OBI\_0000260 'Plan'). This plan is the basis for the execution of the investigation (obo:OBI_0000471 'Study design execution').
 
-Though not formally a part of planning (in terms of the ontology), the investigation plan is still part of preparations for a study. This structure shows that planning in the sense of class obo:OBI_0000066 is concerned with the abstract preparation of an investigation type (study design), while the plan represents the concrete preparation of a specific investigation.
+Though not formally a part of planning (in terms of the ontology), the investigation plan is still part of preparations for a study. This structure shows that planning in the sense of class obo:OBI_0000339 is concerned with the abstract preparation of an investigation type (study design), while the plan represents the concrete preparation of a specific investigation.
 
 This structure is outlined in the [documentation of the OBI core](http://obi-ontology.org/page/Core). It concurs with, but is not directly reflected by axioms in the [[OBI | OBI]] itself. Here, class obo:OBI\_0000260 ('Plan') is just a generic subclass of class obo:BFO\_0000017 ('Realizable entity'), without any restrictions.  The class obo:OBI\_0000471 ('Study design execution') has a restriction on property obo:BFO\_0000055 ('realizes') with instances as range that are in the domain of obo:RO\_0000059 ('concretizes') and where class obo:OBI\_0500000 ('Study design') is in the range. This restriction can be satisfied by instances of class obo:OBI_0000260 ('Plan'), but the class is not explicitly named.
 
@@ -23,7 +23,7 @@ The OBI defines class obo:OBI_0001908 ('Testable hypothesis') as follows:
 
 > An information content entity that expresses an assertion that is intended to be tested.
 
-This makes clear that all hypotheses that go into the planning process need to be tested by the investigation. If a research design is based on a number of hypotheses that are generally testable but hypothesis testing is not among the investigation's objectives, these hypotheses cannot be specified as input to the class obo:OBI_0000066 ('Planning').
+This makes clear that all hypotheses that go into the planning process need to be tested by the investigation. If a research design is based on a number of hypotheses that are generally testable but hypothesis testing is not among the investigation's objectives, these hypotheses cannot be specified as input to the class obo:OBI_0000339 ('Planning').
 
 ## Output: study design
 
