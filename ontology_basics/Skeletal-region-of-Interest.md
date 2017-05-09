@@ -1,5 +1,7 @@
 A skeletal region of interest defines a part of the skeleton on which a specific observation can be made or which is needed for a specific type of analysis. Skeletal regions of interest can be defined in reference to various anatomical features like bones, substructures of bone (e.g. bony part of bone), bone surfaces etc.
 
+[[/ontology_basics/images/RDFBones-O_SkeletalRegionsOfInterest.png]]
+
 ## Composition of skeletal regions of interest
 Skeletal regions of interest can scale on all levels, from skeletal regions covering several bones to individual bones and parts of bones. In order to secure exact definition and compatibility between data sets, the smallest building blocks of skeletal regions of interest are segments of skeletal elements, which define features of bones or teeth. These can be combined to form skeletal regions of interest that involve parts of several bones or teeth.
 
