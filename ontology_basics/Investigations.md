@@ -19,6 +19,8 @@ This process describes preparations that have to be carried out before actual an
 ## Study design execution
 This process comprises all interactions with the material and the generation of research data. The material is assessed for its usability in a specific investigation and specimen are selected. Observations are made, described and coded, measurements are conducted. The resulting data may be transformed or synthesised according to predefined algorithms.
 
+[[-> read more about study design execution | Investigation execution]]
+
 ## Conclusions
 While the execution of the study design produces research data according to set methodologies and well-defined procedures, conclusions require expert judgement. Conclusions explain what research data mean (e.g.: Was a certain trace caused by trauma or not? Did women live longer than men? What is the likelihood that an individual skeleton had a certain geographical origin?). In the context of investigations, conclusions are drawn according to predefined criteria which are documented in the study design. Potentially, different sets of criteria can be defined that would lead to diverging conclusions, even if they were based on identical data input.
 
