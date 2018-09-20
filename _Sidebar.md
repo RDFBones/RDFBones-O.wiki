@@ -11,5 +11,3 @@
 [[Background information | Background-information]]
 
 [[Cited ontologies | Other-ontologies]]
-
-[[Ontology elements | Elements-of-our-ontology]]
