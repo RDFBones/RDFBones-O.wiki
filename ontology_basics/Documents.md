@@ -58,7 +58,7 @@ The following classes for various types of documents are available:
 
 [[vivo | VIVO]]:Abstract (if not occurring as part of some other document)  
 [[vivo | VIVO]]:Translation  
-\:[[Transcription | Transcription]]  
+\:Transcription  
 [[bibo | BIBO]]:Excerpt  
     [[bibo | BIBO]]:Quote  
 [[bibo | BIBO]]:Note
@@ -89,18 +89,18 @@ Document meta data contain a number of relations with other entities, like autho
 
 #### Textual documents about things
 
-If an entity is dealt with in a textual document, this fact is expressed with [[obo | OBO]]:[[mentions | mentions]] and its inverse property :[[isMentioned | isMentioned]], respectively.
+If an entity is dealt with in a textual document, this fact is expressed with [[obo | OBO]]:mentions and its inverse property :isMentioned, respectively.
 
 #### Images showing things
 
-The representation of entities in visual media is expressed with :[[depicts | depicts]] and its inverse property :[[isDepicted | isDepicted]], respectively. The property can also be used for audiovisual media (audio and film/video), although such documents are not expected to frequently document skeletal collections and research.
+The representation of entities in visual media is expressed with :depicts and its inverse property :isDepicted, respectively. The property can also be used for audiovisual media (audio and film/video), although such documents are not expected to frequently document skeletal collections and research.
 
 #### Special case: People and Organisations
 
-For instances of the class [[foaf | FOAF]]:Agent or its subclasses, there is a special pair of properties to link them with instances of the class [[obo | OBO]]:[[IAO_0000030 | Information-Content-Entity]] ('Information Content Entity') or its subclasses (including [[bibo | BIBO]]:[[Document | Document]]): [[vivo | VIVO]]:[[features | features]] and [[vivo | VIVO]]:[[featuredIn]]. These can be used to link persons, groups and organisations to documents where these entities appear.
+For instances of the class [[foaf | FOAF]]:Agent or its subclasses, there is a special pair of properties to link them with instances of the class [[obo | OBO]]:IAO_0000030 ('Information Content Entity') or its subclasses (including [[bibo | BIBO]]:Document): [[vivo | VIVO]]:features and [[vivo | VIVO]]:featuredIn. These can be used to link persons, groups and organisations to documents where these entities appear.
 
-[[vivo | VIVO]]:[[featuredIn | featuredIn]] and its inverse property should be used to extend information about the instance; e.g. by information that is stored in some work of reference or on a dedicated web portal. For other relations, or if in doubt, :[[isMentioned | isMentioned]] and :[[isDepicted | isDepicted]] or their inverse properties should be used.
+[[vivo | VIVO]]:[featuredIn and its inverse property should be used to extend information about the instance; e.g. by information that is stored in some work of reference or on a dedicated web portal. For other relations, or if in doubt, :isMentioned and :isDepicted or their inverse properties should be used.
 
 ### Citation
 
-An informal way of linking documents to other entities is provided by research references (:[[ResearchReference]]). This is explained in the section on [[research notes | Research-notes]].
+An informal way of linking documents to other entities is provided by research references (:ResearchReference). This is explained in the section on [[research notes | Research-notes]].
