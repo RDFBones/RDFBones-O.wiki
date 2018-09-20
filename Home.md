@@ -16,7 +16,7 @@ Our ontology covers data related to research on skeletal collections:
 
 ## Backgound
 
-Our ontology integrates several existing ontologies, covering various domains:
+Our ontology was created during a DFG-funded research project from 2014 to 2017 and integrates several existing ontologies, covering various domains:
 
 * [Bibliographic Ontology (BIBO)](http://bibliontology.com/)
 * [CIDOC Conceptual Reference Model (CIDOC CRM)](http://cidoc-crm.org/)
@@ -25,6 +25,8 @@ Our ontology integrates several existing ontologies, covering various domains:
 * [VIVO Ontology for Researcher Discovery (VIVO)](https://bioportal.bioontology.org/ontologies/VIVO)
 
 These were combined to describe research data and their creation in biological anthropology.
+
+We are currently (September 2018) applying for funding for a continuative project, implementing a real use case with RDFBones. We plan to formally release RDFBones once it's practical application is secured. Please contact the maintainers of this repository if you want to use RDFBones for your research.
 
 ## How to read this documentation
 
