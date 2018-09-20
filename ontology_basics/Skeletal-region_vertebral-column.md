@@ -4,59 +4,59 @@ Class 'Vertebral column'.
 
 ## Partonomy
 
-* **[[Vertebral column | Vertebral-column]]**
+* **Vertebral column**
 
   * **Cervical vertebral column**
-    * [[Atlas | Atlas]]
-    * [[Axis | Axis]]
-    * [[Third cervical vertebra | Cervical-vertebra-C3]]
-    * [[Fourth cervical vertebra | Cervical-vertebra-C4]]
-    * [[Fifth cervical vertebra | Cervical-vertebra-C5]]
-    * [[Sixth cervical vertebra | Cervical-vertebra-C6]]
-    * [[Seventh cervical vertebra | Cervical-vertebra-C7]]
+    * Atlas
+    * Axis
+    * Third cervical vertebra
+    * Fourth cervical vertebra
+    * Fifth cervical vertebra
+    * Sixth cervical vertebra
+    * Seventh cervical vertebra
 
   * **Thoracic vertebral column**
-    * [[First thoracic vertebra | Thoracic-vertebra-T1]]
-    * [[Second thoracic vertebra | Thoracic-vertebra-T2]]
-    * [[Third thoracic vertebra | Thoracic-vertebra-T3]]
-    * [[Fourth thoracic vertebra | Thoracic-vertebra-T4]]
-    * [[Fifth thoracic vertebra | Thoracic-vertebra-T5]]
-    * [[Sixth thoracic vertebra | Thoracic-vertebra-T6]]
-    * [[Seventh thoracic vertebra | Thoracic-vertebra-T7]]
-    * [[Eighth thoracic vertebra | Thoracic-vertebra-T8]]
-    * [[Ninth thoracic vertebra | Thoracic-vertebra-T9]]
-    * [[Tenth thoracic vertebra | Thoracic-vertebra-T10]]
-    * [[Eleventh thoracic vertebra | Thoracic-vertebra-T11]]
-    * [[Twelfth thoracic vertebra | Thoracic-vertebra-T12]]
+    * First thoracic vertebra
+    * Second thoracic vertebra
+    * Third thoracic vertebra
+    * Fourth thoracic vertebra
+    * Fifth thoracic vertebra
+    * Sixth thoracic vertebra
+    * Seventh thoracic vertebra
+    * Eighth thoracic vertebra
+    * Ninth thoracic vertebra
+    * Tenth thoracic vertebra
+    * Eleventh thoracic vertebra
+    * Twelfth thoracic vertebra
 
   * **Lumbar vertebral column**
-    * [[First lumbar vertebra | Lumbar-vertebra-L1]]
-    * [[Second lumbar vertebra | Lumbar-vertebra-L2]]
-    * [[Third lumbar vertebra | Lumbar-vertebra-L3]]
-    * [[Fourth lumbar vertebra | Lumbar-vertebra-L4]]
-    * [[Fifth lumbar vertebra | Lumbar-vertebra-L5]]
+    * First lumbar vertebra
+    * Second lumbar vertebra
+    * Third lumbar vertebra
+    * Fourth lumbar vertebra
+    * Fifth lumbar vertebra
 
   * **Sacrum**
-    * [[First sacral vertebra | Sacral-vertebra-S1]]
-    * [[Second sacral vertebra | Sacral-vertebra-S2]]
-    * [[Third sacral vertebra | Sacral-vertebra-S3]]
-    * [[Fourth sacral vertebra | Sacral-vertebra-S4]]
-    * [[Fifth sacral vertebra | Sacral-vertebra-S5]]
+    * First sacral vertebra
+    * Second sacral vertebra
+    * Third sacral vertebra
+    * Fourth sacral vertebra
+    * Fifth sacral vertebra
 
   * **Coccyx**
-    * [[First coccygeal vertebra | Coccygeal-vertebra-Co1]]
-    * [[Second coccygeal vertebra | Coccygeal-vertebra-Co2]]
-    * [[Third coccygeal vertebra | Coccygeal-vertebra-Co3]]
-    * [[Fourth coccygeal vertebra | Coccygeal-vertebra-Co4]]
+    * First coccygeal vertebra
+    * Second coccygeal vertebra
+    * Third coccygeal vertebra
+    * Fourth coccygeal vertebra
 
   ***
 
   * _Vertebra_
 
-    * _[[Cervical vertebra | Cervical-vertebrae]]_
-    * _[[Thoracic vertebra | Thoracic-vertebrae]]_
-    * _[[Lumbar vertebra | Lumbar-vertebrae]]_
-    * _[[Sacral vertebra | Sacral-vertebrae]]_
-    * _[[Coccygeal vertebra | Coccygeal-vertebrae]]_
+    * _Cervical vertebra_
+    * _Thoracic vertebra_
+    * _Lumbar vertebra_
+    * _Sacral vertebra_
+    * _Coccygeal vertebra_
 
-**NOTE:** Sacrum and Coxxyx are both part of the vertebral column and the [[bony pelvis | Skeletal-region_pelvic-girdle]].
+**NOTE:** Sacrum and Coxxyx are both part of the vertebral column and the bony pelvis.
