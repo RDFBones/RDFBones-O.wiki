@@ -30,11 +30,15 @@ Information on biological research, on the other hand, is intended to comply wit
 
 The following sections provide specific information on how to model certain kinds of information within the research data model.
 
-[[Addressing objects in collections and other related contexts | Physical-objects]]
+* [[Addressing objects in collections and other related contexts | Physical-objects]]
 
-[[Identification and Reference Systems | CRIDs]]
+* [[Identification and Reference Systems | CRIDs]]
 
-[[Investigations | Investigations]]
+* [[Investigations | Investigations]]
+    * [[Investigation Planning | Investigation-planning]]
+    * [[Investigation Execution | Investigation-execution]]
+    * Conclusions from Investigations
+    * Documentation of Investigations
 
 [[Describing organisational structures | Organisational-structures]]
 
