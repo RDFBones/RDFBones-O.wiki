@@ -40,9 +40,7 @@ The following sections provide specific information on how to model certain kind
     * Conclusions from Investigations
     * Documentation of Investigations
 
-[[Describing organisational structures | Organisational-structures]]
-
-[[Describing organisation, funding and personnel related to research | Research-Projects]]
+* [[Describing organisational structures | Organisational-structures]]
 
 [[Addressing people in various contexts | People]]
 
