@@ -14,7 +14,7 @@ Class 'Skeleton of pectoral girdle'.
 
   ***
 
-  * _[[Clavicle | Clavicle]]_
-  * _[[Scapula | Scapula]]_
+  * _Clavicle_
+  * _Scapula_
 
 
