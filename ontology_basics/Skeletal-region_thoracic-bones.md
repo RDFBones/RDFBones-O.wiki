@@ -4,50 +4,50 @@ Class 'Skeletal system of thorax'.
 
 # Partonomy
 
-* **[[Rib cage | Thoracic-bones]]**
-  * [[Sternum | Sternum]]
-  * [[Left first rib | True-rib-1]]
-  * [[Right first rib | True-rib-1]]
-  * [[Left second rib | True-rib-2]]
-  * [[Right second rib | True-rib-2]]
-  * [[Left third rib | True-rib-3]]
-  * [[Right third rib | True-rib-3]]
-  * [[Left fourth rib | True-rib-4]]
-  * [[Right fourth rib | True-rib-4]]
-  * [[Left fifth rib | True-rib-5]]
-  * [[Right fifth rib | True-rib-5]]
-  * [[Left sixth rib | True-rib-6]]
-  * [[Right sixth rib | True-rib-6]]
-  * [[Left seventh rib | True-rib-7]]
-  * [[Right seventh rib | True-rib-7]]
-  * [[Left eightth rib | False-rib-8]]
-  * [[Right eightth rib | False-rib-8]]
-  * [[Left ninth rib | False-rib-9]]
-  * [[Right ninth rib | False-rib-9]]
-  * [[Left tenth rib | False-rib-10]]
-  * [[Right tenth rib | False-rib-10]]
-  * [[Left eleventh rib | False-rib-11]]
-  * [[Right eleventh rib | False-rib-11]]
-  * [[Left twelfth rib | False-rib-12]]
-  * [[Right twelfth rib | False-rib-12]]
+* **Rib cage**
+  * Sternum
+  * Left first rib
+  * Right first rib
+  * Left second rib
+  * Right second rib
+  * Left third rib
+  * Right third rib
+  * Left fourth rib
+  * Right fourth rib
+  * Left fifth rib
+  * Right fifth rib
+  * Left sixth rib
+  * Right sixth rib
+  * Left seventh rib
+  * Right seventh rib
+  * Left eightth rib
+  * Right eightth rib
+  * Left ninth rib
+  * Right ninth rib
+  * Left tenth rib
+  * Right tenth rib
+  * Left eleventh rib
+  * Right eleventh rib
+  * Left twelfth rib
+  * Right twelfth rib
 
   ***
 
   * _Rib_
-  * _[[True rib | True-ribs]]_
+  * _True rib_
   * _Atypical rib_
-  * _[[First rib | True-rib-1]]_
-  * _[[Second rib | True-rib-2]]_
+  * _First rib_
+  * _Second rib_
   * _Typical rib_
-  * _[[Third rib | True-rib-3]]_
-  * _[[Fourth rib | True-rib-4]]_
-  * _[[Fifth rib | True-rib-5]]_
-  * _[[Sixth rib | True-rib-6]]_
-  * _[[Seventh rib | True-rib-7]]_
-  * _[[False rib | False-ribs]]_
-  * _[[Eightth rib | False-rib-8]]_
-  * _[[Ninth rib | False-rib-9]]_
-  * _[[Tenth rib | False-rib-10]]_
+  * _Third rib_
+  * _Fourth rib_
+  * _Fifth rib_
+  * _Sixth rib_
+  * _Seventh rib_
+  * _False rib_
+  * _Eightth rib_
+  * _Ninth rib_
+  * _Tenth rib_
   * _Floating rib_
-  * _[[Eleventh rib | False-rib-11]]_
-  * _[[Twelfth rib | False-rib-12]]_
+  * _Eleventh rib_
+  * _Twelfth rib_
